@@ -328,6 +328,21 @@
   "superduper-com-2k-bioshock": [
     {
       "date": "2026-12-13",
+      "platform": "Windows x64 · Debug · isolated repeat",
+      "version": "1.3.5",
+      "ipaSha256": "60ae9ea856bb8bc1222f38feed41a5a15696a25bb6c17479fcc92c5f68bdac37",
+      "buildSha256": "758578af3abb637c272315b2848c8536d1714bf98f7decf48c2ff50bb7d8a050",
+      "bundleId": "com.2k.bioshock",
+      "summary": "No EAGL frame was returned in the isolated BioShock run. The process was still open at the timeout. The capture does not establish a crash or a working menu.",
+      "checks": [
+        "Bundle com.2k.bioshock · 1.3.5",
+        "Capture mode EAGL · 0 frames in 60.4 s."
+      ],
+      "limits": "Fresh sandbox, no concurrent games. Error popups disabled. No player input or Android rating change.",
+      "appTitle": "BioShock"
+    },
+    {
+      "date": "2026-12-13",
       "platform": "Windows x64 · Debug · launch check",
       "version": "1.3.5",
       "ipaSha256": "60ae9ea856bb8bc1222f38feed41a5a15696a25bb6c17479fcc92c5f68bdac37",
@@ -575,6 +590,20 @@
     }
   ],
   "superduper-www-fishlabs-net-gof2hd": [
+    {
+      "date": "2026-12-13",
+      "platform": "Windows x64 · Debug · isolated repeat",
+      "version": "1.1.4",
+      "ipaSha256": "db4c28f9b4494a5e6f27979aa6bb7a9f49fb4c90896d8ed87fbb35f0e8801e02",
+      "buildSha256": "758578af3abb637c272315b2848c8536d1714bf98f7decf48c2ff50bb7d8a050",
+      "bundleId": "www.fishlabs.net.gof2hd",
+      "summary": "The direct EAGL run reached frame 300 in the log, but the single captured image was entirely black. A visible GOF2 HD menu remains unconfirmed.",
+      "checks": [
+        "Bundle www.fishlabs.net.gof2hd · 1.1.4",
+        "Capture mode EAGL · 1 frames in 55.1 s."
+      ],
+      "limits": "Fresh sandbox, no concurrent games. Error popups disabled. No player input or Android rating change."
+    },
     {
       "date": "2026-12-13",
       "platform": "Windows x64 · Debug · launch check",
