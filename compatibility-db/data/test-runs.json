@@ -590,6 +590,19 @@
   "superduper-hb-doomanddestiny": [
     {
       "date": "2026-12-13",
+      "platform": "POCO M2007J20CG · Android 12 · ARM64 Release",
+      "version": "1.7.9.11",
+      "buildSha256": "5b97a2867bf5a3c866a641cee964b6a39d0f83af5db862e8cfdba7d21612b9e4",
+      "summary": "Doom and Destiny called abort() during startup on this phone and on Windows.",
+      "checks": [
+        "Local guest failure report confirmed the bundle and version. Cleanup verified."
+      ],
+      "limits": "Guest stopped in the tested build. No change to the historical Android rating.",
+      "appTitle": "Doom and Destiny",
+      "bundleId": "hb.doomanddestiny"
+    },
+    {
+      "date": "2026-12-13",
       "platform": "Windows x64 · Debug · launch check",
       "version": "1.7.9.11",
       "ipaSha256": "f4783cab592dc0fae1dc02c8461246e3dd686fd6e7c3e762a3ddb5ebe452057d",
@@ -1175,6 +1188,17 @@
   "touchhle-920": [
     {
       "date": "2026-12-13",
+      "platform": "POCO M2007J20CG · Android 12 · ARM64 Release",
+      "version": null,
+      "buildSha256": "5b97a2867bf5a3c866a641cee964b6a39d0f83af5db862e8cfdba7d21612b9e4",
+      "summary": "Scarface advanced from the Universal logo to a name entry screen with the Android keyboard. No name was entered. The Windows launch stopped at a graphics assertion.",
+      "checks": [
+        "Library launch in the test app. 2 on-device screenshots. Cleanup verified."
+      ],
+      "limits": "Launch observation only. No gameplay, sound, performance or save verification. The exact revision launched from the phone library was not independently verified."
+    },
+    {
+      "date": "2026-12-13",
       "platform": "Windows x64 · Debug · launch check",
       "version": "1.0",
       "ipaSha256": "89660b2afd898ed18be8a876876509c15dd3ceecd0321ea742aad0c7f83846e3",
@@ -1576,6 +1600,19 @@
     }
   ],
   "superduper-uk-co-rodeogames-warhammerquest": [
+    {
+      "date": "2026-12-13",
+      "platform": "POCO M2007J20CG · Android 12 · ARM64 Release",
+      "version": "3",
+      "buildSha256": "5b97a2867bf5a3c866a641cee964b6a39d0f83af5db862e8cfdba7d21612b9e4",
+      "summary": "Warhammer Quest stopped when the guest called abort(). Windows produced the same termination.",
+      "checks": [
+        "Local guest failure report confirmed the bundle and version. Cleanup verified."
+      ],
+      "limits": "Guest stopped in the tested build. No change to the historical Android rating.",
+      "appTitle": "Warhammer Quest",
+      "bundleId": "uk.co.rodeogames.warhammerquest"
+    },
     {
       "date": "2026-12-13",
       "platform": "Windows x64 · Debug · launch check",
