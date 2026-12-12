@@ -1324,5 +1324,141 @@
       "limits": "Fresh sandbox, up to four simultaneous tests. Guest or compositor samples only. Input, audio, saves, performance and Android compatibility were outside this check.",
       "appTitle": "The Amazing Spider-Man"
     }
+  ],
+  "touchhle-134": [
+    {
+      "date": "2026-12-13",
+      "platform": "Windows x64 · Debug · launch check",
+      "version": "1.1.0",
+      "ipaSha256": "fe96bb0b8be295b4031fdee05dadff8f86cf503ee08b6841982cda29a6132499",
+      "buildSha256": "758578af3abb637c272315b2848c8536d1714bf98f7decf48c2ff50bb7d8a050",
+      "bundleId": "com.andreasilliger.tinywings",
+      "summary": "Tiny Wings reached the menu with Play, Stats, Options and Help.",
+      "checks": [
+        "Bundle com.andreasilliger.tinywings · 1.1.0",
+        "4 captured frames in 53.3 s. Process stopped by the test runner.",
+        "Samples differed. This alone does not establish gameplay."
+      ],
+      "limits": "Fresh sandbox, up to four simultaneous tests. Guest or compositor samples only. Input, audio, saves, performance and Android compatibility were outside this check."
+    }
+  ],
+  "touchhle-75": [
+    {
+      "date": "2026-12-13",
+      "platform": "Windows x64 · Debug · launch check",
+      "version": "1.2.1",
+      "ipaSha256": "79ecc259360998f4760b4331d5b90503b378b162b7c5d9380dd4e6050b3edd7b",
+      "buildSha256": "758578af3abb637c272315b2848c8536d1714bf98f7decf48c2ff50bb7d8a050",
+      "bundleId": "com.activision.thps2",
+      "summary": "Reached the THPS 2 wheel menu with Free Skate and Career Mode.",
+      "checks": [
+        "Bundle com.activision.thps2 · 1.2.1",
+        "4 captured frames in 53.3 s. Process stopped by the test runner.",
+        "Samples differed. This alone does not establish gameplay."
+      ],
+      "limits": "Fresh sandbox, up to four simultaneous tests. Guest or compositor samples only. Input, audio, saves, performance and Android compatibility were outside this check."
+    }
+  ],
+  "superduper-com-sega-twbshogun": [
+    {
+      "date": "2026-12-13",
+      "platform": "Windows x64 · Debug · launch check",
+      "version": "104",
+      "ipaSha256": "e1df6e87ffd1b197feae9efe1d13689b34d9ec221ca1cf708e39367e2083b3b8",
+      "buildSha256": "758578af3abb637c272315b2848c8536d1714bf98f7decf48c2ff50bb7d8a050",
+      "bundleId": "com.sega.twbshogun",
+      "summary": "All four compositor samples showed the Creative Assembly and SEGA startup logos. No menu confirmed.",
+      "checks": [
+        "Bundle com.sega.twbshogun · 104",
+        "3 captured frames in 53.3 s. Process stopped by the test runner.",
+        "All samples were identical."
+      ],
+      "limits": "Fresh sandbox, up to four simultaneous tests. Guest or compositor samples only. Input, audio, saves, performance and Android compatibility were outside this check.",
+      "appTitle": "Total War Battles SHOGUN"
+    }
+  ],
+  "touchhle-3": [
+    {
+      "date": "2026-12-13",
+      "platform": "Windows x64 · Debug · launch check",
+      "version": "1.1",
+      "ipaSha256": "d734c39a7e3ea791c225b835dcf40676e661f5f2808078d5426a82038ecbff16",
+      "buildSha256": "758578af3abb637c272315b2848c8536d1714bf98f7decf48c2ff50bb7d8a050",
+      "bundleId": "com.thegamecreators.TouchAndGo",
+      "summary": "Reached the Touch & Go menu with New Game, High Score and Instructions.",
+      "checks": [
+        "Bundle com.thegamecreators.TouchAndGo · 1.1",
+        "4 captured frames in 53.2 s. Process stopped by the test runner.",
+        "Samples differed. This alone does not establish gameplay."
+      ],
+      "limits": "Fresh sandbox, up to four simultaneous tests. Guest or compositor samples only. Input, audio, saves, performance and Android compatibility were outside this check."
+    }
+  ],
+  "touchhle-32": [
+    {
+      "date": "2026-12-13",
+      "platform": "Windows x64 · Debug · launch check",
+      "version": "1.32",
+      "ipaSha256": "5bf90565cb31cfa3c00da4743dd6cdd4fc3d5cc3cb935f0b19a27f729fa20bb3",
+      "buildSha256": "758578af3abb637c272315b2848c8536d1714bf98f7decf48c2ff50bb7d8a050",
+      "bundleId": "com.donutgames.trafficrush",
+      "summary": "The Donut Games logo was followed by a mostly black screen with a score and Tap to Continue.",
+      "checks": [
+        "Bundle com.donutgames.trafficrush · 1.32",
+        "4 captured frames in 53.2 s. Process stopped by the test runner.",
+        "Samples differed. This alone does not establish gameplay."
+      ],
+      "limits": "Fresh sandbox, up to four simultaneous tests. Guest or compositor samples only. Input, audio, saves, performance and Android compatibility were outside this check."
+    }
+  ],
+  "superduper-com-universomo-ufc2010": [
+    {
+      "date": "2026-12-13",
+      "platform": "Windows x64 · Debug · launch check",
+      "version": "1.162.0",
+      "ipaSha256": "a78b17a7f80d109bcdcc4a7b816ecb54864ea3aca1b0793ace3f5f50558543b6",
+      "buildSha256": "758578af3abb637c272315b2848c8536d1714bf98f7decf48c2ff50bb7d8a050",
+      "bundleId": "com.universomo.ufc2010",
+      "summary": "A Choose a Name screen appeared in UFC Undisputed. No name was entered.",
+      "checks": [
+        "Bundle com.universomo.ufc2010 · 1.162.0",
+        "4 captured frames in 53.2 s. Process stopped by the test runner.",
+        "Samples differed. This alone does not establish gameplay."
+      ],
+      "limits": "Fresh sandbox, up to four simultaneous tests. Guest or compositor samples only. Input, audio, saves, performance and Android compatibility were outside this check.",
+      "appTitle": "UFC Undisputed"
+    }
+  ],
+  "superduper-com-wavemachine-voiceband": [
+    {
+      "date": "2026-12-13",
+      "platform": "Windows x64 · Debug · launch check",
+      "version": "1.1",
+      "ipaSha256": "7749b75c9c73fabcfaff74f6159c876beae9e0b5d60ad0e8d46e80b4cd444302",
+      "buildSha256": "758578af3abb637c272315b2848c8536d1714bf98f7decf48c2ff50bb7d8a050",
+      "bundleId": "com.wavemachine.voiceband",
+      "summary": "Voice Band reached Finishing Install. The countdown reached zero. Recording and playback were not tested.",
+      "checks": [
+        "Bundle com.wavemachine.voiceband · 1.1",
+        "4 captured frames in 53.4 s. Process stopped by the test runner.",
+        "Samples differed. This alone does not establish gameplay."
+      ],
+      "limits": "Fresh sandbox, up to four simultaneous tests. Guest or compositor samples only. Input, audio, saves, performance and Android compatibility were outside this check."
+    },
+    {
+      "date": "2026-12-13",
+      "platform": "Windows x64 · Debug · launch check",
+      "version": "1.3",
+      "ipaSha256": "716979734ed979e529214c0e8e7a89c2b7b7f030207021ddc6d20727fc0e0fcf",
+      "buildSha256": "758578af3abb637c272315b2848c8536d1714bf98f7decf48c2ff50bb7d8a050",
+      "bundleId": "com.wavemachine.voiceband",
+      "summary": "Voice Band reached Finishing Install. The countdown reached zero. Recording and playback were not tested.",
+      "checks": [
+        "Bundle com.wavemachine.voiceband · 1.3",
+        "4 captured frames in 53.4 s. Process stopped by the test runner.",
+        "Samples differed. This alone does not establish gameplay."
+      ],
+      "limits": "Fresh sandbox, up to four simultaneous tests. Guest or compositor samples only. Input, audio, saves, performance and Android compatibility were outside this check."
+    }
   ]
 }
