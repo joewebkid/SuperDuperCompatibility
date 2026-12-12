@@ -1050,5 +1050,142 @@
       ],
       "limits": "Fresh sandbox, up to four simultaneous tests. Guest or compositor samples only. Input, audio, saves, performance and Android compatibility were outside this check."
     }
+  ],
+  "superduper-com-gameloft-sandstormipad": [
+    {
+      "date": "2026-12-13",
+      "platform": "Windows x64 · Debug · launch check",
+      "version": "1.0.4",
+      "ipaSha256": "071d268f36cf5e484be1d85ff7cc7f55bab40955aed72a2ee96951cb3b528822",
+      "buildSha256": "758578af3abb637c272315b2848c8536d1714bf98f7decf48c2ff50bb7d8a050",
+      "bundleId": "com.gameloft.SandStormIPad",
+      "summary": "Reached the Russian touch-to-start screen in Modern Combat Sandstorm.",
+      "checks": [
+        "Bundle com.gameloft.SandStormIPad · 1.0.4",
+        "4 captured frames in 53.4 s. Process stopped by the test runner.",
+        "Samples differed. This alone does not establish gameplay."
+      ],
+      "limits": "Fresh sandbox, up to four simultaneous tests. Guest or compositor samples only. Input, audio, saves, performance and Android compatibility were outside this check.",
+      "appTitle": "Modern Combat Sandstorm (iPad)"
+    }
+  ],
+  "touchhle-920": [
+    {
+      "date": "2026-12-13",
+      "platform": "Windows x64 · Debug · launch check",
+      "version": "1.0",
+      "ipaSha256": "89660b2afd898ed18be8a876876509c15dd3ceecd0321ea742aad0c7f83846e3",
+      "buildSha256": "758578af3abb637c272315b2848c8536d1714bf98f7decf48c2ff50bb7d8a050",
+      "bundleId": "com.go.starwave.scarface",
+      "summary": "The GLES renderer stopped at a TEXTURE_2D assertion during launch. No game frame was captured.",
+      "checks": [
+        "Bundle com.go.starwave.scarface · 1.0",
+        "0 captured frames in 58.2 s. Process stopped by the test runner."
+      ],
+      "limits": "Fresh sandbox, up to four simultaneous tests. Guest or compositor samples only. Input, audio, saves, performance and Android compatibility were outside this check."
+    }
+  ],
+  "superduper-com-gameloft-shrek4ipad": [
+    {
+      "date": "2026-12-13",
+      "platform": "Windows x64 · Debug · launch check",
+      "version": "1.0.0",
+      "ipaSha256": "82e3962ed1856424f776f7265f507aaa7ec1786a4c6cfcbd2deffb9a7489433a",
+      "buildSha256": "758578af3abb637c272315b2848c8536d1714bf98f7decf48c2ff50bb7d8a050",
+      "bundleId": "com.gameloft.Shrek4iPad",
+      "summary": "Reached the language selection screen in Shrek Forever After HD.",
+      "checks": [
+        "Bundle com.gameloft.Shrek4iPad · 1.0.0",
+        "3 captured frames in 53.3 s. Process stopped by the test runner.",
+        "Samples differed. This alone does not establish gameplay."
+      ],
+      "limits": "Fresh sandbox, up to four simultaneous tests. Guest or compositor samples only. Input, audio, saves, performance and Android compatibility were outside this check.",
+      "appTitle": "Shrek Forever After HD"
+    }
+  ],
+  "superduper-www-fishlabs-net-sbh": [
+    {
+      "date": "2026-12-13",
+      "platform": "Windows x64 · Debug · launch check",
+      "version": "1.6",
+      "ipaSha256": "74efc6f5ea00502df2dfbaa243472daa013d0ee209edcbc373880b2af5761fab",
+      "buildSha256": "758578af3abb637c272315b2848c8536d1714bf98f7decf48c2ff50bb7d8a050",
+      "bundleId": "www.fishlabs.net.sbh",
+      "summary": "The Fishlabs logo appeared. The direct EAGL patch was active, but Snowboard Hero then stopped on a missing _sigsetjmp import.",
+      "checks": [
+        "Bundle www.fishlabs.net.sbh · 1.6",
+        "1 captured frames in 58.1 s. Process stopped by the test runner."
+      ],
+      "limits": "Fresh sandbox, up to four simultaneous tests. Guest or compositor samples only. Input, audio, saves, performance and Android compatibility were outside this check."
+    }
+  ],
+  "touchhle-12": [
+    {
+      "date": "2026-12-13",
+      "platform": "Windows x64 · Debug · launch check",
+      "version": "1.0.0",
+      "ipaSha256": "89bcd7ff06ffdf73d6e060b61361be8e8e7e2e6885717e3329db208a8b833ae8",
+      "buildSha256": "758578af3abb637c272315b2848c8536d1714bf98f7decf48c2ff50bb7d8a050",
+      "bundleId": "com.sega.sonic1",
+      "summary": "Sonic ran a demo without input. The counter reached 29 rings with a Touch Screen prompt. The last sample was black. Player control remains untested.",
+      "checks": [
+        "Bundle com.sega.sonic1 · 1.0.0",
+        "4 captured frames in 53.3 s. Process stopped by the test runner.",
+        "Samples differed. This alone does not establish gameplay."
+      ],
+      "limits": "Fresh sandbox, up to four simultaneous tests. Guest or compositor samples only. Input, audio, saves, performance and Android compatibility were outside this check."
+    }
+  ],
+  "superduper-uk-co-squareheadstudios-stardrift": [
+    {
+      "date": "2026-12-13",
+      "platform": "Windows x64 · Debug · launch check",
+      "version": "1.0.4",
+      "ipaSha256": "91db01e8283a9ad453b71bc5aa32fe47e73f0efef57813b8ad9823cdf0fa9b31",
+      "buildSha256": "758578af3abb637c272315b2848c8536d1714bf98f7decf48c2ff50bb7d8a050",
+      "bundleId": "uk.co.squareheadstudios.stardrift",
+      "summary": "The captured frames went from black to a dim startup screen. No menu confirmed.",
+      "checks": [
+        "Bundle uk.co.squareheadstudios.stardrift · 1.0.4",
+        "2 captured frames in 58.1 s. Process stopped by the test runner.",
+        "Samples differed. This alone does not establish gameplay."
+      ],
+      "limits": "Fresh sandbox, up to four simultaneous tests. Guest or compositor samples only. Input, audio, saves, performance and Android compatibility were outside this check.",
+      "appTitle": "Star Drift"
+    }
+  ],
+  "superduper-com-kabam-swat": [
+    {
+      "date": "2026-12-13",
+      "platform": "Windows x64 · Debug · launch check",
+      "version": "146592",
+      "ipaSha256": "c91a8b6bfd4cb036dd90c6edc73a796e1fd82052178bf191fe2888278f43009a",
+      "buildSha256": "758578af3abb637c272315b2848c8536d1714bf98f7decf48c2ff50bb7d8a050",
+      "bundleId": "com.kabam.swat",
+      "summary": "The only captured frame showed the Lucasfilm logo. No menu confirmed.",
+      "checks": [
+        "Bundle com.kabam.swat · 146592",
+        "1 captured frames in 58.1 s. Process stopped by the test runner."
+      ],
+      "limits": "Fresh sandbox, up to four simultaneous tests. Guest or compositor samples only. Input, audio, saves, performance and Android compatibility were outside this check.",
+      "appTitle": "Star Wars Uprising"
+    }
+  ],
+  "touchhle-1": [
+    {
+      "date": "2026-12-13",
+      "platform": "Windows x64 · Debug · launch check",
+      "version": "1.02",
+      "ipaSha256": "6bb838878b512a001c644db3b1064cf0b5329cea9e31ac5f9de1e008f52cf7f3",
+      "buildSha256": "758578af3abb637c272315b2848c8536d1714bf98f7decf48c2ff50bb7d8a050",
+      "bundleId": "com.ooi.supermonkeyball",
+      "summary": "Reached the Super Monkey Ball touch-the-screen prompt.",
+      "checks": [
+        "Bundle com.ooi.supermonkeyball · 1.02",
+        "4 captured frames in 53.3 s. Process stopped by the test runner.",
+        "Samples differed. This alone does not establish gameplay."
+      ],
+      "limits": "Fresh sandbox, up to four simultaneous tests. Guest or compositor samples only. Input, audio, saves, performance and Android compatibility were outside this check."
+    }
   ]
 }
