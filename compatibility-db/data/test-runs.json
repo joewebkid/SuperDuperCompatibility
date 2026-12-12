@@ -474,6 +474,17 @@
   "superduper-com-tapulous-coldplay": [
     {
       "date": "2026-12-13",
+      "platform": "POCO M2007J20CG · Android 12 · ARM64 Release",
+      "version": null,
+      "buildSha256": "5b97a2867bf5a3c866a641cee964b6a39d0f83af5db862e8cfdba7d21612b9e4",
+      "summary": "Two launches of Tap Tap Revenge Coldplay returned to the library. Android logged a native abort with a Java StackOverflowError in the emulator process on both attempts.",
+      "checks": [
+        "Native failure recorded by Android during the test. Cleanup verified."
+      ],
+      "limits": "Launch observation only. No gameplay, sound, performance or save verification. The exact revision launched from the phone library was not independently verified."
+    },
+    {
+      "date": "2026-12-13",
       "platform": "Windows x64 · Debug · launch check",
       "version": "1.0",
       "ipaSha256": "030636bf54facfb0d3d1dfd55fcb10011f771cb03adfaa4485a30354c9bd7d96",
@@ -886,6 +897,17 @@
   "touchhle-525": [
     {
       "date": "2026-12-13",
+      "platform": "POCO M2007J20CG · Android 12 · ARM64 Release",
+      "version": null,
+      "buildSha256": "5b97a2867bf5a3c866a641cee964b6a39d0f83af5db862e8cfdba7d21612b9e4",
+      "summary": "Heroes Lore reached a Notification dialog with an OK button and no visible message body.",
+      "checks": [
+        "Library launch in the test app. 2 on-device screenshots. Cleanup verified."
+      ],
+      "limits": "Launch observation only. No gameplay, sound, performance or save verification. The exact revision launched from the phone library was not independently verified."
+    },
+    {
+      "date": "2026-12-13",
       "platform": "Windows x64 · Debug · launch check",
       "version": "1.0.1",
       "ipaSha256": "56dd27225077df0afa61082d5e40590a7dea730c16d47ed6b7ea93f9725558f3",
@@ -1064,6 +1086,19 @@
     }
   ],
   "superduper-com-ea-masseffectinfiltrator-bv": [
+    {
+      "date": "2026-12-13",
+      "platform": "POCO M2007J20CG · Android 12 · ARM64 Release",
+      "version": null,
+      "buildSha256": "5b97a2867bf5a3c866a641cee964b6a39d0f83af5db862e8cfdba7d21612b9e4",
+      "summary": "Mass Effect Infiltrator showed a Server Unavailable dialog. The dialog was not dismissed.",
+      "checks": [
+        "Library launch in the test app. 2 on-device screenshots. Cleanup verified."
+      ],
+      "limits": "Launch observation only. No gameplay, sound, performance or save verification. The exact revision launched from the phone library was not independently verified.",
+      "appTitle": "Mass Effect Infiltrator",
+      "bundleId": "com.ea.masseffectinfiltrator.bv"
+    },
     {
       "date": "2026-12-13",
       "platform": "Windows x64 · Debug · launch check",
@@ -1308,6 +1343,17 @@
     }
   ],
   "superduper-ubi-048-ww": [
+    {
+      "date": "2026-12-13",
+      "platform": "POCO M2007J20CG · Android 12 · ARM64 Release",
+      "version": null,
+      "buildSha256": "5b97a2867bf5a3c866a641cee964b6a39d0f83af5db862e8cfdba7d21612b9e4",
+      "summary": "Prince of Persia Classic HD displayed Game Center account required and a cancellation message.",
+      "checks": [
+        "Library launch in the test app. 2 on-device screenshots. Cleanup verified."
+      ],
+      "limits": "Launch observation only. No gameplay, sound, performance or save verification. The exact revision launched from the phone library was not independently verified."
+    },
     {
       "date": "2026-12-13",
       "platform": "Windows x64 · Debug · launch check",
