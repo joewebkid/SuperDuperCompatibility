@@ -447,6 +447,20 @@
   "touchhle-56": [
     {
       "date": "2026-12-13",
+      "platform": "Windows x64 · Debug · isolated repeat",
+      "version": "2.7",
+      "ipaSha256": "fb5927ce8c82c74b5ee7a51acf32622419c06e5e4e2fe71ac9f9e08021feafd0",
+      "buildSha256": "758578af3abb637c272315b2848c8536d1714bf98f7decf48c2ff50bb7d8a050",
+      "bundleId": "com.idsoftware.Doom",
+      "summary": "DOOM 2.7 reproduced the missing _CAShow import while starting audio. The guest terminated after 2.6 seconds despite a host exit code of zero.",
+      "checks": [
+        "Bundle com.idsoftware.Doom · 2.7",
+        "Capture mode AUTO · 0 frames in 2.6 s."
+      ],
+      "limits": "Fresh sandbox, no concurrent games. Error popups disabled. No player input or Android rating change."
+    },
+    {
+      "date": "2026-12-13",
       "platform": "Windows x64 · Debug · launch check",
       "version": "2.7",
       "ipaSha256": "fb5927ce8c82c74b5ee7a51acf32622419c06e5e4e2fe71ac9f9e08021feafd0",
@@ -627,6 +641,20 @@
     }
   ],
   "superduper-com-ea-nfshp-bv": [
+    {
+      "date": "2026-12-13",
+      "platform": "Windows x64 · Debug · isolated repeat",
+      "version": "1.0.3",
+      "ipaSha256": "023d477f407ade2320be66c6ac973ece86a07bc00195a239238f1862623f4bf1",
+      "buildSha256": "758578af3abb637c272315b2848c8536d1714bf98f7decf48c2ff50bb7d8a050",
+      "bundleId": "com.ea.nfshp.bv",
+      "summary": "Direct EAGL samples showed the automatic acceleration tip and the speed and precision message after an initial black frame. The earlier black compositor frames alone did not establish a freeze. The race itself was not tested.",
+      "checks": [
+        "Bundle com.ea.nfshp.bv · 1.0.3",
+        "Capture mode EAGL · 3 frames in 55.4 s."
+      ],
+      "limits": "Fresh sandbox, no concurrent games. Error popups disabled. No player input or Android rating change."
+    },
     {
       "date": "2026-12-13",
       "platform": "Windows x64 · Debug · launch check",
