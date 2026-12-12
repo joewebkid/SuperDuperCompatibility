@@ -1187,5 +1187,142 @@
       ],
       "limits": "Fresh sandbox, up to four simultaneous tests. Guest or compositor samples only. Input, audio, saves, performance and Android compatibility were outside this check."
     }
+  ],
+  "superduper-com-turner-surgeon2": [
+    {
+      "date": "2026-12-13",
+      "platform": "Windows x64 · Debug · launch check",
+      "version": "2.3",
+      "ipaSha256": "051dd3284388f25b04750600edabfc8cdbfe361e2f2998709e708755bb116fb9",
+      "buildSha256": "758578af3abb637c272315b2848c8536d1714bf98f7decf48c2ff50bb7d8a050",
+      "bundleId": "com.turner.Surgeon2",
+      "summary": "Reached the Play Game and Buy Junk menu in Amateur Surgeon 2.",
+      "checks": [
+        "Bundle com.turner.Surgeon2 · 2.3",
+        "3 captured frames in 53.2 s. Process stopped by the test runner.",
+        "Samples differed. This alone does not establish gameplay."
+      ],
+      "limits": "Fresh sandbox, up to four simultaneous tests. Guest or compositor samples only. Input, audio, saves, performance and Android compatibility were outside this check.",
+      "appTitle": "Surgeon 2"
+    }
+  ],
+  "superduper-com-clapfootgames-tankhero": [
+    {
+      "date": "2026-12-13",
+      "platform": "Windows x64 · Debug · launch check",
+      "version": "1.1.2",
+      "ipaSha256": "bfcb83edf3a55b6ca000fa5e8cb2d7d4821d58411067eb3a522d410a38140823",
+      "buildSha256": "758578af3abb637c272315b2848c8536d1714bf98f7decf48c2ff50bb7d8a050",
+      "bundleId": "com.clapfootgames.tankhero",
+      "summary": "Reached the Tank Hero welcome screen with Continue.",
+      "checks": [
+        "Bundle com.clapfootgames.tankhero · 1.1.2",
+        "4 captured frames in 53.2 s. Process stopped by the test runner.",
+        "Samples differed. This alone does not establish gameplay."
+      ],
+      "limits": "Fresh sandbox, up to four simultaneous tests. Guest or compositor samples only. Input, audio, saves, performance and Android compatibility were outside this check.",
+      "appTitle": "Tank Hero"
+    }
+  ],
+  "superduper-com-tapulous-taptaptour": [
+    {
+      "date": "2026-12-13",
+      "platform": "Windows x64 · Debug · launch check",
+      "version": "2723",
+      "ipaSha256": "861ab5cf90c299cf3df9298674d54c9ed48baa0ed74d5ca5b13159d087359eb5",
+      "buildSha256": "758578af3abb637c272315b2848c8536d1714bf98f7decf48c2ff50bb7d8a050",
+      "bundleId": "com.tapulous.taptaptour",
+      "summary": "Tap Tap Tour stopped with a missing _CGPathAddEllipseInRect import before a frame was captured.",
+      "checks": [
+        "Bundle com.tapulous.taptaptour · 2723",
+        "0 captured frames in 58.1 s. Process stopped by the test runner."
+      ],
+      "limits": "Fresh sandbox, up to four simultaneous tests. Guest or compositor samples only. Input, audio, saves, performance and Android compatibility were outside this check."
+    }
+  ],
+  "touchhle-1378": [
+    {
+      "date": "2026-12-13",
+      "platform": "Windows x64 · Debug · launch check",
+      "version": "1.7",
+      "ipaSha256": "2064dae49b3bbca10c029a8862141c0d3da9418ff3d0430c11111f278bfb4ceb",
+      "buildSha256": "758578af3abb637c272315b2848c8536d1714bf98f7decf48c2ff50bb7d8a050",
+      "bundleId": "com.tapulous.TapTap",
+      "summary": "The log reached the Welcome to Tapulous dialog. No game frame was captured.",
+      "checks": [
+        "Bundle com.tapulous.TapTap · 1.7",
+        "0 captured frames in 58.1 s. Process stopped by the test runner."
+      ],
+      "limits": "Fresh sandbox, up to four simultaneous tests. Guest or compositor samples only. Input, audio, saves, performance and Android compatibility were outside this check."
+    }
+  ],
+  "touchhle-344": [
+    {
+      "date": "2026-12-13",
+      "platform": "Windows x64 · Debug · launch check",
+      "version": "1.0.4",
+      "ipaSha256": "1ceb2d524741f1d27f7a973d1a031b5cc1b011c4d481fed1b340403125a967fc",
+      "buildSha256": "758578af3abb637c272315b2848c8536d1714bf98f7decf48c2ff50bb7d8a050",
+      "bundleId": "com.gameloft.Terminator",
+      "summary": "Reached the Terminator language menu with English, German and French options.",
+      "checks": [
+        "Bundle com.gameloft.Terminator · 1.0.4",
+        "4 captured frames in 53.2 s. Process stopped by the test runner.",
+        "Samples differed. This alone does not establish gameplay."
+      ],
+      "limits": "Fresh sandbox, up to four simultaneous tests. Guest or compositor samples only. Input, audio, saves, performance and Android compatibility were outside this check."
+    }
+  ],
+  "superduper-hu-redshift-the-quest-hd": [
+    {
+      "date": "2026-12-13",
+      "platform": "Windows x64 · Debug · launch check",
+      "version": "8",
+      "ipaSha256": "d19ce786cd743b9008f41ccbdbcf22aa5a657d9bf89c22cd23f3869ec70d822e",
+      "buildSha256": "758578af3abb637c272315b2848c8536d1714bf98f7decf48c2ff50bb7d8a050",
+      "bundleId": "hu.redshift.The-Quest-HD",
+      "summary": "The Quest HD showed a stable main menu with Start New Game and Settings.",
+      "checks": [
+        "Bundle hu.redshift.The-Quest-HD · 8",
+        "3 captured frames in 53.2 s. Process stopped by the test runner.",
+        "All samples were identical."
+      ],
+      "limits": "Fresh sandbox, up to four simultaneous tests. Guest or compositor samples only. Input, audio, saves, performance and Android compatibility were outside this check."
+    }
+  ],
+  "superduper-com-ea-sims3inc": [
+    {
+      "date": "2026-12-13",
+      "platform": "Windows x64 · Debug · launch check",
+      "version": "1.0.85",
+      "ipaSha256": "1d3ab41e9ff939bb1dbef78a8e094b4be37cb55e276546a3836da31a86ea2476",
+      "buildSha256": "758578af3abb637c272315b2848c8536d1714bf98f7decf48c2ff50bb7d8a050",
+      "bundleId": "com.ea.sims3inc",
+      "summary": "The Sims 3 showed language selection with English checked.",
+      "checks": [
+        "Bundle com.ea.sims3inc · 1.0.85",
+        "4 captured frames in 53.2 s. Process stopped by the test runner.",
+        "All samples were identical."
+      ],
+      "limits": "Fresh sandbox, up to four simultaneous tests. Guest or compositor samples only. Input, audio, saves, performance and Android compatibility were outside this check."
+    }
+  ],
+  "superduper-com-gameloft-amazingspiderman": [
+    {
+      "date": "2026-12-13",
+      "platform": "Windows x64 · Debug · launch check",
+      "version": "1.0.3",
+      "ipaSha256": "c99765021f7351ac0016672a8167cf0c0c987173476ab6849a8a77b15f7dbd36",
+      "buildSha256": "758578af3abb637c272315b2848c8536d1714bf98f7decf48c2ff50bb7d8a050",
+      "bundleId": "com.gameloft.AmazingSpiderMan",
+      "summary": "A Russian title image appeared after an earlier black frame. The log also recorded a failed network request. No interactive menu confirmed.",
+      "checks": [
+        "Bundle com.gameloft.AmazingSpiderMan · 1.0.3",
+        "2 captured frames in 54.7 s. Process stopped by the test runner.",
+        "Samples differed. This alone does not establish gameplay."
+      ],
+      "limits": "Fresh sandbox, up to four simultaneous tests. Guest or compositor samples only. Input, audio, saves, performance and Android compatibility were outside this check.",
+      "appTitle": "The Amazing Spider-Man"
+    }
   ]
 }
