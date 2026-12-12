@@ -638,6 +638,17 @@
   "superduper-www-fishlabs-net-gof2hd": [
     {
       "date": "2026-12-13",
+      "platform": "POCO M2007J20CG · Android 12 · ARM64 Release",
+      "version": null,
+      "buildSha256": "5b97a2867bf5a3c866a641cee964b6a39d0f83af5db862e8cfdba7d21612b9e4",
+      "summary": "GOF2 HD advanced from a dark frame to the ABYSS Engine logo in the emulator. No main menu or flight confirmed.",
+      "checks": [
+        "Library launch in the test app. 2 on-device screenshots. Cleanup verified."
+      ],
+      "limits": "Launch observation only. No gameplay, sound, performance or save verification. The exact revision launched from the phone library was not independently verified."
+    },
+    {
+      "date": "2026-12-13",
       "platform": "Windows x64 · Debug · isolated repeat",
       "version": "1.1.4",
       "ipaSha256": "db4c28f9b4494a5e6f27979aa6bb7a9f49fb4c90896d8ed87fbb35f0e8801e02",
@@ -729,6 +740,17 @@
     }
   ],
   "superduper-com-ea-nfshp-bv": [
+    {
+      "date": "2026-12-13",
+      "platform": "POCO M2007J20CG · Android 12 · ARM64 Release",
+      "version": null,
+      "buildSha256": "5b97a2867bf5a3c866a641cee964b6a39d0f83af5db862e8cfdba7d21612b9e4",
+      "summary": "Hot Pursuit remained dark during the short sample apart from an emulator overlay. No visible menu or race confirmed.",
+      "checks": [
+        "Library launch in the test app. 2 on-device screenshots. Cleanup verified."
+      ],
+      "limits": "Launch observation only. No gameplay, sound, performance or save verification. The exact revision launched from the phone library was not independently verified."
+    },
     {
       "date": "2026-12-13",
       "platform": "Windows x64 · Debug · isolated repeat",
@@ -1630,6 +1652,19 @@
     }
   ],
   "superduper-com-eutechnyx-sov": [
+    {
+      "date": "2026-12-13",
+      "platform": "POCO M2007J20CG · Android 12 · ARM64 Release",
+      "version": "1.21",
+      "buildSha256": "5b97a2867bf5a3c866a641cee964b6a39d0f83af5db862e8cfdba7d21612b9e4",
+      "summary": "Storm of Vengeance stopped on _NSZoneFromPointer. Windows also reported this missing import.",
+      "checks": [
+        "Local guest failure report confirmed the bundle and version. Cleanup verified."
+      ],
+      "limits": "Guest stopped in the tested build. No change to the historical Android rating.",
+      "appTitle": "Warhammer 40,000 Storm of Vengeance",
+      "bundleId": "com.Eutechnyx.SoV"
+    },
     {
       "date": "2026-12-13",
       "platform": "Windows x64 · Debug · launch check",
