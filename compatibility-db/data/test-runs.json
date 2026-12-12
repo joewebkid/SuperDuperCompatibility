@@ -1460,5 +1460,124 @@
       ],
       "limits": "Fresh sandbox, up to four simultaneous tests. Guest or compositor samples only. Input, audio, saves, performance and Android compatibility were outside this check."
     }
+  ],
+  "superduper-uk-co-rodeogames-warhammerquest": [
+    {
+      "date": "2026-12-13",
+      "platform": "Windows x64 · Debug · launch check",
+      "version": "3",
+      "ipaSha256": "e945c70c3f06c7677a23edf8125224203d3f252d37408a16b46eae3ab15f6a62",
+      "buildSha256": "758578af3abb637c272315b2848c8536d1714bf98f7decf48c2ff50bb7d8a050",
+      "bundleId": "uk.co.rodeogames.warhammerquest",
+      "summary": "Warhammer Quest called abort() before a frame could be captured.",
+      "checks": [
+        "Bundle uk.co.rodeogames.warhammerquest · 3",
+        "0 captured frames in 58.1 s. Process stopped by the test runner."
+      ],
+      "limits": "Fresh sandbox, up to four simultaneous tests. Guest or compositor samples only. Input, audio, saves, performance and Android compatibility were outside this check.",
+      "appTitle": "Warhammer Quest"
+    }
+  ],
+  "superduper-com-eutechnyx-sov": [
+    {
+      "date": "2026-12-13",
+      "platform": "Windows x64 · Debug · launch check",
+      "version": "1.21",
+      "ipaSha256": "e786d6b414c4c5651d81c2a046670bc633256c3fa2ea8c2da13d14339120c7de",
+      "buildSha256": "758578af3abb637c272315b2848c8536d1714bf98f7decf48c2ff50bb7d8a050",
+      "bundleId": "com.Eutechnyx.SoV",
+      "summary": "Storm of Vengeance stopped on a missing _NSZoneFromPointer import.",
+      "checks": [
+        "Bundle com.Eutechnyx.SoV · 1.21",
+        "0 captured frames in 58.2 s. Process stopped by the test runner."
+      ],
+      "limits": "Fresh sandbox, up to four simultaneous tests. Guest or compositor samples only. Input, audio, saves, performance and Android compatibility were outside this check.",
+      "appTitle": "Warhammer 40,000 Storm of Vengeance"
+    }
+  ],
+  "touchhle-58": [
+    {
+      "date": "2026-12-13",
+      "platform": "Windows x64 · Debug · launch check",
+      "version": "1.1.1",
+      "ipaSha256": "660678a6395201749e922bed97f531db8016f9ddc5f08d0cb224d2535a2bc1e4",
+      "buildSha256": "758578af3abb637c272315b2848c8536d1714bf98f7decf48c2ff50bb7d8a050",
+      "bundleId": "com.eamobile.wolfbv",
+      "summary": "Wolfenstein RPG reached an introductory text sequence over a castle scene.",
+      "checks": [
+        "Bundle com.eamobile.wolfbv · 1.1.1",
+        "4 captured frames in 53.3 s. Process stopped by the test runner.",
+        "Samples differed. This alone does not establish gameplay."
+      ],
+      "limits": "Fresh sandbox, up to four simultaneous tests. Guest or compositor samples only. Input, audio, saves, performance and Android compatibility were outside this check."
+    }
+  ],
+  "touchhle-4": [
+    {
+      "date": "2026-12-13",
+      "platform": "Windows x64 · Debug · launch check",
+      "version": "1.2",
+      "ipaSha256": "952024291d95a90687e5be4f57af9f1a173c3986dfd14d184641f9f527b0e0a5",
+      "buildSha256": "758578af3abb637c272315b2848c8536d1714bf98f7decf48c2ff50bb7d8a050",
+      "bundleId": "com.idsoftware.wolf3d",
+      "summary": "Reached the Wolfenstein 3D Platinum menu with Resume, New Game and Settings.",
+      "checks": [
+        "Bundle com.idsoftware.wolf3d · 1.2",
+        "4 captured frames in 53.2 s. Process stopped by the test runner.",
+        "All samples were identical."
+      ],
+      "limits": "Fresh sandbox, up to four simultaneous tests. Guest or compositor samples only. Input, audio, saves, performance and Android compatibility were outside this check."
+    }
+  ],
+  "superduper-com-secretexit-zenbound1": [
+    {
+      "date": "2026-12-13",
+      "platform": "Windows x64 · Debug · launch check",
+      "version": "1.5.0",
+      "ipaSha256": "631bfd730339dd8f9ab37ff3a404cc49a30c85cc5da418267d102d98b72a3d0e",
+      "buildSha256": "758578af3abb637c272315b2848c8536d1714bf98f7decf48c2ff50bb7d8a050",
+      "bundleId": "com.secretexit.zenbound1",
+      "summary": "Zen Bound reached the menu with the trees of Reflection, Challenge and Nostalgia.",
+      "checks": [
+        "Bundle com.secretexit.zenbound1 · 1.5.0",
+        "3 captured frames in 53.3 s. Process stopped by the test runner.",
+        "Samples differed. This alone does not establish gameplay."
+      ],
+      "limits": "Fresh sandbox, up to four simultaneous tests. Guest or compositor samples only. Input, audio, saves, performance and Android compatibility were outside this check."
+    }
+  ],
+  "touchhle-347": [
+    {
+      "date": "2026-12-13",
+      "platform": "Windows x64 · Debug · launch check",
+      "version": "1.0.0",
+      "ipaSha256": "a972e3b1c46a46843e0d17c1a280595a9b510b217e7f265a696eeb347e36c09c",
+      "buildSha256": "758578af3abb637c272315b2848c8536d1714bf98f7decf48c2ff50bb7d8a050",
+      "bundleId": "com.gameloft.ZombieInfection",
+      "summary": "Zombie Infection reached language selection, including Russian.",
+      "checks": [
+        "Bundle com.gameloft.ZombieInfection · 1.0.0",
+        "3 captured frames in 53.2 s. Process stopped by the test runner.",
+        "Samples differed. This alone does not establish gameplay."
+      ],
+      "limits": "Fresh sandbox, up to four simultaneous tests. Guest or compositor samples only. Input, audio, saves, performance and Android compatibility were outside this check."
+    }
+  ],
+  "touchhle-2": [
+    {
+      "date": "2026-12-13",
+      "platform": "Windows x64 · Debug · launch check",
+      "version": "1.0",
+      "ipaSha256": "053d69277f420538dfec6d815bbe1ea8f4c2deb105f104ceed99a8a08af1cba6",
+      "buildSha256": "758578af3abb637c272315b2848c8536d1714bf98f7decf48c2ff50bb7d8a050",
+      "bundleId": "com.vgmobile.cnk2",
+      "summary": "Reached language selection with English, French, Italian, German and Spanish.",
+      "checks": [
+        "Bundle com.vgmobile.cnk2 · 1.0",
+        "4 captured frames in 53.2 s. Process stopped by the test runner.",
+        "Samples differed. This alone does not establish gameplay."
+      ],
+      "limits": "Fresh sandbox, up to four simultaneous tests. Guest or compositor samples only. Input, audio, saves, performance and Android compatibility were outside this check."
+    }
   ]
 }
