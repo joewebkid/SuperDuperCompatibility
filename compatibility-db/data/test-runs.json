@@ -327,6 +327,17 @@
   "touchhle-469": [
     {
       "date": "2026-12-13",
+      "platform": "POCO M2007J20CG · Android 12 · ARM64 Release",
+      "version": null,
+      "buildSha256": "5b97a2867bf5a3c866a641cee964b6a39d0f83af5db862e8cfdba7d21612b9e4",
+      "summary": "Reached the Yes or No sound prompt in portrait mode without choosing either option.",
+      "checks": [
+        "Library launch in the test app. 2 on-device screenshots. Cleanup verified."
+      ],
+      "limits": "Launch observation only. No gameplay, sound, performance or save verification. The exact revision launched from the phone library was not independently verified."
+    },
+    {
+      "date": "2026-12-13",
       "platform": "Windows x64 · Debug · launch check",
       "version": "1.0.5",
       "ipaSha256": "2c143990cf82b28c2e1a374eb37adf8384a876a7717be13d6d491ca4639b850b",
@@ -342,6 +353,17 @@
     }
   ],
   "touchhle-470": [
+    {
+      "date": "2026-12-13",
+      "platform": "POCO M2007J20CG · Android 12 · ARM64 Release",
+      "version": null,
+      "buildSha256": "5b97a2867bf5a3c866a641cee964b6a39d0f83af5db862e8cfdba7d21612b9e4",
+      "summary": "The Gameloft logo gave way to the nine-flag language screen.",
+      "checks": [
+        "Library launch in the test app. 2 on-device screenshots. Cleanup verified."
+      ],
+      "limits": "Launch observation only. No gameplay, sound, performance or save verification. The exact revision launched from the phone library was not independently verified."
+    },
     {
       "date": "2026-12-13",
       "platform": "Windows x64 · Debug · launch check",
@@ -457,6 +479,19 @@
   "superduper-com-trinitigame-callofminizombies": [
     {
       "date": "2026-12-13",
+      "platform": "POCO M2007J20CG · Android 12 · ARM64 Release",
+      "version": null,
+      "buildSha256": "5b97a2867bf5a3c866a641cee964b6a39d0f83af5db862e8cfdba7d21612b9e4",
+      "summary": "Call of Mini Zombies reached the VS promotion after an initial dark frame.",
+      "checks": [
+        "Library launch in the test app. 2 on-device screenshots. Cleanup verified."
+      ],
+      "limits": "Launch observation only. No gameplay, sound, performance or save verification. The exact revision launched from the phone library was not independently verified.",
+      "appTitle": "Call of Mini Zombies",
+      "bundleId": "com.trinitigame.callofminizombies"
+    },
+    {
+      "date": "2026-12-13",
       "platform": "Windows x64 · Debug · launch check",
       "version": "3.0.1",
       "ipaSha256": "d1da0cf64c47dea5e74ee37d29791c11e779131b38431442192c1041e95c0d83",
@@ -475,6 +510,19 @@
   "superduper-pl-idreams-canknockdown3": [
     {
       "date": "2026-12-13",
+      "platform": "POCO M2007J20CG · Android 12 · ARM64 Release",
+      "version": null,
+      "buildSha256": "5b97a2867bf5a3c866a641cee964b6a39d0f83af5db862e8cfdba7d21612b9e4",
+      "summary": "Can Knockdown 3 showed the Infinite Dreams logo in both samples. No menu confirmed.",
+      "checks": [
+        "Library launch in the test app. 2 on-device screenshots. Cleanup verified."
+      ],
+      "limits": "Launch observation only. No gameplay, sound, performance or save verification. The exact revision launched from the phone library was not independently verified.",
+      "appTitle": "Can Knockdown 3",
+      "bundleId": "pl.idreams.CanKnockdown3"
+    },
+    {
+      "date": "2026-12-13",
       "platform": "Windows x64 · Debug · launch check",
       "version": "1.30",
       "ipaSha256": "146c88d386345365722f93dd043237c00ec40e689b22d6b6f54fc7f6c0d09da6",
@@ -490,6 +538,17 @@
     }
   ],
   "touchhle-281": [
+    {
+      "date": "2026-12-13",
+      "platform": "POCO M2007J20CG · Android 12 · ARM64 Release",
+      "version": null,
+      "buildSha256": "5b97a2867bf5a3c866a641cee964b6a39d0f83af5db862e8cfdba7d21612b9e4",
+      "summary": "Reached the six-flag language selection screen in Castle of Magic.",
+      "checks": [
+        "Library launch in the test app. 2 on-device screenshots. Cleanup verified."
+      ],
+      "limits": "Launch observation only. No gameplay, sound, performance or save verification. The exact revision launched from the phone library was not independently verified."
+    },
     {
       "date": "2026-12-13",
       "platform": "Windows x64 · Debug · launch check",
