@@ -10,6 +10,23 @@ function escapeHtml(value) {
     .replaceAll("'", "&#039;");
 }
 
+function testHistory(runs) {
+  if (!runs?.length) return "";
+  return `<section class="content-section" id="test-history">
+    <div class="section-heading"><div><p class="section-kicker">TEST HISTORY</p>
+      <h2>Recent checks</h2></div></div>
+    <p class="muted">These checks do not change the Android rating.</p>
+    <div class="report-cards">${runs.map((run) => `
+      <article class="report-card">
+        <p class="muted">${escapeHtml(run.date)} · ${escapeHtml(run.version || "Version unconfirmed")}</p>
+        <h3>${escapeHtml(run.platform)}</h3>
+        <p>${escapeHtml(run.summary)}</p>
+        <ul>${run.checks.map((item) => `<li>${escapeHtml(item)}</li>`).join("")}</ul>
+        <p class="muted">${escapeHtml(run.limits)}</p>
+      </article>`).join("")}</div>
+  </section>`;
+}
+
 function stars(rating, source = "superduper") {
   if (!Number.isInteger(rating)) return "—";
   const value = Math.max(0, Math.min(5, rating));
@@ -178,6 +195,7 @@ async function load() {
         <div class="section-heading"><div><p class="section-kicker">VERIFIED HERE</p><h2>Super Duper Android reports</h2></div></div>
         ${androidRecords.length ? `<div class="report-cards">${androidRecords.map(reportCard).join("")}</div>` : "<p class=\"empty-section\">Untested on Super Duper. Submit the first Android report for this app.</p>"}
       </section>
+      ${testHistory(app.testRuns)}
       ${ipaReleases.length ? `<section class="content-section"><div class="section-heading"><div><p class="section-kicker">OFFICIAL OR AUTHORISED</p><h2>IPA downloads</h2></div></div><p class="muted">Verify the SHA-256 hash after downloading. Only archives whose distribution rights are documented are listed here.</p><div class="report-cards">${ipaReleases.map(ipaReleaseCard).join("")}</div></section>` : ""}
       <section class="content-section">
         <div class="section-heading"><div><p class="section-kicker">COMMUNITY MEDIA</p><h2>Screenshots</h2></div><a href="${submitUrl}">Add screenshot ↗</a></div>

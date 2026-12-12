@@ -1,0 +1,43 @@
+{
+  "touchhle-1260": [
+    {
+      "date": "2026-12-12",
+      "platform": "POCO M2007J20CG · Android 12 · ARM64 Release",
+      "version": null,
+      "buildSha256": "5b97a2867bf5a3c866a641cee964b6a39d0f83af5db862e8cfdba7d21612b9e4",
+      "summary": "5/5 final scenarios passed in the test app. The installed APK matched the build. All 233 Android JVM tests passed separately. The phone IPA version was not independently verified.",
+      "checks": [
+        "Cold launch to the main menu (35.673 s)",
+        "Optionen and back (42.138 s)",
+        "Spiel starten to campaign selection and back (50.809 s)",
+        "Home and return to the game menu (78.081 s)",
+        "Emulator settings and back to the library (14.571 s)"
+      ],
+      "limits": "Times include automation and screen recognition. Three earlier scripts timed out at the German audio prompt until they recognised Ton An. No new crash or ANR detected in the final runs. Standard 480 × 320 layout. Flight, widescreen, physical controller, audio quality, saves and FPS remain untested in this session."
+    },
+    {
+      "date": "2026-12-11",
+      "platform": "Windows · automatic menu discovery",
+      "version": "1.1.5",
+      "summary": "Starting with no map, the runner found 7 screens and 6 transitions. Three independent replays passed all 7 checkpoints.",
+      "checks": [
+        "Audio On → Touch → Start Game → New Campaign → Next → Next",
+        "Reached the Eden Prime introduction. Removing the first tap caused the expected timeout at checkpoint 2."
+      ],
+      "limits": "Exploration stopped at the seven-screen limit. Remaining menu branches and combat were outside this run.",
+      "ipaSha256": "d777c364af2e8edbf371f2e665f9e4b6aa8470bcbd795b0a742c5c3244789598"
+    },
+    {
+      "date": "2026-12-10",
+      "platform": "Windows x64 · optional widescreen patch",
+      "version": "1.1.5",
+      "summary": "Both layouts reached the first flight at 14.4 km. The wider view added 44 columns on each side (480 × 320 to 568 × 320).",
+      "checks": [
+        "HUD taps triggered fire, boost, pause and resume.",
+        "Virtual SDL controller tested steering, A for fire, Y for boost and Start for pause."
+      ],
+      "limits": "The decorative frame has gaps near the right edge. Missile and weapon selection were unavailable. Physical gamepad and Android widescreen still need testing.",
+      "ipaSha256": "d777c364af2e8edbf371f2e665f9e4b6aa8470bcbd795b0a742c5c3244789598"
+    }
+  ]
+}

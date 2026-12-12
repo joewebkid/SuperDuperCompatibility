@@ -110,6 +110,17 @@ for (const app of catalogue.apps) {
   app.android.reportCount = reports.length;
   app.versions = Math.max(app.versions ?? 0, new Set(reports.map((record) => record.version)).size);
 }
+// Cross-platform checks are independent of version-specific Android ratings.
+const runsByApp = JSON.parse(await readFile(path.join(root, "data", "test-runs.json"), "utf8"));
+for (const [id, runs] of Object.entries(runsByApp)) {
+  const app = catalogue.apps.find((item) => item.id === id);
+  if (!app || !Array.isArray(runs) || runs.some((run) =>
+    !run.date || !run.platform || !run.summary || !run.limits || !Array.isArray(run.checks))) {
+    throw new Error(`Invalid test history for ${id}`);
+  }
+  app.testRuns = runs;
+}
+
 catalogue.apps.sort((left, right) => left.title.localeCompare(right.title));
 await writeFile(path.join(dist, "data", "index.json"), JSON.stringify(catalogue, null, 2) + "\n", "utf8");
 
