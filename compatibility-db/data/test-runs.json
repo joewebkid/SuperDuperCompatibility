@@ -58,6 +58,17 @@
   "touchhle-274": [
     {
       "date": "2026-12-13",
+      "platform": "POCO M2007J20CG · Android 12 · ARM64 Release",
+      "version": "1.1",
+      "buildSha256": "5b97a2867bf5a3c866a641cee964b6a39d0f83af5db862e8cfdba7d21612b9e4",
+      "summary": "Orions 1.1 reached New, Load and Instructions. The launch failure did not recur on this POCO or the Windows build tested today.",
+      "checks": [
+        "Library launch in the test app. 3 on-device screenshots. Cleanup verified."
+      ],
+      "limits": "Launch observation only. No gameplay, sound, performance or save verification. Version visible on the title screen."
+    },
+    {
+      "date": "2026-12-13",
       "platform": "Windows x64 · Debug · launch check",
       "version": "1.1",
       "ipaSha256": "f3630157aad0b77df019d89ade445a26a59f824ddf12a39845839d687443c9d3",
@@ -73,6 +84,17 @@
     }
   ],
   "superduper-com-chillingo-orions2": [
+    {
+      "date": "2026-12-13",
+      "platform": "POCO M2007J20CG · Android 12 · ARM64 Release",
+      "version": "1.0",
+      "buildSha256": "5b97a2867bf5a3c866a641cee964b6a39d0f83af5db862e8cfdba7d21612b9e4",
+      "summary": "Orions 2 v1.0 advanced from the Moregames logo to the main menu with New, Load and Deck. Both the phone and Windows reached this screen.",
+      "checks": [
+        "Library launch in the test app. 2 on-device screenshots. Cleanup verified."
+      ],
+      "limits": "Launch observation only. No gameplay, sound, performance or save verification. Version visible on the title screen."
+    },
     {
       "date": "2026-12-13",
       "platform": "Windows x64 · Debug · launch check",
