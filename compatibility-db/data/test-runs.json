@@ -1,6 +1,21 @@
 {
   "touchhle-1260": [
     {
+      "date": "2026-12-13",
+      "platform": "Windows x64 · Debug · launch check",
+      "version": "1.1.5",
+      "ipaSha256": "d777c364af2e8edbf371f2e665f9e4b6aa8470bcbd795b0a742c5c3244789598",
+      "buildSha256": "758578af3abb637c272315b2848c8536d1714bf98f7decf48c2ff50bb7d8a050",
+      "bundleId": "www.fishlabs.net.GalaxyOnFire",
+      "summary": "Reached the Enable Audio prompt. This launch check stopped before choosing Audio On or Audio Off.",
+      "checks": [
+        "Bundle www.fishlabs.net.GalaxyOnFire · 1.1.5",
+        "4 captured frames in 54.9 s. Process stopped by the test runner.",
+        "Samples differed. This alone does not establish gameplay."
+      ],
+      "limits": "Fresh sandbox, up to four simultaneous tests. Guest or compositor samples only. Input, audio, saves, performance and Android compatibility were outside this check."
+    },
+    {
       "date": "2026-12-12",
       "platform": "POCO M2007J20CG · Android 12 · ARM64 Release",
       "version": null,
@@ -376,6 +391,189 @@
       ],
       "limits": "Fresh sandbox, up to four simultaneous tests. Guest or compositor samples only. Input, audio, saves, performance and Android compatibility were outside this check.",
       "appTitle": "Can Knockdown 3"
+    }
+  ],
+  "touchhle-281": [
+    {
+      "date": "2026-12-13",
+      "platform": "Windows x64 · Debug · launch check",
+      "version": "1.0.4",
+      "ipaSha256": "6cf0dfdd91534f19e58c06ea577dbb7aa4d6fd4cf915f654fa98c8df270f4f44",
+      "buildSha256": "758578af3abb637c272315b2848c8536d1714bf98f7decf48c2ff50bb7d8a050",
+      "bundleId": "com.gameloft.CastleofMagic",
+      "summary": "Reached the six-flag language selection screen.",
+      "checks": [
+        "Bundle com.gameloft.CastleofMagic · 1.0.4",
+        "4 captured frames in 53.3 s. Process stopped by the test runner.",
+        "Samples differed. This alone does not establish gameplay."
+      ],
+      "limits": "Fresh sandbox, up to four simultaneous tests. Guest or compositor samples only. Input, audio, saves, performance and Android compatibility were outside this check."
+    }
+  ],
+  "touchhle-298": [
+    {
+      "date": "2026-12-13",
+      "platform": "Windows x64 · Debug · launch check",
+      "version": "1.1.6",
+      "ipaSha256": "8515ca66978270e113d16a234906391efbe7ae9aecb565e53937e0cdb4ccd589",
+      "buildSha256": "758578af3abb637c272315b2848c8536d1714bf98f7decf48c2ff50bb7d8a050",
+      "bundleId": "com.com2us.inotia",
+      "summary": "Reached the User Agreement screen. No choice was made.",
+      "checks": [
+        "Bundle com.com2us.inotia · 1.1.6",
+        "4 captured frames in 53.4 s. Process stopped by the test runner.",
+        "Samples differed. This alone does not establish gameplay."
+      ],
+      "limits": "Fresh sandbox, up to four simultaneous tests. Guest or compositor samples only. Input, audio, saves, performance and Android compatibility were outside this check."
+    }
+  ],
+  "superduper-com-com2us-feanor2": [
+    {
+      "date": "2026-12-13",
+      "platform": "Windows x64 · Debug · launch check",
+      "version": "1.0.4",
+      "ipaSha256": "370401a411f16adce4370313c38b00805a61f407e48ab91ef2affabb32becd5f",
+      "buildSha256": "758578af3abb637c272315b2848c8536d1714bf98f7decf48c2ff50bb7d8a050",
+      "bundleId": "com.com2us.feanor2",
+      "summary": "Reached the Legend of Feanor touch-to-start screen.",
+      "checks": [
+        "Bundle com.com2us.feanor2 · 1.0.4",
+        "4 captured frames in 53.2 s. Process stopped by the test runner.",
+        "Samples differed. This alone does not establish gameplay."
+      ],
+      "limits": "Fresh sandbox, up to four simultaneous tests. Guest or compositor samples only. Input, audio, saves, performance and Android compatibility were outside this check."
+    }
+  ],
+  "touchhle-56": [
+    {
+      "date": "2026-12-13",
+      "platform": "Windows x64 · Debug · launch check",
+      "version": "2.7",
+      "ipaSha256": "fb5927ce8c82c74b5ee7a51acf32622419c06e5e4e2fe71ac9f9e08021feafd0",
+      "buildSha256": "758578af3abb637c272315b2848c8536d1714bf98f7decf48c2ff50bb7d8a050",
+      "bundleId": "com.idsoftware.Doom",
+      "summary": "DOOM 2.7 stopped while setting up audio. The log reported the missing _CAShow import before the menu.",
+      "checks": [
+        "Bundle com.idsoftware.Doom · 2.7",
+        "0 captured frames in 58.3 s. Process stopped by the test runner."
+      ],
+      "limits": "Fresh sandbox, up to four simultaneous tests. Guest or compositor samples only. Input, audio, saves, performance and Android compatibility were outside this check."
+    }
+  ],
+  "superduper-com-joybits-doodlecreatures-ipad": [
+    {
+      "date": "2026-12-13",
+      "platform": "Windows x64 · Debug · launch check",
+      "version": "2.0.5",
+      "ipaSha256": "4a8d825b7079884ea74833e14d59ea27d74038402d50e4016182e985391c974f",
+      "buildSha256": "758578af3abb637c272315b2848c8536d1714bf98f7decf48c2ff50bb7d8a050",
+      "bundleId": "com.joybits.doodlecreatures-ipad",
+      "summary": "Reached the Doodle Creatures title screen.",
+      "checks": [
+        "Bundle com.joybits.doodlecreatures-ipad · 2.0.5",
+        "4 captured frames in 53.6 s. Process stopped by the test runner.",
+        "Samples differed. This alone does not establish gameplay."
+      ],
+      "limits": "Fresh sandbox, up to four simultaneous tests. Guest or compositor samples only. Input, audio, saves, performance and Android compatibility were outside this check.",
+      "appTitle": "Doodle Creatures (iPad)"
+    }
+  ],
+  "superduper-com-joybits-doodletanks": [
+    {
+      "date": "2026-12-13",
+      "platform": "Windows x64 · Debug · launch check",
+      "version": "1.0.0",
+      "ipaSha256": "91a2a4028a2a0abc4849605bdfa27b04bf7d8f4d0db0c7f7f6fcdcd6648fcedd",
+      "buildSha256": "758578af3abb637c272315b2848c8536d1714bf98f7decf48c2ff50bb7d8a050",
+      "bundleId": "com.joybits.doodletanks",
+      "summary": "The only captured frame showed Doodle Tanks loading.",
+      "checks": [
+        "Bundle com.joybits.doodletanks · 1.0.0",
+        "1 captured frames in 58.3 s. Process stopped by the test runner."
+      ],
+      "limits": "Fresh sandbox, up to four simultaneous tests. Guest or compositor samples only. Input, audio, saves, performance and Android compatibility were outside this check.",
+      "appTitle": "Doodle Tanks (iPhone)"
+    }
+  ],
+  "superduper-com-joybits-doodletankshd": [
+    {
+      "date": "2026-12-13",
+      "platform": "Windows x64 · Debug · launch check",
+      "version": "1.0.20",
+      "ipaSha256": "3bc4e4adfdd552bfabf91267b483d9a0a0f74e222793380d7d5898b452915533",
+      "buildSha256": "758578af3abb637c272315b2848c8536d1714bf98f7decf48c2ff50bb7d8a050",
+      "bundleId": "com.joybits.doodletankshd",
+      "summary": "The only captured frame showed the Doodle Tanks title.",
+      "checks": [
+        "Bundle com.joybits.doodletankshd · 1.0.20",
+        "1 captured frames in 58.1 s. Process stopped by the test runner."
+      ],
+      "limits": "Fresh sandbox, up to four simultaneous tests. Guest or compositor samples only. Input, audio, saves, performance and Android compatibility were outside this check."
+    },
+    {
+      "date": "2026-12-13",
+      "platform": "Windows x64 · Debug · launch check",
+      "version": "1.0.4",
+      "ipaSha256": "99696c7a27d3094ffd2f9285db57bde7400ce507fc057a339795d27331da1463",
+      "buildSha256": "758578af3abb637c272315b2848c8536d1714bf98f7decf48c2ff50bb7d8a050",
+      "bundleId": "com.joybits.doodletankshd",
+      "summary": "The only captured frame showed Doodle Tanks loading.",
+      "checks": [
+        "Bundle com.joybits.doodletankshd · 1.0.4",
+        "1 captured frames in 58.1 s. Process stopped by the test runner."
+      ],
+      "limits": "Fresh sandbox, up to four simultaneous tests. Guest or compositor samples only. Input, audio, saves, performance and Android compatibility were outside this check."
+    }
+  ],
+  "superduper-hb-doomanddestiny": [
+    {
+      "date": "2026-12-13",
+      "platform": "Windows x64 · Debug · launch check",
+      "version": "1.7.9.11",
+      "ipaSha256": "f4783cab592dc0fae1dc02c8461246e3dd686fd6e7c3e762a3ddb5ebe452057d",
+      "buildSha256": "758578af3abb637c272315b2848c8536d1714bf98f7decf48c2ff50bb7d8a050",
+      "bundleId": "hb.doomanddestiny",
+      "summary": "The guest called abort() before a frame could be captured.",
+      "checks": [
+        "Bundle hb.doomanddestiny · 1.7.9.11",
+        "0 captured frames in 58.3 s. Process stopped by the test runner."
+      ],
+      "limits": "Fresh sandbox, up to four simultaneous tests. Guest or compositor samples only. Input, audio, saves, performance and Android compatibility were outside this check.",
+      "appTitle": "Doom and Destiny"
+    }
+  ],
+  "superduper-com-bigbluebubble-elvenchronicles": [
+    {
+      "date": "2026-12-13",
+      "platform": "Windows x64 · Debug · launch check",
+      "version": "1.0",
+      "ipaSha256": "e8bea3df5a5e6d2ac7f5bf1f169c3f0d0659009b7938492d694a4e04dcb55731",
+      "buildSha256": "758578af3abb637c272315b2848c8536d1714bf98f7decf48c2ff50bb7d8a050",
+      "bundleId": "com.bigbluebubble.ElvenChronicles",
+      "summary": "Reached the Elven Chronicles menu with New Game, Help and Credits.",
+      "checks": [
+        "Bundle com.bigbluebubble.ElvenChronicles · 1.0",
+        "3 captured frames in 53.7 s. Process stopped by the test runner.",
+        "Samples differed. This alone does not establish gameplay."
+      ],
+      "limits": "Fresh sandbox, up to four simultaneous tests. Guest or compositor samples only. Input, audio, saves, performance and Android compatibility were outside this check.",
+      "appTitle": "Elven Chronicles"
+    }
+  ],
+  "superduper-www-fishlabs-net-gof2hd": [
+    {
+      "date": "2026-12-13",
+      "platform": "Windows x64 · Debug · launch check",
+      "version": "1.1.4",
+      "ipaSha256": "db4c28f9b4494a5e6f27979aa6bb7a9f49fb4c90896d8ed87fbb35f0e8801e02",
+      "buildSha256": "758578af3abb637c272315b2848c8536d1714bf98f7decf48c2ff50bb7d8a050",
+      "bundleId": "www.fishlabs.net.gof2hd",
+      "summary": "No image returned by the capture harness. A network lookup failed, but the cause of the missing frame is unresolved.",
+      "checks": [
+        "Bundle www.fishlabs.net.gof2hd · 1.1.4",
+        "0 captured frames in 58.1 s. Process stopped by the test runner."
+      ],
+      "limits": "Fresh sandbox, up to four simultaneous tests. Guest or compositor samples only. Input, audio, saves, performance and Android compatibility were outside this check."
     }
   ]
 }
