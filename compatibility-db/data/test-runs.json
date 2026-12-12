@@ -902,6 +902,17 @@
   "superduper-com-justcoolapps-heroes2ipad": [
     {
       "date": "2026-12-13",
+      "platform": "POCO M2007J20CG · Android 12 · ARM64 Release",
+      "version": null,
+      "buildSha256": "5b97a2867bf5a3c866a641cee964b6a39d0f83af5db862e8cfdba7d21612b9e4",
+      "summary": "Heroes 2 reached its menu, but it appeared upside down in a small central area relative to the upright emulator overlay.",
+      "checks": [
+        "Library launch in the test app. 2 on-device screenshots. Cleanup verified."
+      ],
+      "limits": "Launch observation only. No gameplay, sound, performance or save verification. The exact revision launched from the phone library was not independently verified."
+    },
+    {
+      "date": "2026-12-13",
       "platform": "Windows x64 · Debug · launch check",
       "version": "1.2.4118",
       "ipaSha256": "9d3cece06964e7cb9373cbf7064d6b219dbdd700a7bfdd033f422a2111b053db",
@@ -961,6 +972,19 @@
   "superduper-l9978cdj43-com-wearevigilantes-imps": [
     {
       "date": "2026-12-13",
+      "platform": "POCO M2007J20CG · Android 12 · ARM64 Release",
+      "version": null,
+      "buildSha256": "5b97a2867bf5a3c866a641cee964b6a39d0f83af5db862e8cfdba7d21612b9e4",
+      "summary": "Reached the Imps in Tokyo Tap to Begin Adventure prompt.",
+      "checks": [
+        "Library launch in the test app. 2 on-device screenshots. Cleanup verified."
+      ],
+      "limits": "Launch observation only. No gameplay, sound, performance or save verification. The exact revision launched from the phone library was not independently verified.",
+      "appTitle": "Imps in Tokyo",
+      "bundleId": "L9978CDJ43.com.wearevigilantes.imps"
+    },
+    {
+      "date": "2026-12-13",
       "platform": "Windows x64 · Debug · launch check",
       "version": "1.1.0.4",
       "ipaSha256": "a1ab5948af18f426e7971974691a7e41edf692cf0fe48eaa35be388edabc5b45",
@@ -1011,6 +1035,19 @@
   "superduper-com-hip-34110": [
     {
       "date": "2026-12-13",
+      "platform": "POCO M2007J20CG · Android 12 · ARM64 Release",
+      "version": null,
+      "buildSha256": "5b97a2867bf5a3c866a641cee964b6a39d0f83af5db862e8cfdba7d21612b9e4",
+      "summary": "The Tapulous logo gave way to a tutorial prompt on a mostly dark screen.",
+      "checks": [
+        "Library launch in the test app. 2 on-device screenshots. Cleanup verified."
+      ],
+      "limits": "Launch observation only. No gameplay, sound, performance or save verification. The exact revision launched from the phone library was not independently verified.",
+      "appTitle": "Linkin Park Revenge",
+      "bundleId": "com.hip.34110"
+    },
+    {
+      "date": "2026-12-13",
       "platform": "Windows x64 · Debug · launch check",
       "version": "1.5",
       "ipaSha256": "896a28eed39f27dea5cadd2cd2970f3023011fef60a2db882f11aa1ef439adcf",
@@ -1046,6 +1083,19 @@
   "superduper-com-paradoxplaza-imagicka": [
     {
       "date": "2026-12-13",
+      "platform": "POCO M2007J20CG · Android 12 · ARM64 Release",
+      "version": null,
+      "buildSha256": "5b97a2867bf5a3c866a641cee964b6a39d0f83af5db862e8cfdba7d21612b9e4",
+      "summary": "Magicka advanced beyond the Paradox and Ludosity logos to a language selection screen including Russian.",
+      "checks": [
+        "Library launch in the test app. 2 on-device screenshots. Cleanup verified."
+      ],
+      "limits": "Launch observation only. No gameplay, sound, performance or save verification. The exact revision launched from the phone library was not independently verified.",
+      "appTitle": "Magicka",
+      "bundleId": "com.paradoxplaza.imagicka"
+    },
+    {
+      "date": "2026-12-13",
       "platform": "Windows x64 · Debug · launch check",
       "version": "1.3.2",
       "ipaSha256": "01653564e345a88fa45b6220ad79d4ac32f3dcaf3e799815957728b33838ad13",
@@ -1062,6 +1112,17 @@
     }
   ],
   "superduper-com-tapulous-metallica": [
+    {
+      "date": "2026-12-13",
+      "platform": "POCO M2007J20CG · Android 12 · ARM64 Release",
+      "version": null,
+      "buildSha256": "5b97a2867bf5a3c866a641cee964b6a39d0f83af5db862e8cfdba7d21612b9e4",
+      "summary": "Reached Career, Arcade, Battle and Help & Options on the Metallica main menu.",
+      "checks": [
+        "Library launch in the test app. 2 on-device screenshots. Cleanup verified."
+      ],
+      "limits": "Launch observation only. No gameplay, sound, performance or save verification. The exact revision launched from the phone library was not independently verified."
+    },
     {
       "date": "2026-12-13",
       "platform": "Windows x64 · Debug · launch check",
