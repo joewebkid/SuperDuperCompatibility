@@ -284,6 +284,17 @@
   "touchhle-68": [
     {
       "date": "2026-12-13",
+      "platform": "POCO M2007J20CG · Android 12 · ARM64 Release",
+      "version": "3.0.0",
+      "buildSha256": "5b97a2867bf5a3c866a641cee964b6a39d0f83af5db862e8cfdba7d21612b9e4",
+      "summary": "Angry Birds Classic advanced from the Rovio logo to the illustrated loading screen. No level confirmed.",
+      "checks": [
+        "Library launch in the test app. 2 on-device screenshots. Cleanup verified."
+      ],
+      "limits": "Display version from the library compatibility dialog. No gameplay, audio or save verification."
+    },
+    {
+      "date": "2026-12-13",
       "platform": "Windows x64 · Debug · launch check",
       "version": "3.0.0",
       "ipaSha256": "3780905c2746f91311450f24829c7cdcd44d2af011d9815465d1c85ed131416a",
@@ -298,6 +309,17 @@
     }
   ],
   "superduper-com-rovio-angrybirdsstarwarsii": [
+    {
+      "date": "2026-12-13",
+      "platform": "POCO M2007J20CG · Android 12 · ARM64 Release",
+      "version": "1.0.1",
+      "buildSha256": "5b97a2867bf5a3c866a641cee964b6a39d0f83af5db862e8cfdba7d21612b9e4",
+      "summary": "Angry Birds Star Wars II showed the illustrated title and a Rovio logo. No level confirmed.",
+      "checks": [
+        "Library launch in the test app. 2 on-device screenshots. Cleanup verified."
+      ],
+      "limits": "Display version from the library compatibility dialog. No gameplay, audio or save verification."
+    },
     {
       "date": "2026-12-13",
       "platform": "Windows x64 · Debug · launch check",
@@ -744,6 +766,17 @@
     }
   ],
   "superduper-com-joybits-doodletankshd": [
+    {
+      "date": "2026-12-13",
+      "platform": "POCO M2007J20CG · Android 12 · ARM64 Release",
+      "version": "1.1",
+      "buildSha256": "5b97a2867bf5a3c866a641cee964b6a39d0f83af5db862e8cfdba7d21612b9e4",
+      "summary": "The library identified Doodle Tanks 1.1. Both samples showed the title artwork. No interaction attempted.",
+      "checks": [
+        "Library launch in the test app. 2 on-device screenshots. Cleanup verified."
+      ],
+      "limits": "Display version from the library compatibility dialog. No gameplay, audio or save verification."
+    },
     {
       "date": "2026-12-13",
       "platform": "Windows x64 · Debug · launch check",
