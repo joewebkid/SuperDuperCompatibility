@@ -1960,6 +1960,19 @@
   "superduper-com-gameloft-amazingspiderman": [
     {
       "date": "2026-12-13",
+      "platform": "POCO M2007J20CG · Android 12 · ARM64 Release",
+      "version": null,
+      "buildSha256": "5b97a2867bf5a3c866a641cee964b6a39d0f83af5db862e8cfdba7d21612b9e4",
+      "summary": "A dark screen was followed by a return to the library. Android recorded a native crash for the same test-app process. Root cause not determined.",
+      "checks": [
+        "Library launch in the test app. 1 on-device screenshots. Cleanup verified."
+      ],
+      "limits": "Launch observation only. No gameplay, sound, performance or save verification. The exact revision launched from the phone library was not independently verified.",
+      "appTitle": "The Amazing Spider-Man",
+      "bundleId": "com.gameloft.AmazingSpiderMan"
+    },
+    {
+      "date": "2026-12-13",
       "platform": "Windows x64 · Debug · launch check",
       "version": "1.0.3",
       "ipaSha256": "c99765021f7351ac0016672a8167cf0c0c987173476ab6849a8a77b15f7dbd36",
@@ -1976,6 +1989,17 @@
     }
   ],
   "touchhle-134": [
+    {
+      "date": "2026-12-13",
+      "platform": "POCO M2007J20CG · Android 12 · ARM64 Release",
+      "version": null,
+      "buildSha256": "5b97a2867bf5a3c866a641cee964b6a39d0f83af5db862e8cfdba7d21612b9e4",
+      "summary": "Tiny Wings reached the main menu with Play, Stats, Options and Help.",
+      "checks": [
+        "Library launch in the test app. 2 on-device screenshots. Cleanup verified."
+      ],
+      "limits": "Launch observation only. No gameplay, sound, performance or save verification. The exact revision launched from the phone library was not independently verified."
+    },
     {
       "date": "2026-12-13",
       "platform": "Windows x64 · Debug · launch check",
@@ -2012,6 +2036,19 @@
   "superduper-com-sega-twbshogun": [
     {
       "date": "2026-12-13",
+      "platform": "POCO M2007J20CG · Android 12 · ARM64 Release",
+      "version": null,
+      "buildSha256": "5b97a2867bf5a3c866a641cee964b6a39d0f83af5db862e8cfdba7d21612b9e4",
+      "summary": "The Creative Assembly and SEGA logos remained visible in both samples, including the later capture after an extra 20 seconds. No menu confirmed.",
+      "checks": [
+        "Library launch in the test app. 2 on-device screenshots. Cleanup verified."
+      ],
+      "limits": "Launch observation only. No gameplay, sound, performance or save verification. The exact revision launched from the phone library was not independently verified.",
+      "appTitle": "Total War Battles SHOGUN",
+      "bundleId": "com.sega.twbshogun"
+    },
+    {
+      "date": "2026-12-13",
       "platform": "Windows x64 · Debug · launch check",
       "version": "104",
       "ipaSha256": "e1df6e87ffd1b197feae9efe1d13689b34d9ec221ca1cf708e39367e2083b3b8",
@@ -2030,6 +2067,17 @@
   "touchhle-3": [
     {
       "date": "2026-12-13",
+      "platform": "POCO M2007J20CG · Android 12 · ARM64 Release",
+      "version": null,
+      "buildSha256": "5b97a2867bf5a3c866a641cee964b6a39d0f83af5db862e8cfdba7d21612b9e4",
+      "summary": "Reached the portrait Touch & Go menu with New Game, High Scores and Instructions.",
+      "checks": [
+        "Library launch in the test app. 2 on-device screenshots. Cleanup verified."
+      ],
+      "limits": "Launch observation only. No gameplay, sound, performance or save verification. The exact revision launched from the phone library was not independently verified."
+    },
+    {
+      "date": "2026-12-13",
       "platform": "Windows x64 · Debug · launch check",
       "version": "1.1",
       "ipaSha256": "d734c39a7e3ea791c225b835dcf40676e661f5f2808078d5426a82038ecbff16",
@@ -2045,6 +2093,17 @@
     }
   ],
   "touchhle-32": [
+    {
+      "date": "2026-12-13",
+      "platform": "POCO M2007J20CG · Android 12 · ARM64 Release",
+      "version": null,
+      "buildSha256": "5b97a2867bf5a3c866a641cee964b6a39d0f83af5db862e8cfdba7d21612b9e4",
+      "summary": "Traffic Rush showed cars at the intersection and a swipe tutorial. The counter advanced without input. A dotted pattern was visible across the scene.",
+      "checks": [
+        "Library launch in the test app. 2 on-device screenshots. Cleanup verified."
+      ],
+      "limits": "Launch observation only. No gameplay, sound, performance or save verification. The exact revision launched from the phone library was not independently verified."
+    },
     {
       "date": "2026-12-13",
       "platform": "Windows x64 · Debug · launch check",
