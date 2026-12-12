@@ -39,5 +39,72 @@
       "limits": "The decorative frame has gaps near the right edge. Missile and weapon selection were unavailable. Physical gamepad and Android widescreen still need testing.",
       "ipaSha256": "d777c364af2e8edbf371f2e665f9e4b6aa8470bcbd795b0a742c5c3244789598"
     }
+  ],
+  "touchhle-274": [
+    {
+      "date": "2026-12-13",
+      "platform": "Windows x64 · Debug · launch check",
+      "version": "1.1",
+      "ipaSha256": "f3630157aad0b77df019d89ade445a26a59f824ddf12a39845839d687443c9d3",
+      "buildSha256": "758578af3abb637c272315b2848c8536d1714bf98f7decf48c2ff50bb7d8a050",
+      "bundleId": "com.chillingo.Orions",
+      "summary": "Reached the Legend of Wizards main menu with New, Load and Instructions. The reported launch failure did not recur.",
+      "checks": [
+        "Bundle com.chillingo.Orions · 1.1",
+        "4 captured frames in 53.4 s. Process stopped by the test runner.",
+        "Samples differed. This alone does not establish gameplay."
+      ],
+      "limits": "Fresh sandbox, up to four simultaneous tests. Guest or compositor samples only. Input, audio, saves, performance and Android compatibility were outside this check."
+    }
+  ],
+  "superduper-com-chillingo-orions2": [
+    {
+      "date": "2026-12-13",
+      "platform": "Windows x64 · Debug · launch check",
+      "version": "1.0",
+      "ipaSha256": "cfe6a18b1111dab38424bb991d6021a9227fb7b843a9b06088e195d41415f07f",
+      "buildSha256": "758578af3abb637c272315b2848c8536d1714bf98f7decf48c2ff50bb7d8a050",
+      "bundleId": "com.chillingo.orions2",
+      "summary": "Reached The Deckmasters main menu with New, Load and Deck. The log confirmed automatic activation of orions2-100-force-composition.",
+      "checks": [
+        "Bundle com.chillingo.orions2 · 1.0",
+        "4 captured frames in 53.3 s. Process stopped by the test runner.",
+        "Samples differed. This alone does not establish gameplay."
+      ],
+      "limits": "Fresh sandbox, up to four simultaneous tests. Guest or compositor samples only. Input, audio, saves, performance and Android compatibility were outside this check."
+    }
+  ],
+  "touchhle-1229": [
+    {
+      "date": "2026-12-13",
+      "platform": "Windows x64 · Debug · launch check",
+      "version": "1.0",
+      "ipaSha256": "5bae5f12e77109dc7bb98fbae914b1be06c1dd4d78c3658a9f1f60f4cfd69f72",
+      "buildSha256": "758578af3abb637c272315b2848c8536d1714bf98f7decf48c2ff50bb7d8a050",
+      "bundleId": "com.sonypicturestelevision.topagent",
+      "summary": "No frame returned by the capture harness. Launch to a visible menu remains unconfirmed. This is not a confirmed freeze.",
+      "checks": [
+        "Bundle com.sonypicturestelevision.topagent · 1.0",
+        "0 captured frames in 58.0 s. Process stopped by the test runner."
+      ],
+      "limits": "Fresh sandbox, up to four simultaneous tests. Guest or compositor samples only. Input, audio, saves, performance and Android compatibility were outside this check."
+    }
+  ],
+  "touchhle-195": [
+    {
+      "date": "2026-12-13",
+      "platform": "Windows x64 · Debug · launch check",
+      "version": "1.1.3",
+      "ipaSha256": "64374f446adfb413342fe037eef2c02f7d4f45419314cbef422ac9846c3443bd",
+      "buildSha256": "758578af3abb637c272315b2848c8536d1714bf98f7decf48c2ff50bb7d8a050",
+      "bundleId": "com.namconetworks.AceCombatXi",
+      "summary": "Reached the Ace Combat Xi touch-to-start screen.",
+      "checks": [
+        "Bundle com.namconetworks.AceCombatXi · 1.1.3",
+        "4 captured frames in 53.4 s. Process stopped by the test runner.",
+        "Samples differed. This alone does not establish gameplay."
+      ],
+      "limits": "Fresh sandbox, up to four simultaneous tests. Guest or compositor samples only. Input, audio, saves, performance and Android compatibility were outside this check."
+    }
   ]
 }
