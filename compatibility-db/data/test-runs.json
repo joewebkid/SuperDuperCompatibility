@@ -106,5 +106,276 @@
       ],
       "limits": "Fresh sandbox, up to four simultaneous tests. Guest or compositor samples only. Input, audio, saves, performance and Android compatibility were outside this check."
     }
+  ],
+  "superduper-com-hg-aotl": [
+    {
+      "date": "2026-12-13",
+      "platform": "Windows x64 · Debug · launch check",
+      "version": "1.3.10",
+      "ipaSha256": "9b6a036f468119b4f92c9c8083a76b6b3bee57bcd117274d2fd8b3ab44e882a6",
+      "buildSha256": "758578af3abb637c272315b2848c8536d1714bf98f7decf48c2ff50bb7d8a050",
+      "bundleId": "com.hg.aotl",
+      "summary": "Reached the Russian mission selection screen in Aces of the Luftwaffe.",
+      "checks": [
+        "Bundle com.hg.aotl · 1.3.10",
+        "4 captured frames in 53.3 s. Process stopped by the test runner.",
+        "Samples differed. This alone does not establish gameplay."
+      ],
+      "limits": "Fresh sandbox, up to four simultaneous tests. Guest or compositor samples only. Input, audio, saves, performance and Android compatibility were outside this check."
+    }
+  ],
+  "touchhle-349": [
+    {
+      "date": "2026-12-13",
+      "platform": "Windows x64 · Debug · launch check",
+      "version": "1.0.1",
+      "ipaSha256": "9d7f5493608ff3b2710520a5c239666bcd3177d84721fbbd7c5f2a707a04a152",
+      "buildSha256": "758578af3abb637c272315b2848c8536d1714bf98f7decf48c2ff50bb7d8a050",
+      "bundleId": "com.disney.AlicePremium",
+      "summary": "The last sample showed the Russian Alice title screen. The log repeatedly reported a buffer swap failure.",
+      "checks": [
+        "Bundle com.disney.AlicePremium · 1.0.1",
+        "4 captured frames in 53.4 s. Process stopped by the test runner.",
+        "Samples differed. This alone does not establish gameplay."
+      ],
+      "limits": "Fresh sandbox, up to four simultaneous tests. Guest or compositor samples only. Input, audio, saves, performance and Android compatibility were outside this check."
+    }
+  ],
+  "superduper-com-snowman-alto": [
+    {
+      "date": "2026-12-13",
+      "platform": "Windows x64 · Debug · launch check",
+      "version": "2",
+      "ipaSha256": "ff52a977217c200f522480d648b89c7f3f7428af7524c5ea97ed6c9587ce2605",
+      "buildSha256": "758578af3abb637c272315b2848c8536d1714bf98f7decf48c2ff50bb7d8a050",
+      "bundleId": "com.snowman.alto",
+      "summary": "Reached the Alto's Adventure title with a loading indicator.",
+      "checks": [
+        "Bundle com.snowman.alto · 2",
+        "3 captured frames in 53.5 s. Process stopped by the test runner.",
+        "Samples differed. This alone does not establish gameplay."
+      ],
+      "limits": "Fresh sandbox, up to four simultaneous tests. Guest or compositor samples only. Input, audio, saves, performance and Android compatibility were outside this check.",
+      "appTitle": "Alto's Adventure"
+    }
+  ],
+  "touchhle-1258": [
+    {
+      "date": "2026-12-13",
+      "platform": "Windows x64 · Debug · launch check",
+      "version": "1.1.9",
+      "ipaSha256": "6cf2d2e1ec7abe460cd782c736c1c7883cf0b1fb30ef88926dc828a5650c91ea",
+      "buildSha256": "758578af3abb637c272315b2848c8536d1714bf98f7decf48c2ff50bb7d8a050",
+      "bundleId": "com.turner.AmateurSurgeon",
+      "summary": "Reached the Amateur Surgeon menu with New Game and Continue Game.",
+      "checks": [
+        "Bundle com.turner.AmateurSurgeon · 1.1.9",
+        "4 captured frames in 53.4 s. Process stopped by the test runner.",
+        "Samples differed. This alone does not establish gameplay."
+      ],
+      "limits": "Fresh sandbox, up to four simultaneous tests. Guest or compositor samples only. Input, audio, saves, performance and Android compatibility were outside this check."
+    }
+  ],
+  "touchhle-68": [
+    {
+      "date": "2026-12-13",
+      "platform": "Windows x64 · Debug · launch check",
+      "version": "3.0.0",
+      "ipaSha256": "3780905c2746f91311450f24829c7cdcd44d2af011d9815465d1c85ed131416a",
+      "buildSha256": "758578af3abb637c272315b2848c8536d1714bf98f7decf48c2ff50bb7d8a050",
+      "bundleId": "com.clickgamer.AngryBirds",
+      "summary": "One black sample. The log reached EAGL frame 10. No visible menu confirmed.",
+      "checks": [
+        "Bundle com.clickgamer.AngryBirds · 3.0.0",
+        "1 captured frames in 58.3 s. Process stopped by the test runner."
+      ],
+      "limits": "Fresh sandbox, up to four simultaneous tests. Guest or compositor samples only. Input, audio, saves, performance and Android compatibility were outside this check."
+    }
+  ],
+  "superduper-com-rovio-angrybirdsstarwarsii": [
+    {
+      "date": "2026-12-13",
+      "platform": "Windows x64 · Debug · launch check",
+      "version": "1.0.1",
+      "ipaSha256": "d1858bb439e992de6950446c64ddfdb9dd04eb9dbc44bb4f4cb080b5720f9ede",
+      "buildSha256": "758578af3abb637c272315b2848c8536d1714bf98f7decf48c2ff50bb7d8a050",
+      "bundleId": "com.rovio.angrybirdsstarwarsii",
+      "summary": "One black sample. The log reached EAGL frame 10. No visible menu confirmed.",
+      "checks": [
+        "Bundle com.rovio.angrybirdsstarwarsii · 1.0.1",
+        "1 captured frames in 58.1 s. Process stopped by the test runner."
+      ],
+      "limits": "Fresh sandbox, up to four simultaneous tests. Guest or compositor samples only. Input, audio, saves, performance and Android compatibility were outside this check."
+    }
+  ],
+  "touchhle-411": [
+    {
+      "date": "2026-12-13",
+      "platform": "Windows x64 · Debug · launch check",
+      "version": "1.1.0",
+      "ipaSha256": "5aeaf5ca095166172fd8bc189b3bf2db620435f59122351ead2f6413c39a2ab8",
+      "buildSha256": "758578af3abb637c272315b2848c8536d1714bf98f7decf48c2ff50bb7d8a050",
+      "bundleId": "com.gameloft.Asphalt5",
+      "summary": "Reached language selection in Asphalt 5.",
+      "checks": [
+        "Bundle com.gameloft.Asphalt5 · 1.1.0",
+        "3 captured frames in 53.2 s. Process stopped by the test runner.",
+        "Samples differed. This alone does not establish gameplay."
+      ],
+      "limits": "Fresh sandbox, up to four simultaneous tests. Guest or compositor samples only. Input, audio, saves, performance and Android compatibility were outside this check."
+    }
+  ],
+  "touchhle-1217": [
+    {
+      "date": "2026-12-13",
+      "platform": "Windows x64 · Debug · launch check",
+      "version": "1.3.7",
+      "ipaSha256": "4affc9819b1f3802f46449cbdff4458804e40053d62948d8e0dd34cf5245e1af",
+      "buildSha256": "758578af3abb637c272315b2848c8536d1714bf98f7decf48c2ff50bb7d8a050",
+      "bundleId": "com.gameloft.Asphalt6",
+      "summary": "Asphalt 6 stopped with ARM_UnpredictableInstruction. Dynarmic rejected a guest instruction while the host window remained open.",
+      "checks": [
+        "Bundle com.gameloft.Asphalt6 · 1.3.7",
+        "1 captured frames in 58.2 s. Process stopped by the test runner."
+      ],
+      "limits": "Fresh sandbox, up to four simultaneous tests. Guest or compositor samples only. Input, audio, saves, performance and Android compatibility were outside this check."
+    }
+  ],
+  "touchhle-469": [
+    {
+      "date": "2026-12-13",
+      "platform": "Windows x64 · Debug · launch check",
+      "version": "1.0.5",
+      "ipaSha256": "2c143990cf82b28c2e1a374eb37adf8384a876a7717be13d6d491ca4639b850b",
+      "buildSha256": "758578af3abb637c272315b2848c8536d1714bf98f7decf48c2ff50bb7d8a050",
+      "bundleId": "com.gameloft.BBD2",
+      "summary": "Reached a prompt asking whether to enable sound.",
+      "checks": [
+        "Bundle com.gameloft.BBD2 · 1.0.5",
+        "4 captured frames in 53.3 s. Process stopped by the test runner.",
+        "Samples differed. This alone does not establish gameplay."
+      ],
+      "limits": "Fresh sandbox, up to four simultaneous tests. Guest or compositor samples only. Input, audio, saves, performance and Android compatibility were outside this check."
+    }
+  ],
+  "touchhle-470": [
+    {
+      "date": "2026-12-13",
+      "platform": "Windows x64 · Debug · launch check",
+      "version": "1.0.0",
+      "ipaSha256": "288fcdb917bf8584733a2db400bb93094873d6652f2acac141403469a824814b",
+      "buildSha256": "758578af3abb637c272315b2848c8536d1714bf98f7decf48c2ff50bb7d8a050",
+      "bundleId": "com.gameloft.BBD3",
+      "summary": "Reached the language selection screen.",
+      "checks": [
+        "Bundle com.gameloft.BBD3 · 1.0.0",
+        "4 captured frames in 53.2 s. Process stopped by the test runner.",
+        "Samples differed. This alone does not establish gameplay."
+      ],
+      "limits": "Fresh sandbox, up to four simultaneous tests. Guest or compositor samples only. Input, audio, saves, performance and Android compatibility were outside this check."
+    }
+  ],
+  "superduper-com-vectorunit-purple": [
+    {
+      "date": "2026-12-13",
+      "platform": "Windows x64 · Debug · launch check",
+      "version": "1.0.2",
+      "ipaSha256": "cf8daa23b6035451eb1cae976cf3807453a5d7e922b8e3bd34521e5a586040e7",
+      "buildSha256": "758578af3abb637c272315b2848c8536d1714bf98f7decf48c2ff50bb7d8a050",
+      "bundleId": "com.vectorunit.purple",
+      "summary": "The emulator reported a SystemTime overflow in Core Foundation during launch. No menu confirmed.",
+      "checks": [
+        "Bundle com.vectorunit.purple · 1.0.2",
+        "0 captured frames in 58.2 s. Process stopped by the test runner."
+      ],
+      "limits": "Fresh sandbox, up to four simultaneous tests. Guest or compositor samples only. Input, audio, saves, performance and Android compatibility were outside this check.",
+      "appTitle": "Beach Buggy Racing"
+    }
+  ],
+  "superduper-com-mikamobile-battleheartlegacy": [
+    {
+      "date": "2026-12-13",
+      "platform": "Windows x64 · Debug · launch check",
+      "version": "1",
+      "ipaSha256": "d710db54c5090151fe1d3698f7ddd5337413fdcc4c4ea01aaa69ee1427ec5402",
+      "buildSha256": "758578af3abb637c272315b2848c8536d1714bf98f7decf48c2ff50bb7d8a050",
+      "bundleId": "com.MikaMobile.BattleheartLegacy",
+      "summary": "A dim Mika Mobile logo was visible. No main menu confirmed.",
+      "checks": [
+        "Bundle com.MikaMobile.BattleheartLegacy · 1",
+        "2 captured frames in 53.2 s. Process stopped by the test runner.",
+        "Samples differed. This alone does not establish gameplay."
+      ],
+      "limits": "Fresh sandbox, up to four simultaneous tests. Guest or compositor samples only. Input, audio, saves, performance and Android compatibility were outside this check.",
+      "appTitle": "Battleheart Legacy"
+    }
+  ],
+  "superduper-com-2k-bioshock": [
+    {
+      "date": "2026-12-13",
+      "platform": "Windows x64 · Debug · launch check",
+      "version": "1.3.5",
+      "ipaSha256": "60ae9ea856bb8bc1222f38feed41a5a15696a25bb6c17479fcc92c5f68bdac37",
+      "buildSha256": "758578af3abb637c272315b2848c8536d1714bf98f7decf48c2ff50bb7d8a050",
+      "bundleId": "com.2k.bioshock",
+      "summary": "No capture returned in the observation window. The BioShock menu remains unconfirmed.",
+      "checks": [
+        "Bundle com.2k.bioshock · 1.3.5",
+        "0 captured frames in 58.2 s. Process stopped by the test runner."
+      ],
+      "limits": "Fresh sandbox, up to four simultaneous tests. Guest or compositor samples only. Input, audio, saves, performance and Android compatibility were outside this check.",
+      "appTitle": "BioShock"
+    }
+  ],
+  "superduper-com-tapulous-coldplay": [
+    {
+      "date": "2026-12-13",
+      "platform": "Windows x64 · Debug · launch check",
+      "version": "1.0",
+      "ipaSha256": "030636bf54facfb0d3d1dfd55fcb10011f771cb03adfaa4485a30354c9bd7d96",
+      "buildSha256": "758578af3abb637c272315b2848c8536d1714bf98f7decf48c2ff50bb7d8a050",
+      "bundleId": "com.tapulous.coldplay",
+      "summary": "The log reached the Welcome to Tapulous SDL dialog. No game frame captured.",
+      "checks": [
+        "Bundle com.tapulous.coldplay · 1.0",
+        "0 captured frames in 58.3 s. Process stopped by the test runner."
+      ],
+      "limits": "Fresh sandbox, up to four simultaneous tests. Guest or compositor samples only. Input, audio, saves, performance and Android compatibility were outside this check."
+    }
+  ],
+  "superduper-com-trinitigame-callofminizombies": [
+    {
+      "date": "2026-12-13",
+      "platform": "Windows x64 · Debug · launch check",
+      "version": "3.0.1",
+      "ipaSha256": "d1da0cf64c47dea5e74ee37d29791c11e779131b38431442192c1041e95c0d83",
+      "buildSha256": "758578af3abb637c272315b2848c8536d1714bf98f7decf48c2ff50bb7d8a050",
+      "bundleId": "com.trinitigame.callofminizombies",
+      "summary": "Reached a VS mode promotional screen in Call of Mini Zombies.",
+      "checks": [
+        "Bundle com.trinitigame.callofminizombies · 3.0.1",
+        "3 captured frames in 53.0 s. Process stopped by the test runner.",
+        "Samples differed. This alone does not establish gameplay."
+      ],
+      "limits": "Fresh sandbox, up to four simultaneous tests. Guest or compositor samples only. Input, audio, saves, performance and Android compatibility were outside this check.",
+      "appTitle": "Call of Mini Zombies"
+    }
+  ],
+  "superduper-pl-idreams-canknockdown3": [
+    {
+      "date": "2026-12-13",
+      "platform": "Windows x64 · Debug · launch check",
+      "version": "1.30",
+      "ipaSha256": "146c88d386345365722f93dd043237c00ec40e689b22d6b6f54fc7f6c0d09da6",
+      "buildSha256": "758578af3abb637c272315b2848c8536d1714bf98f7decf48c2ff50bb7d8a050",
+      "bundleId": "pl.idreams.CanKnockdown3",
+      "summary": "The only captured frame showed a studio logo. No menu confirmed.",
+      "checks": [
+        "Bundle pl.idreams.CanKnockdown3 · 1.30",
+        "1 captured frames in 58.1 s. Process stopped by the test runner."
+      ],
+      "limits": "Fresh sandbox, up to four simultaneous tests. Guest or compositor samples only. Input, audio, saves, performance and Android compatibility were outside this check.",
+      "appTitle": "Can Knockdown 3"
+    }
   ]
 }

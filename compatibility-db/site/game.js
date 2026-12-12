@@ -151,11 +151,11 @@ async function load() {
     const communityReports = communitySources
       .flatMap((record) => record.reports ?? [])
       .filter((report) => report.catalogueId === app.id);
-    const defaultVersion = sourceRecord?.versions?.[0]?.version ?? androidRecords[0]?.version ?? "";
+    const defaultVersion = sourceRecord?.versions?.[0]?.version ?? androidRecords[0]?.version ?? app.testRuns?.[0]?.version ?? "";
     const submitUrl = new URL(reportForm);
     submitUrl.searchParams.set("game", app.title);
     if (defaultVersion) submitUrl.searchParams.set("version", defaultVersion);
-    const bundleId = androidRecords[0]?.bundleId ?? sourceRecord?.versions?.[0]?.bundleId;
+    const bundleId = androidRecords[0]?.bundleId ?? sourceRecord?.versions?.[0]?.bundleId ?? app.testRuns?.[0]?.bundleId;
     if (bundleId) submitUrl.searchParams.set("bundle", bundleId);
     document.title = `${app.title} · Super Duper Compatibility`;
 
@@ -193,7 +193,7 @@ async function load() {
       </header>
       <section class="content-section">
         <div class="section-heading"><div><p class="section-kicker">VERIFIED HERE</p><h2>Super Duper Android reports</h2></div></div>
-        ${androidRecords.length ? `<div class="report-cards">${androidRecords.map(reportCard).join("")}</div>` : "<p class=\"empty-section\">Untested on Super Duper. Submit the first Android report for this app.</p>"}
+        ${androidRecords.length ? `<div class="report-cards">${androidRecords.map(reportCard).join("")}</div>` : "<p class=\"empty-section\">No rated Android report yet. Submit the first Android report for this app.</p>"}
       </section>
       ${testHistory(app.testRuns)}
       ${ipaReleases.length ? `<section class="content-section"><div class="section-heading"><div><p class="section-kicker">OFFICIAL OR AUTHORISED</p><h2>IPA downloads</h2></div></div><p class="muted">Verify the SHA-256 hash after downloading. Only archives whose distribution rights are documented are listed here.</p><div class="report-cards">${ipaReleases.map(ipaReleaseCard).join("")}</div></section>` : ""}
