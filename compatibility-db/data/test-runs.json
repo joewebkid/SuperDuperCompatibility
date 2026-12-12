@@ -350,6 +350,19 @@
   "superduper-com-2k-bioshock": [
     {
       "date": "2026-12-13",
+      "platform": "POCO M2007J20CG · Android 12 · ARM64 Release",
+      "version": "1.3.5",
+      "buildSha256": "5b97a2867bf5a3c866a641cee964b6a39d0f83af5db862e8cfdba7d21612b9e4",
+      "summary": "BioShock 1.3.5 showed a dark frame and stopped with a missing _setrlimit import. A guest failure report identified the function. The Windows capture alone had been inconclusive.",
+      "checks": [
+        "Local guest failure report confirmed the bundle and version. Cleanup verified."
+      ],
+      "limits": "Guest stopped in the tested build. No change to the historical Android rating.",
+      "appTitle": "BioShock",
+      "bundleId": "com.2k.bioshock"
+    },
+    {
+      "date": "2026-12-13",
       "platform": "Windows x64 · Debug · isolated repeat",
       "version": "1.3.5",
       "ipaSha256": "60ae9ea856bb8bc1222f38feed41a5a15696a25bb6c17479fcc92c5f68bdac37",
@@ -1020,6 +1033,19 @@
     }
   ],
   "superduper-ubi-018-ww": [
+    {
+      "date": "2026-12-13",
+      "platform": "POCO M2007J20CG · Android 12 · ARM64 Release",
+      "version": null,
+      "buildSha256": "5b97a2867bf5a3c866a641cee964b6a39d0f83af5db862e8cfdba7d21612b9e4",
+      "summary": "Prince of Persia Retro reached Play, Levels, Controls and Credits. This differs from the Windows run that stopped at abort().",
+      "checks": [
+        "Library launch in the test app. 2 on-device screenshots. Cleanup verified."
+      ],
+      "limits": "Launch observation only. No gameplay, sound, performance or save verification. The exact revision launched from the phone library was not independently verified.",
+      "appTitle": "Prince of Persia Retro",
+      "bundleId": "UBI-018-WW"
+    },
     {
       "date": "2026-12-13",
       "platform": "Windows x64 · Debug · launch check",
