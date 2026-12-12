@@ -1923,6 +1923,17 @@
   "superduper-com-tapulous-taptaptour": [
     {
       "date": "2026-12-13",
+      "platform": "POCO M2007J20CG · Android 12 · ARM64 Release",
+      "version": "1.0",
+      "buildSha256": "5b97a2867bf5a3c866a641cee964b6a39d0f83af5db862e8cfdba7d21612b9e4",
+      "summary": "Tap Tap Tour, build 2723, stopped on _CGPathAddEllipseInRect. The same missing import appeared on Windows.",
+      "checks": [
+        "Local guest failure report confirmed the bundle and version. Cleanup verified."
+      ],
+      "limits": "Display version from the library compatibility dialog. No gameplay, audio or save verification."
+    },
+    {
+      "date": "2026-12-13",
       "platform": "Windows x64 · Debug · launch check",
       "version": "2723",
       "ipaSha256": "861ab5cf90c299cf3df9298674d54c9ed48baa0ed74d5ca5b13159d087359eb5",
@@ -1937,6 +1948,17 @@
     }
   ],
   "touchhle-1378": [
+    {
+      "date": "2026-12-13",
+      "platform": "POCO M2007J20CG · Android 12 · ARM64 Release",
+      "version": "1.7",
+      "buildSha256": "5b97a2867bf5a3c866a641cee964b6a39d0f83af5db862e8cfdba7d21612b9e4",
+      "summary": "Tap Tap Revenge 1.7 returned to the library during launch. Android reported a native abort and Java StackOverflowError, also seen in the Coldplay edition.",
+      "checks": [
+        "Native failure recorded by Android during the test. Cleanup verified."
+      ],
+      "limits": "Display version from the library compatibility dialog. No gameplay, audio or save verification."
+    },
     {
       "date": "2026-12-13",
       "platform": "Windows x64 · Debug · launch check",
