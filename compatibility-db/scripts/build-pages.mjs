@@ -113,7 +113,22 @@ for (const app of catalogue.apps) {
 // Cross-platform checks are independent of version-specific Android ratings.
 const runsByApp = JSON.parse(await readFile(path.join(root, "data", "test-runs.json"), "utf8"));
 for (const [id, runs] of Object.entries(runsByApp)) {
-  const app = catalogue.apps.find((item) => item.id === id);
+  let app = catalogue.apps.find((item) => item.id === id);
+  // A desktop-only report may be the first observation of this bundle.
+  if (!app && Array.isArray(runs) && runs.length) {
+    const { bundleId, appTitle } = runs[0];
+    if (!appTitle || !bundleId || id !== `superduper-${slug(bundleId)}` ||
+        runs.some((run) => run.bundleId !== bundleId || !run.version)) {
+      throw new Error(`Invalid standalone app identity for ${id}`);
+    }
+    app = {
+      id, title: appTitle, versions: new Set(runs.map((run) => run.version)).size,
+      searchTerms: [bundleId, ...new Set(runs.map((run) => run.version))],
+      reference: { androidReports: 0, bestRating: null, lastUpdated: null },
+      android: { overallStatus: "unknown", bestRating: null, lastUpdated: null, reportCount: 0, records: [] },
+    };
+    catalogue.apps.push(app);
+  }
   if (!app || !Array.isArray(runs) || runs.some((run) =>
     !run.date || !run.platform || !run.summary || !run.limits || !Array.isArray(run.checks))) {
     throw new Error(`Invalid test history for ${id}`);
