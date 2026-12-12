@@ -575,5 +575,209 @@
       ],
       "limits": "Fresh sandbox, up to four simultaneous tests. Guest or compositor samples only. Input, audio, saves, performance and Android compatibility were outside this check."
     }
+  ],
+  "superduper-com-robtop-geometryjump": [
+    {
+      "date": "2026-12-13",
+      "platform": "Windows x64 · Debug · launch check",
+      "version": "1.81",
+      "ipaSha256": "167aa0125e25d231a4c0e3192964a471f13180dd95df418aa45a15927a17705c",
+      "buildSha256": "758578af3abb637c272315b2848c8536d1714bf98f7decf48c2ff50bb7d8a050",
+      "bundleId": "com.robtop.geometryjump",
+      "summary": "Geometry Dash stopped on the missing _AudioUnitAddPropertyListener import.",
+      "checks": [
+        "Bundle com.robtop.geometryjump · 1.81",
+        "0 captured frames in 58.2 s. Process stopped by the test runner."
+      ],
+      "limits": "Fresh sandbox, up to four simultaneous tests. Guest or compositor samples only. Input, audio, saves, performance and Android compatibility were outside this check.",
+      "appTitle": "Geometry Dash"
+    }
+  ],
+  "touchhle-525": [
+    {
+      "date": "2026-12-13",
+      "platform": "Windows x64 · Debug · launch check",
+      "version": "1.0.1",
+      "ipaSha256": "56dd27225077df0afa61082d5e40590a7dea730c16d47ed6b7ea93f9725558f3",
+      "buildSha256": "758578af3abb637c272315b2848c8536d1714bf98f7decf48c2ff50bb7d8a050",
+      "bundleId": "com.ea.heroesloresg.bv",
+      "summary": "The log reached a Notification dialog. No game image was captured.",
+      "checks": [
+        "Bundle com.ea.heroesloresg.bv · 1.0.1",
+        "0 captured frames in 58.2 s. Process stopped by the test runner."
+      ],
+      "limits": "Fresh sandbox, up to four simultaneous tests. Guest or compositor samples only. Input, audio, saves, performance and Android compatibility were outside this check."
+    }
+  ],
+  "superduper-com-justcoolapps-heroes2ipad": [
+    {
+      "date": "2026-12-13",
+      "platform": "Windows x64 · Debug · launch check",
+      "version": "1.2.4118",
+      "ipaSha256": "9d3cece06964e7cb9373cbf7064d6b219dbdd700a7bfdd033f422a2111b053db",
+      "buildSha256": "758578af3abb637c272315b2848c8536d1714bf98f7decf48c2ff50bb7d8a050",
+      "bundleId": "com.justcoolapps.heroes2ipad",
+      "summary": "Reached the Heroes 2 menu inside a bordered display.",
+      "checks": [
+        "Bundle com.justcoolapps.heroes2ipad · 1.2.4118",
+        "4 captured frames in 54.1 s. Process stopped by the test runner.",
+        "Samples differed. This alone does not establish gameplay."
+      ],
+      "limits": "Fresh sandbox, up to four simultaneous tests. Guest or compositor samples only. Input, audio, saves, performance and Android compatibility were outside this check."
+    }
+  ],
+  "superduper-com-ea-nfshp-bv": [
+    {
+      "date": "2026-12-13",
+      "platform": "Windows x64 · Debug · launch check",
+      "version": "1.0.3",
+      "ipaSha256": "023d477f407ade2320be66c6ac973ece86a07bc00195a239238f1862623f4bf1",
+      "buildSha256": "758578af3abb637c272315b2848c8536d1714bf98f7decf48c2ff50bb7d8a050",
+      "bundleId": "com.ea.nfshp.bv",
+      "summary": "All four compositor samples were black. EAGL reached frame 300, so these images do not establish a freeze. The landscape patch was active.",
+      "checks": [
+        "Bundle com.ea.nfshp.bv · 1.0.3",
+        "4 captured frames in 53.3 s. Process stopped by the test runner.",
+        "All samples were identical."
+      ],
+      "limits": "Fresh sandbox, up to four simultaneous tests. Guest or compositor samples only. Input, audio, saves, performance and Android compatibility were outside this check."
+    }
+  ],
+  "superduper-l9978cdj43-com-wearevigilantes-imps": [
+    {
+      "date": "2026-12-13",
+      "platform": "Windows x64 · Debug · launch check",
+      "version": "1.1.0.4",
+      "ipaSha256": "a1ab5948af18f426e7971974691a7e41edf692cf0fe48eaa35be388edabc5b45",
+      "buildSha256": "758578af3abb637c272315b2848c8536d1714bf98f7decf48c2ff50bb7d8a050",
+      "bundleId": "L9978CDJ43.com.wearevigilantes.imps",
+      "summary": "Reached the Tap to Begin Adventure prompt.",
+      "checks": [
+        "Bundle L9978CDJ43.com.wearevigilantes.imps · 1.1.0.4",
+        "3 captured frames in 53.3 s. Process stopped by the test runner.",
+        "Samples differed. This alone does not establish gameplay."
+      ],
+      "limits": "Fresh sandbox, up to four simultaneous tests. Guest or compositor samples only. Input, audio, saves, performance and Android compatibility were outside this check.",
+      "appTitle": "Imps in Tokyo"
+    }
+  ],
+  "superduper-com-com2us-inotia3": [
+    {
+      "date": "2026-12-13",
+      "platform": "Windows x64 · Debug · launch check",
+      "version": "1.1.0",
+      "ipaSha256": "b224c6dbf23e95a348310f8086b0fc3fc1f37559b8e2ce059a71878f7ad98443",
+      "buildSha256": "758578af3abb637c272315b2848c8536d1714bf98f7decf48c2ff50bb7d8a050",
+      "bundleId": "com.com2us.inotia3",
+      "summary": "Reached the Terms of User Agreement screen. No choice was made.",
+      "checks": [
+        "Bundle com.com2us.inotia3 · 1.1.0",
+        "4 captured frames in 53.4 s. Process stopped by the test runner.",
+        "Samples differed. This alone does not establish gameplay."
+      ],
+      "limits": "Fresh sandbox, up to four simultaneous tests. Guest or compositor samples only. Input, audio, saves, performance and Android compatibility were outside this check."
+    },
+    {
+      "date": "2026-12-13",
+      "platform": "Windows x64 · Debug · launch check",
+      "version": "1.4.5.3",
+      "ipaSha256": "c00dea6d42f123044aa306ea42f5a86812832d3de1dfe6d883dacdb358e493bc",
+      "buildSha256": "758578af3abb637c272315b2848c8536d1714bf98f7decf48c2ff50bb7d8a050",
+      "bundleId": "com.com2us.inotia3",
+      "summary": "Reached the Inotia title screen with a tap-to-start prompt.",
+      "checks": [
+        "Bundle com.com2us.inotia3 · 1.4.5.3",
+        "4 captured frames in 53.4 s. Process stopped by the test runner.",
+        "Samples differed. This alone does not establish gameplay."
+      ],
+      "limits": "Fresh sandbox, up to four simultaneous tests. Guest or compositor samples only. Input, audio, saves, performance and Android compatibility were outside this check."
+    }
+  ],
+  "superduper-com-hip-34110": [
+    {
+      "date": "2026-12-13",
+      "platform": "Windows x64 · Debug · launch check",
+      "version": "1.5",
+      "ipaSha256": "896a28eed39f27dea5cadd2cd2970f3023011fef60a2db882f11aa1ef439adcf",
+      "buildSha256": "758578af3abb637c272315b2848c8536d1714bf98f7decf48c2ff50bb7d8a050",
+      "bundleId": "com.hip.34110",
+      "summary": "Reached a Tap here to see tutorial prompt on a mostly black screen.",
+      "checks": [
+        "Bundle com.hip.34110 · 1.5",
+        "4 captured frames in 53.4 s. Process stopped by the test runner.",
+        "Samples differed. This alone does not establish gameplay."
+      ],
+      "limits": "Fresh sandbox, up to four simultaneous tests. Guest or compositor samples only. Input, audio, saves, performance and Android compatibility were outside this check.",
+      "appTitle": "Linkin Park Revenge"
+    }
+  ],
+  "superduper-com-ea-masseffectinfiltrator-bv": [
+    {
+      "date": "2026-12-13",
+      "platform": "Windows x64 · Debug · launch check",
+      "version": "1.1.2",
+      "ipaSha256": "ea6257cc4a1d49da11aa9fb00cb284bae771fb2fe159e95c3407444f8c3e9d0c",
+      "buildSha256": "758578af3abb637c272315b2848c8536d1714bf98f7decf48c2ff50bb7d8a050",
+      "bundleId": "com.ea.masseffectinfiltrator.bv",
+      "summary": "The log recorded a Server Unavailable dialog in Mass Effect Infiltrator. The only frame was black.",
+      "checks": [
+        "Bundle com.ea.masseffectinfiltrator.bv · 1.1.2",
+        "1 captured frames in 58.3 s. Process stopped by the test runner."
+      ],
+      "limits": "Fresh sandbox, up to four simultaneous tests. Guest or compositor samples only. Input, audio, saves, performance and Android compatibility were outside this check.",
+      "appTitle": "Mass Effect Infiltrator"
+    }
+  ],
+  "superduper-com-paradoxplaza-imagicka": [
+    {
+      "date": "2026-12-13",
+      "platform": "Windows x64 · Debug · launch check",
+      "version": "1.3.2",
+      "ipaSha256": "01653564e345a88fa45b6220ad79d4ac32f3dcaf3e799815957728b33838ad13",
+      "buildSha256": "758578af3abb637c272315b2848c8536d1714bf98f7decf48c2ff50bb7d8a050",
+      "bundleId": "com.paradoxplaza.imagicka",
+      "summary": "The Paradox and Ludosity logos appeared. A later sample was black. No menu confirmed.",
+      "checks": [
+        "Bundle com.paradoxplaza.imagicka · 1.3.2",
+        "2 captured frames in 55.1 s. Process stopped by the test runner.",
+        "Samples differed. This alone does not establish gameplay."
+      ],
+      "limits": "Fresh sandbox, up to four simultaneous tests. Guest or compositor samples only. Input, audio, saves, performance and Android compatibility were outside this check.",
+      "appTitle": "Magicka"
+    }
+  ],
+  "superduper-com-tapulous-metallica": [
+    {
+      "date": "2026-12-13",
+      "platform": "Windows x64 · Debug · launch check",
+      "version": "1.0 iPhoneCake.com",
+      "ipaSha256": "b0054fadfc42b0a8f6276e5abba52e0626aa4e7d1a05a260935fb07a92eed52a",
+      "buildSha256": "758578af3abb637c272315b2848c8536d1714bf98f7decf48c2ff50bb7d8a050",
+      "bundleId": "com.tapulous.metallica",
+      "summary": "Reached Career, Arcade, Battle and Help & Options in the Metallica menu.",
+      "checks": [
+        "Bundle com.tapulous.metallica · 1.0 iPhoneCake.com",
+        "4 captured frames in 53.3 s. Process stopped by the test runner.",
+        "Samples differed. This alone does not establish gameplay."
+      ],
+      "limits": "Fresh sandbox, up to four simultaneous tests. Guest or compositor samples only. Input, audio, saves, performance and Android compatibility were outside this check."
+    }
+  ],
+  "touchhle-176": [
+    {
+      "date": "2026-12-13",
+      "platform": "Windows x64 · Debug · launch check",
+      "version": "1.5.7",
+      "ipaSha256": "7210e67fc645218fc3e5fce4043c0a357d768c35dac25bb9049591a1cd5c28b1",
+      "buildSha256": "758578af3abb637c272315b2848c8536d1714bf98f7decf48c2ff50bb7d8a050",
+      "bundleId": "com.ea.mirrorsedge.bv",
+      "summary": "The EA logo and Mirror's Edge title appeared during startup.",
+      "checks": [
+        "Bundle com.ea.mirrorsedge.bv · 1.5.7",
+        "4 captured frames in 53.2 s. Process stopped by the test runner.",
+        "Samples differed. This alone does not establish gameplay."
+      ],
+      "limits": "Fresh sandbox, up to four simultaneous tests. Guest or compositor samples only. Input, audio, saves, performance and Android compatibility were outside this check."
+    }
   ]
 }
