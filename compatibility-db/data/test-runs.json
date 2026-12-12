@@ -1730,6 +1730,19 @@
   "superduper-uk-co-squareheadstudios-stardrift": [
     {
       "date": "2026-12-13",
+      "platform": "POCO M2007J20CG · Android 12 · ARM64 Release",
+      "version": null,
+      "buildSha256": "5b97a2867bf5a3c866a641cee964b6a39d0f83af5db862e8cfdba7d21612b9e4",
+      "summary": "Star Drift showed the Squarehead startup logo and progress blocks. No main menu confirmed.",
+      "checks": [
+        "Library launch in the test app. 2 on-device screenshots. Cleanup verified."
+      ],
+      "limits": "Launch observation only. No gameplay, sound, performance or save verification. The exact revision launched from the phone library was not independently verified.",
+      "appTitle": "Star Drift",
+      "bundleId": "uk.co.squareheadstudios.stardrift"
+    },
+    {
+      "date": "2026-12-13",
       "platform": "Windows x64 · Debug · launch check",
       "version": "1.0.4",
       "ipaSha256": "91db01e8283a9ad453b71bc5aa32fe47e73f0efef57813b8ad9823cdf0fa9b31",
@@ -1800,6 +1813,19 @@
   "superduper-com-clapfootgames-tankhero": [
     {
       "date": "2026-12-13",
+      "platform": "POCO M2007J20CG · Android 12 · ARM64 Release",
+      "version": null,
+      "buildSha256": "5b97a2867bf5a3c866a641cee964b6a39d0f83af5db862e8cfdba7d21612b9e4",
+      "summary": "Tank Hero reached its welcome screen with Continue after the Clapfoot logo.",
+      "checks": [
+        "Library launch in the test app. 2 on-device screenshots. Cleanup verified."
+      ],
+      "limits": "Launch observation only. No gameplay, sound, performance or save verification. The exact revision launched from the phone library was not independently verified.",
+      "appTitle": "Tank Hero",
+      "bundleId": "com.clapfootgames.tankhero"
+    },
+    {
+      "date": "2026-12-13",
       "platform": "Windows x64 · Debug · launch check",
       "version": "1.1.2",
       "ipaSha256": "bfcb83edf3a55b6ca000fa5e8cb2d7d4821d58411067eb3a522d410a38140823",
@@ -1850,6 +1876,17 @@
   "touchhle-344": [
     {
       "date": "2026-12-13",
+      "platform": "POCO M2007J20CG · Android 12 · ARM64 Release",
+      "version": null,
+      "buildSha256": "5b97a2867bf5a3c866a641cee964b6a39d0f83af5db862e8cfdba7d21612b9e4",
+      "summary": "Reached the Terminator language menu with English, German and French.",
+      "checks": [
+        "Library launch in the test app. 2 on-device screenshots. Cleanup verified."
+      ],
+      "limits": "Launch observation only. No gameplay, sound, performance or save verification. The exact revision launched from the phone library was not independently verified."
+    },
+    {
+      "date": "2026-12-13",
       "platform": "Windows x64 · Debug · launch check",
       "version": "1.0.4",
       "ipaSha256": "1ceb2d524741f1d27f7a973d1a031b5cc1b011c4d481fed1b340403125a967fc",
@@ -1867,6 +1904,17 @@
   "superduper-hu-redshift-the-quest-hd": [
     {
       "date": "2026-12-13",
+      "platform": "POCO M2007J20CG · Android 12 · ARM64 Release",
+      "version": null,
+      "buildSha256": "5b97a2867bf5a3c866a641cee964b6a39d0f83af5db862e8cfdba7d21612b9e4",
+      "summary": "The Quest HD reached the portrait menu with Start New Game and Settings.",
+      "checks": [
+        "Library launch in the test app. 2 on-device screenshots. Cleanup verified."
+      ],
+      "limits": "Launch observation only. No gameplay, sound, performance or save verification. The exact revision launched from the phone library was not independently verified."
+    },
+    {
+      "date": "2026-12-13",
       "platform": "Windows x64 · Debug · launch check",
       "version": "8",
       "ipaSha256": "d19ce786cd743b9008f41ccbdbcf22aa5a657d9bf89c22cd23f3869ec70d822e",
@@ -1882,6 +1930,17 @@
     }
   ],
   "superduper-com-ea-sims3inc": [
+    {
+      "date": "2026-12-13",
+      "platform": "POCO M2007J20CG · Android 12 · ARM64 Release",
+      "version": null,
+      "buildSha256": "5b97a2867bf5a3c866a641cee964b6a39d0f83af5db862e8cfdba7d21612b9e4",
+      "summary": "The Sims 3 showed language selection with English checked.",
+      "checks": [
+        "Library launch in the test app. 2 on-device screenshots. Cleanup verified."
+      ],
+      "limits": "Launch observation only. No gameplay, sound, performance or save verification. The exact revision launched from the phone library was not independently verified."
+    },
     {
       "date": "2026-12-13",
       "platform": "Windows x64 · Debug · launch check",
