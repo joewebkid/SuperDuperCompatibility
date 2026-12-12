@@ -1356,6 +1356,19 @@
   "superduper-com-ubisoft-princeofpersia-shadowandflame": [
     {
       "date": "2026-12-13",
+      "platform": "POCO M2007J20CG · Android 12 · ARM64 Release",
+      "version": null,
+      "buildSha256": "5b97a2867bf5a3c866a641cee964b6a39d0f83af5db862e8cfdba7d21612b9e4",
+      "summary": "The Ubisoft logo appeared sideways within the portrait display in both samples. No menu confirmed.",
+      "checks": [
+        "Library launch in the test app. 2 on-device screenshots. Cleanup verified."
+      ],
+      "limits": "Launch observation only. No gameplay, sound, performance or save verification. The exact revision launched from the phone library was not independently verified.",
+      "appTitle": "Prince of Persia The Shadow and the Flame",
+      "bundleId": "com.ubisoft.princeofpersia.shadowandflame"
+    },
+    {
+      "date": "2026-12-13",
       "platform": "Windows x64 · Debug · launch check",
       "version": "1.0.4",
       "ipaSha256": "b2c30c7d60060d57b74dec5dcfac03dfeaae60535c66c0ae53919013caef661b",
@@ -1371,6 +1384,19 @@
     }
   ],
   "superduper-com-andydam-quake3": [
+    {
+      "date": "2026-12-13",
+      "platform": "POCO M2007J20CG · Android 12 · ARM64 Release",
+      "version": null,
+      "buildSha256": "5b97a2867bf5a3c866a641cee964b6a39d0f83af5db862e8cfdba7d21612b9e4",
+      "summary": "Quake III produced two dark samples. No menu or error was confirmed.",
+      "checks": [
+        "Library launch in the test app. 2 on-device screenshots. Cleanup verified."
+      ],
+      "limits": "Launch observation only. No gameplay, sound, performance or save verification. The exact revision launched from the phone library was not independently verified.",
+      "appTitle": "Quake III",
+      "bundleId": "com.andydam.Quake3"
+    },
     {
       "date": "2026-12-13",
       "platform": "Windows x64 · Debug · launch check",
@@ -1390,6 +1416,17 @@
   "superduper-net-hexage-radiant": [
     {
       "date": "2026-12-13",
+      "platform": "POCO M2007J20CG · Android 12 · ARM64 Release",
+      "version": null,
+      "buildSha256": "5b97a2867bf5a3c866a641cee964b6a39d0f83af5db862e8cfdba7d21612b9e4",
+      "summary": "Radiant progressed from its title to Start, Hiscore, Options and About.",
+      "checks": [
+        "Library launch in the test app. 2 on-device screenshots. Cleanup verified."
+      ],
+      "limits": "Launch observation only. No gameplay, sound, performance or save verification. The exact revision launched from the phone library was not independently verified."
+    },
+    {
+      "date": "2026-12-13",
       "platform": "Windows x64 · Debug · launch check",
       "version": "2.4",
       "ipaSha256": "ed119fea93fc65845795f1bd71d48df12fe5b45c6a12fa7e2cc7ad505d911a4c",
@@ -1407,6 +1444,17 @@
   "touchhle-404": [
     {
       "date": "2026-12-13",
+      "platform": "POCO M2007J20CG · Android 12 · ARM64 Release",
+      "version": null,
+      "buildSha256": "5b97a2867bf5a3c866a641cee964b6a39d0f83af5db862e8cfdba7d21612b9e4",
+      "summary": "Command and Conquer Red Alert reached the Russian main menu with Campaign, Network Game and Skirmish.",
+      "checks": [
+        "Library launch in the test app. 2 on-device screenshots. Cleanup verified."
+      ],
+      "limits": "Launch observation only. No gameplay, sound, performance or save verification. The exact revision launched from the phone library was not independently verified."
+    },
+    {
+      "date": "2026-12-13",
       "platform": "Windows x64 · Debug · launch check",
       "version": "1.1.0",
       "ipaSha256": "4f27e786040f3c9f72e303ee8e3a1a4a647d00f07f03bf3a5a346f1619678a09",
@@ -1422,6 +1470,17 @@
     }
   ],
   "touchhle-8": [
+    {
+      "date": "2026-12-13",
+      "platform": "POCO M2007J20CG · Android 12 · ARM64 Release",
+      "version": null,
+      "buildSha256": "5b97a2867bf5a3c866a641cee964b6a39d0f83af5db862e8cfdba7d21612b9e4",
+      "summary": "Resident Evil Degeneration progressed from Loading to the Airplay logo. No menu confirmed in this short run.",
+      "checks": [
+        "Library launch in the test app. 2 on-device screenshots. Cleanup verified."
+      ],
+      "limits": "Launch observation only. No gameplay, sound, performance or save verification. The exact revision launched from the phone library was not independently verified."
+    },
     {
       "date": "2026-12-13",
       "platform": "Windows x64 · Debug · launch check",
