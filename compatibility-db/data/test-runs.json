@@ -2,6 +2,17 @@
   "touchhle-1260": [
     {
       "date": "2026-12-13",
+      "platform": "POCO M2007J20CG · Android 12 · ARM64 Release",
+      "version": null,
+      "buildSha256": "5b97a2867bf5a3c866a641cee964b6a39d0f83af5db862e8cfdba7d21612b9e4",
+      "summary": "Galaxy on Fire reached the German Ton An and Ton Aus audio prompt. No choice was made in this launch check.",
+      "checks": [
+        "Library launch in the test app. 2 on-device screenshots. Cleanup verified."
+      ],
+      "limits": "Launch observation only. No gameplay, sound, performance or save verification. The exact revision launched from the phone library was not independently verified."
+    },
+    {
+      "date": "2026-12-13",
       "platform": "Windows x64 · Debug · launch check",
       "version": "1.1.5",
       "ipaSha256": "d777c364af2e8edbf371f2e665f9e4b6aa8470bcbd795b0a742c5c3244789598",
@@ -568,6 +579,17 @@
   "touchhle-298": [
     {
       "date": "2026-12-13",
+      "platform": "POCO M2007J20CG · Android 12 · ARM64 Release",
+      "version": null,
+      "buildSha256": "5b97a2867bf5a3c866a641cee964b6a39d0f83af5db862e8cfdba7d21612b9e4",
+      "summary": "Reached the User Agreement screen after the Com2uS logo. No agreement was accepted.",
+      "checks": [
+        "Library launch in the test app. 2 on-device screenshots. Cleanup verified."
+      ],
+      "limits": "Launch observation only. No gameplay, sound, performance or save verification. The exact revision launched from the phone library was not independently verified."
+    },
+    {
+      "date": "2026-12-13",
       "platform": "Windows x64 · Debug · launch check",
       "version": "1.1.6",
       "ipaSha256": "8515ca66978270e113d16a234906391efbe7ae9aecb565e53937e0cdb4ccd589",
@@ -583,6 +605,17 @@
     }
   ],
   "superduper-com-com2us-feanor2": [
+    {
+      "date": "2026-12-13",
+      "platform": "POCO M2007J20CG · Android 12 · ARM64 Release",
+      "version": null,
+      "buildSha256": "5b97a2867bf5a3c866a641cee964b6a39d0f83af5db862e8cfdba7d21612b9e4",
+      "summary": "Reached the Legend of Feanor Touch to Start screen.",
+      "checks": [
+        "Library launch in the test app. 2 on-device screenshots. Cleanup verified."
+      ],
+      "limits": "Launch observation only. No gameplay, sound, performance or save verification. The exact revision launched from the phone library was not independently verified."
+    },
     {
       "date": "2026-12-13",
       "platform": "Windows x64 · Debug · launch check",
@@ -641,6 +674,19 @@
     }
   ],
   "superduper-com-joybits-doodlecreatures-ipad": [
+    {
+      "date": "2026-12-13",
+      "platform": "POCO M2007J20CG · Android 12 · ARM64 Release",
+      "version": null,
+      "buildSha256": "5b97a2867bf5a3c866a641cee964b6a39d0f83af5db862e8cfdba7d21612b9e4",
+      "summary": "Doodle Creatures showed its title screen. No input was attempted.",
+      "checks": [
+        "Library launch in the test app. 2 on-device screenshots. Cleanup verified."
+      ],
+      "limits": "Launch observation only. No gameplay, sound, performance or save verification. The exact revision launched from the phone library was not independently verified.",
+      "appTitle": "Doodle Creatures (iPad)",
+      "bundleId": "com.joybits.doodlecreatures-ipad"
+    },
     {
       "date": "2026-12-13",
       "platform": "Windows x64 · Debug · launch check",
@@ -736,6 +782,19 @@
     }
   ],
   "superduper-com-bigbluebubble-elvenchronicles": [
+    {
+      "date": "2026-12-13",
+      "platform": "POCO M2007J20CG · Android 12 · ARM64 Release",
+      "version": null,
+      "buildSha256": "5b97a2867bf5a3c866a641cee964b6a39d0f83af5db862e8cfdba7d21612b9e4",
+      "summary": "Elven Chronicles progressed from the iTGB logo to a village scene in portrait mode without player input.",
+      "checks": [
+        "Library launch in the test app. 2 on-device screenshots. Cleanup verified."
+      ],
+      "limits": "Launch observation only. No gameplay, sound, performance or save verification. The exact revision launched from the phone library was not independently verified.",
+      "appTitle": "Elven Chronicles",
+      "bundleId": "com.bigbluebubble.ElvenChronicles"
+    },
     {
       "date": "2026-12-13",
       "platform": "Windows x64 · Debug · launch check",
