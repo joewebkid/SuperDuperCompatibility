@@ -779,5 +779,140 @@
       ],
       "limits": "Fresh sandbox, up to four simultaneous tests. Guest or compositor samples only. Input, audio, saves, performance and Android compatibility were outside this check."
     }
+  ],
+  "touchhle-5": [
+    {
+      "date": "2026-12-13",
+      "platform": "Windows x64 · Debug · launch check",
+      "version": "1.1.0 iPhoneCake.com",
+      "ipaSha256": "a1ed5ea9cce6bc122c4a24cf36d13092c015a8c3ce035c6cccc9aeec56a64437",
+      "buildSha256": "758578af3abb637c272315b2848c8536d1714bf98f7decf48c2ff50bb7d8a050",
+      "bundleId": "com.ea.mysterymania.inc",
+      "summary": "Reached the Mystery Mania language list with English, French, German, Spanish and Italian.",
+      "checks": [
+        "Bundle com.ea.mysterymania.inc · 1.1.0 iPhoneCake.com",
+        "4 captured frames in 53.2 s. Process stopped by the test runner.",
+        "Samples differed. This alone does not establish gameplay."
+      ],
+      "limits": "Fresh sandbox, up to four simultaneous tests. Guest or compositor samples only. Input, audio, saves, performance and Android compatibility were outside this check."
+    }
+  ],
+  "touchhle-443": [
+    {
+      "date": "2026-12-13",
+      "platform": "Windows x64 · Debug · launch check",
+      "version": "1.0.7",
+      "ipaSha256": "c8b768dac2bf60113ce809e122223ba6d29d76f0844f79bdfea1b7e286691e56",
+      "buildSha256": "758578af3abb637c272315b2848c8536d1714bf98f7decf48c2ff50bb7d8a050",
+      "bundleId": "com.gameloft.NovaiPad",
+      "summary": "Reached the six-flag language selection screen.",
+      "checks": [
+        "Bundle com.gameloft.NovaiPad · 1.0.7",
+        "3 captured frames in 53.4 s. Process stopped by the test runner.",
+        "Samples differed. This alone does not establish gameplay."
+      ],
+      "limits": "Fresh sandbox, up to four simultaneous tests. Guest or compositor samples only. Input, audio, saves, performance and Android compatibility were outside this check."
+    }
+  ],
+  "touchhle-175": [
+    {
+      "date": "2026-12-13",
+      "platform": "Windows x64 · Debug · launch check",
+      "version": "1.2.5",
+      "ipaSha256": "c80b7ff653e0e91591d5ea6c46d122e1189216385cd62bef9c98e76406a1ed13",
+      "buildSha256": "758578af3abb637c272315b2848c8536d1714bf98f7decf48c2ff50bb7d8a050",
+      "bundleId": "com.ea.nfsucbven",
+      "summary": "Reached a dialogue over a car scene in Need for Speed Undercover.",
+      "checks": [
+        "Bundle com.ea.nfsucbven · 1.2.5",
+        "4 captured frames in 53.2 s. Process stopped by the test runner.",
+        "Samples differed. This alone does not establish gameplay."
+      ],
+      "limits": "Fresh sandbox, up to four simultaneous tests. Guest or compositor samples only. Input, audio, saves, performance and Android compatibility were outside this check."
+    }
+  ],
+  "superduper-com-tapulous-nirvana": [
+    {
+      "date": "2026-12-13",
+      "platform": "Windows x64 · Debug · launch check",
+      "version": "1.0",
+      "ipaSha256": "bd3d74b23c94bc5da1afe8b99bc6e6902dafd0ec061295d24ecbaaf52e86ac88",
+      "buildSha256": "758578af3abb637c272315b2848c8536d1714bf98f7decf48c2ff50bb7d8a050",
+      "bundleId": "com.tapulous.nirvana",
+      "summary": "The Nirvana menu showed Career, Arcade mode, Quickplay mode and History.",
+      "checks": [
+        "Bundle com.tapulous.nirvana · 1.0",
+        "4 captured frames in 53.2 s. Process stopped by the test runner.",
+        "Samples differed. This alone does not establish gameplay."
+      ],
+      "limits": "Fresh sandbox, up to four simultaneous tests. Guest or compositor samples only. Input, audio, saves, performance and Android compatibility were outside this check."
+    }
+  ],
+  "superduper-com-palmheroes-palmheroes2-iphone": [
+    {
+      "date": "2026-12-13",
+      "platform": "Windows x64 · Debug · launch check",
+      "version": "2.2.2",
+      "ipaSha256": "bcf67f091ae856a617502160dfd4a8e8f4c6a1bcb725a641d1676cf94053f2dd",
+      "buildSha256": "758578af3abb637c272315b2848c8536d1714bf98f7decf48c2ff50bb7d8a050",
+      "bundleId": "com.palmheroes.PalmHeroes2-iPhone",
+      "summary": "Reached a seven-flag language selection screen.",
+      "checks": [
+        "Bundle com.palmheroes.PalmHeroes2-iPhone · 2.2.2",
+        "4 captured frames in 53.2 s. Process stopped by the test runner.",
+        "All samples were identical."
+      ],
+      "limits": "Fresh sandbox, up to four simultaneous tests. Guest or compositor samples only. Input, audio, saves, performance and Android compatibility were outside this check."
+    }
+  ],
+  "superduper-ubi-048-ww": [
+    {
+      "date": "2026-12-13",
+      "platform": "Windows x64 · Debug · launch check",
+      "version": "2.0.1",
+      "ipaSha256": "747175141f2f24fbbccd9a7606333b703ffc652582ecf28b4182484f3a43971b",
+      "buildSha256": "758578af3abb637c272315b2848c8536d1714bf98f7decf48c2ff50bb7d8a050",
+      "bundleId": "UBI-048-WW",
+      "summary": "The game displayed a Game Center account required dialog according to the log. No game frame returned.",
+      "checks": [
+        "Bundle UBI-048-WW · 2.0.1",
+        "0 captured frames in 58.2 s. Process stopped by the test runner."
+      ],
+      "limits": "Fresh sandbox, up to four simultaneous tests. Guest or compositor samples only. Input, audio, saves, performance and Android compatibility were outside this check."
+    }
+  ],
+  "superduper-ubi-018-ww": [
+    {
+      "date": "2026-12-13",
+      "platform": "Windows x64 · Debug · launch check",
+      "version": "1.0.2",
+      "ipaSha256": "e9cc82caac774f1d3e9a4efaa3ff354c1a78b699f00e246e5537b0f1dfe32ab1",
+      "buildSha256": "758578af3abb637c272315b2848c8536d1714bf98f7decf48c2ff50bb7d8a050",
+      "bundleId": "UBI-018-WW",
+      "summary": "Prince of Persia Retro called abort() before a frame could be captured.",
+      "checks": [
+        "Bundle UBI-018-WW · 1.0.2",
+        "0 captured frames in 58.2 s. Process stopped by the test runner."
+      ],
+      "limits": "Fresh sandbox, up to four simultaneous tests. Guest or compositor samples only. Input, audio, saves, performance and Android compatibility were outside this check.",
+      "appTitle": "Prince of Persia Retro"
+    }
+  ],
+  "superduper-com-ubisoft-princeofpersia-shadowandflame": [
+    {
+      "date": "2026-12-13",
+      "platform": "Windows x64 · Debug · launch check",
+      "version": "1.0.4",
+      "ipaSha256": "b2c30c7d60060d57b74dec5dcfac03dfeaae60535c66c0ae53919013caef661b",
+      "buildSha256": "758578af3abb637c272315b2848c8536d1714bf98f7decf48c2ff50bb7d8a050",
+      "bundleId": "com.ubisoft.princeofpersia.shadowandflame",
+      "summary": "One black frame was captured. Texture decoding was still logged during the observation period. No menu confirmed.",
+      "checks": [
+        "Bundle com.ubisoft.princeofpersia.shadowandflame · 1.0.4",
+        "1 captured frames in 58.2 s. Process stopped by the test runner."
+      ],
+      "limits": "Fresh sandbox, up to four simultaneous tests. Guest or compositor samples only. Input, audio, saves, performance and Android compatibility were outside this check.",
+      "appTitle": "Prince of Persia The Shadow and the Flame"
+    }
   ]
 }
