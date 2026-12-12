@@ -118,12 +118,12 @@ for (const [id, runs] of Object.entries(runsByApp)) {
   if (!app && Array.isArray(runs) && runs.length) {
     const { bundleId, appTitle } = runs[0];
     if (!appTitle || !bundleId || id !== `superduper-${slug(bundleId)}` ||
-        runs.some((run) => run.bundleId !== bundleId || !run.version)) {
+        runs.some((run) => run.bundleId !== bundleId) || !runs.some((run) => run.version)) {
       throw new Error(`Invalid standalone app identity for ${id}`);
     }
     app = {
-      id, title: appTitle, versions: new Set(runs.map((run) => run.version)).size,
-      searchTerms: [bundleId, ...new Set(runs.map((run) => run.version))],
+      id, title: appTitle, versions: new Set(runs.map((run) => run.version).filter(Boolean)).size,
+      searchTerms: [bundleId, ...new Set(runs.map((run) => run.version).filter(Boolean))],
       reference: { androidReports: 0, bestRating: null, lastUpdated: null },
       android: { overallStatus: "unknown", bestRating: null, lastUpdated: null, reportCount: 0, records: [] },
     };

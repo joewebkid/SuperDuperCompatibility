@@ -484,6 +484,17 @@
   "touchhle-56": [
     {
       "date": "2026-12-13",
+      "platform": "POCO M2007J20CG · Android 12 · ARM64 Release",
+      "version": "2.7",
+      "buildSha256": "5b97a2867bf5a3c866a641cee964b6a39d0f83af5db862e8cfdba7d21612b9e4",
+      "summary": "DOOM 2.7 stopped on the missing _CAShow import, reproducing the Windows failure on ARM64.",
+      "checks": [
+        "Local guest failure report confirmed the bundle and version. Cleanup verified."
+      ],
+      "limits": "Guest stopped in the tested build. No change to the historical Android rating."
+    },
+    {
+      "date": "2026-12-13",
       "platform": "Windows x64 · Debug · isolated repeat",
       "version": "2.7",
       "ipaSha256": "fb5927ce8c82c74b5ee7a51acf32622419c06e5e4e2fe71ac9f9e08021feafd0",
@@ -642,6 +653,19 @@
     }
   ],
   "superduper-com-robtop-geometryjump": [
+    {
+      "date": "2026-12-13",
+      "platform": "POCO M2007J20CG · Android 12 · ARM64 Release",
+      "version": "1.81",
+      "buildSha256": "5b97a2867bf5a3c866a641cee964b6a39d0f83af5db862e8cfdba7d21612b9e4",
+      "summary": "Geometry Dash stopped on the missing _AudioUnitAddPropertyListener import, as on Windows.",
+      "checks": [
+        "Local guest failure report confirmed the bundle and version. Cleanup verified."
+      ],
+      "limits": "Guest stopped in the tested build. No change to the historical Android rating.",
+      "appTitle": "Geometry Dash",
+      "bundleId": "com.robtop.geometryjump"
+    },
     {
       "date": "2026-12-13",
       "platform": "Windows x64 · Debug · launch check",
@@ -1183,6 +1207,17 @@
     }
   ],
   "superduper-www-fishlabs-net-sbh": [
+    {
+      "date": "2026-12-13",
+      "platform": "POCO M2007J20CG · Android 12 · ARM64 Release",
+      "version": "1.6",
+      "buildSha256": "5b97a2867bf5a3c866a641cee964b6a39d0f83af5db862e8cfdba7d21612b9e4",
+      "summary": "Snowboard Hero 1.6 stopped on the missing _sigsetjmp import. The same symbol failed in the Windows run.",
+      "checks": [
+        "Local guest failure report confirmed the bundle and version. Cleanup verified."
+      ],
+      "limits": "Guest stopped in the tested build. No change to the historical Android rating."
+    },
     {
       "date": "2026-12-13",
       "platform": "Windows x64 · Debug · launch check",
