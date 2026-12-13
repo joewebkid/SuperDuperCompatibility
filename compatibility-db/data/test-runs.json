@@ -460,6 +460,22 @@
   "superduper-com-vectorunit-purple": [
     {
       "date": "2026-12-13",
+      "platform": "Windows x64 · Debug · post-fix verification",
+      "version": "1.0.2",
+      "ipaSha256": "cf8daa23b6035451eb1cae976cf3807453a5d7e922b8e3bd34521e5a586040e7",
+      "buildSha256": "ce59bcce4951efaef522857c358158c2925b7a5a922bf0687ca5e7706da87ba4",
+      "bundleId": "com.vectorunit.purple",
+      "summary": "After fixing the CFAbsoluteTimeGetGregorianDate SystemTime overflow, Beach Buggy Racing 1.0.2 no longer panicked and produced 2 frames (black screen within 35 s debug run).",
+      "checks": [
+        "Bundle com.vectorunit.purple · 1.0.2",
+        "2 captured frames in 35.3 s. Process stopped by the test runner.",
+        "All samples were identical."
+      ],
+      "limits": "Fresh sandbox, up to three simultaneous tests on Windows Debug build. Guest or compositor samples only. Input, audio, saves, performance and Android compatibility were outside this check.",
+      "appTitle": "Beach Buggy Racing"
+    },
+    {
+      "date": "2026-12-13",
       "platform": "POCO M2007J20CG · Android 12 · ARM64 Release",
       "version": null,
       "buildSha256": "5b97a2867bf5a3c866a641cee964b6a39d0f83af5db862e8cfdba7d21612b9e4",
@@ -738,6 +754,22 @@
   "touchhle-56": [
     {
       "date": "2026-12-13",
+      "platform": "Windows x64 · Debug · post-fix verification",
+      "version": "2.7",
+      "ipaSha256": "fb5927ce8c82c74b5ee7a51acf32622419c06e5e4e2fe71ac9f9e08021feafd0",
+      "buildSha256": "ce59bcce4951efaef522857c358158c2925b7a5a922bf0687ca5e7706da87ba4",
+      "bundleId": "com.idsoftware.Doom",
+      "summary": "After adding _CAShow/_CAShowFile, DOOM Classic 2.7 reached the main menu (PLAY GAME, SETTINGS, EXTRAS, ABOUT) with 3 captured frames and no crashes.",
+      "checks": [
+        "Bundle com.idsoftware.Doom · 2.7",
+        "3 captured frames in 35.2 s. Process stopped by the test runner.",
+        "All samples were identical.",
+        "OCR sample: PLAY GAME | SETTINGS | EXTRAS | ABOUT"
+      ],
+      "limits": "Fresh sandbox, up to three simultaneous tests on Windows Debug build. Guest or compositor samples only. Input, audio, saves, performance and Android compatibility were outside this check."
+    },
+    {
+      "date": "2026-12-13",
       "platform": "POCO M2007J20CG · Android 12 · ARM64 Release",
       "version": "2.7",
       "buildSha256": "5b97a2867bf5a3c866a641cee964b6a39d0f83af5db862e8cfdba7d21612b9e4",
@@ -992,6 +1024,23 @@
     }
   ],
   "superduper-com-robtop-geometryjump": [
+    {
+      "date": "2026-12-13",
+      "platform": "Windows x64 · Debug · post-fix verification",
+      "version": "1.81",
+      "ipaSha256": "167aa0125e25d231a4c0e3192964a471f13180dd95df418aa45a15927a17705c",
+      "buildSha256": "ce59bcce4951efaef522857c358158c2925b7a5a922bf0687ca5e7706da87ba4",
+      "bundleId": "com.robtop.geometryjump",
+      "summary": "After adding _AudioUnitAddPropertyListener and remove variants, Geometry Dash 1.81 reached the RobTop/Game Center prompt with 3 changing frames and no crashes.",
+      "checks": [
+        "Bundle com.robtop.geometryjump · 1.81",
+        "3 captured frames in 35.4 s. Process stopped by the test runner.",
+        "Samples differed. This alone does not establish gameplay.",
+        "OCR sample: CARE CENTER | DO you want to enable | Game Center? You can change this | anytime in the options menu."
+      ],
+      "limits": "Fresh sandbox, up to three simultaneous tests on Windows Debug build. Guest or compositor samples only. Input, audio, saves, performance and Android compatibility were outside this check.",
+      "appTitle": "Geometry Dash"
+    },
     {
       "date": "2026-12-13",
       "platform": "POCO M2007J20CG · Android 12 · ARM64 Release",
@@ -1838,6 +1887,21 @@
   "touchhle-920": [
     {
       "date": "2026-12-13",
+      "platform": "Windows x64 · Debug · post-fix verification",
+      "version": "1.0",
+      "ipaSha256": "89660b2afd898ed18be8a876876509c15dd3ceecd0321ea742aad0c7f83846e3",
+      "buildSha256": "ce59bcce4951efaef522857c358158c2925b7a5a922bf0687ca5e7706da87ba4",
+      "bundleId": "com.go.starwave.scarface",
+      "summary": "After replacing GLES1 TEXTURE_2D panics with GL_INVALID_ENUM, Scarface 1.0 rendered 3 changing frames (luma 18.1) without crashing.",
+      "checks": [
+        "Bundle com.go.starwave.scarface · 1.0",
+        "3 captured frames in 35.3 s. Process stopped by the test runner.",
+        "Samples differed. This alone does not establish gameplay."
+      ],
+      "limits": "Fresh sandbox, up to three simultaneous tests on Windows Debug build. Guest or compositor samples only. Input, audio, saves, performance and Android compatibility were outside this check."
+    },
+    {
+      "date": "2026-12-13",
       "platform": "POCO M2007J20CG · Android 12 · ARM64 Release",
       "version": null,
       "buildSha256": "5b97a2867bf5a3c866a641cee964b6a39d0f83af5db862e8cfdba7d21612b9e4",
@@ -1894,6 +1958,23 @@
     }
   ],
   "superduper-www-fishlabs-net-sbh": [
+    {
+      "date": "2026-12-13",
+      "platform": "Windows x64 · Debug · post-fix verification",
+      "version": "1.6",
+      "ipaSha256": "74efc6f5ea00502df2dfbaa243472daa013d0ee209edcbc373880b2af5761fab",
+      "buildSha256": "ce59bcce4951efaef522857c358158c2925b7a5a922bf0687ca5e7706da87ba4",
+      "bundleId": "www.fishlabs.net.sbh",
+      "summary": "After exporting _sigsetjmp/_siglongjmp, Snowboard Hero 1.6 reached the main menu (SNOWBOARD HERO / Play / Settings) with 2 changing frames and no crashes.",
+      "checks": [
+        "Bundle www.fishlabs.net.sbh · 1.6",
+        "2 captured frames in 35.3 s. Process stopped by the test runner.",
+        "Samples differed. This alone does not establish gameplay.",
+        "OCR sample: SIVOVVBOARO | HERO | WPATb | HACTPOØKØ"
+      ],
+      "limits": "Fresh sandbox, up to three simultaneous tests on Windows Debug build. Guest or compositor samples only. Input, audio, saves, performance and Android compatibility were outside this check.",
+      "appTitle": "Snowboard Hero"
+    },
     {
       "date": "2026-12-13",
       "platform": "POCO M2007J20CG · Android 12 · ARM64 Release",
@@ -2087,6 +2168,23 @@
     }
   ],
   "superduper-com-tapulous-taptaptour": [
+    {
+      "date": "2026-12-13",
+      "platform": "Windows x64 · Debug · post-fix verification",
+      "version": "2723",
+      "ipaSha256": "861ab5cf90c299cf3df9298674d54c9ed48baa0ed74d5ca5b13159d087359eb5",
+      "buildSha256": "ce59bcce4951efaef522857c358158c2925b7a5a922bf0687ca5e7706da87ba4",
+      "bundleId": "com.tapulous.taptaptour",
+      "summary": "After adding _CGPathAddEllipseInRect, Tap Tap Revenge Tour reached the main menu / tutorial screen with 2 changing frames and no crashes.",
+      "checks": [
+        "Bundle com.tapulous.taptaptour · 2723",
+        "2 captured frames in 35.3 s. Process stopped by the test runner.",
+        "Samples differed. This alone does not establish gameplay.",
+        "OCR sample: HOKMh 3AeCb, MT06b1 YBhAeTb 06yqewte! | noAKJ1toqEHME | MAN3VIH | Eu.1É WPb1"
+      ],
+      "limits": "Fresh sandbox, up to three simultaneous tests on Windows Debug build. Guest or compositor samples only. Input, audio, saves, performance and Android compatibility were outside this check.",
+      "appTitle": "Tap Tap Revenge Tour"
+    },
     {
       "date": "2026-12-13",
       "platform": "POCO M2007J20CG · Android 12 · ARM64 Release",
@@ -2421,6 +2519,23 @@
   "superduper-com-wavemachine-voiceband": [
     {
       "date": "2026-12-13",
+      "platform": "Windows x64 · Debug · post-fix verification",
+      "version": "1.3",
+      "ipaSha256": "716979734ed979e529214c0e8e7a89c2b7b7f030207021ddc6d20727fc0e0fcf",
+      "buildSha256": "ce59bcce4951efaef522857c358158c2925b7a5a922bf0687ca5e7706da87ba4",
+      "bundleId": "com.wavemachine.voiceband",
+      "summary": "Voice Band 1.3 reached the 'Finishing Install' instrument setup screen with 3 changing frames and no crashes.",
+      "checks": [
+        "Bundle com.wavemachine.voiceband · 1.3",
+        "3 captured frames in 35.4 s. Process stopped by the test runner.",
+        "Samples differed. This alone does not establish gameplay.",
+        "OCR sample: Finishing Install | Time Left 00:00 | Voice Band needs to finish | installing your instruments."
+      ],
+      "limits": "Fresh sandbox, up to three simultaneous tests on Windows Debug build. Guest or compositor samples only. Input, audio, saves, performance and Android compatibility were outside this check.",
+      "appTitle": "Voice Band"
+    },
+    {
+      "date": "2026-12-13",
       "platform": "POCO M2007J20CG · Android 12 · ARM64 Release",
       "version": "1.1",
       "buildSha256": "5b97a2867bf5a3c866a641cee964b6a39d0f83af5db862e8cfdba7d21612b9e4",
@@ -2503,6 +2618,21 @@
     }
   ],
   "superduper-com-eutechnyx-sov": [
+    {
+      "date": "2026-12-13",
+      "platform": "Windows x64 · Debug · post-fix verification",
+      "version": "1.21",
+      "ipaSha256": "e786d6b414c4c5651d81c2a046670bc633256c3fa2ea8c2da13d14339120c7de",
+      "buildSha256": "ce59bcce4951efaef522857c358158c2925b7a5a922bf0687ca5e7706da87ba4",
+      "bundleId": "com.Eutechnyx.SoV",
+      "summary": "After adding _NSZoneFromPointer and fixing NSAttributeDescription superclass host object inheritance, Storm of Vengeance 1.21 produced 1 frame with no missing symbol errors.",
+      "checks": [
+        "Bundle com.Eutechnyx.SoV · 1.21",
+        "1 captured frames in 39.1 s. Process stopped by the test runner."
+      ],
+      "limits": "Fresh sandbox, up to three simultaneous tests on Windows Debug build. Guest or compositor samples only. Input, audio, saves, performance and Android compatibility were outside this check.",
+      "appTitle": "Warhammer 40,000: Storm of Vengeance"
+    },
     {
       "date": "2026-12-13",
       "platform": "POCO M2007J20CG · Android 12 · ARM64 Release",
@@ -2670,6 +2800,95 @@
         "Samples differed. This alone does not establish gameplay."
       ],
       "limits": "Fresh sandbox, up to four simultaneous tests. Guest or compositor samples only. Input, audio, saves, performance and Android compatibility were outside this check."
+    }
+  ],
+  "touchhle-127": [
+    {
+      "date": "2026-12-13",
+      "platform": "Windows x64 · Debug · post-fix verification",
+      "version": "1.0.0",
+      "ipaSha256": "e34027aa52fed674305b213bf7c0d71985f3a1c57cc22a94edf3d1c1faa27489",
+      "buildSha256": "ce59bcce4951efaef522857c358158c2925b7a5a922bf0687ca5e7706da87ba4",
+      "bundleId": "com.gameloft.POPiPad",
+      "summary": "After replacing the Windows host path-separator panic in fs.rs with an error return, Prince of Persia: Warrior Within HD 1.0.0 no longer panicked and produced 2 frames (black screen within 35 s debug run).",
+      "checks": [
+        "Bundle com.gameloft.POPiPad · 1.0.0",
+        "2 captured frames in 39.2 s. Process stopped by the test runner.",
+        "All samples were identical."
+      ],
+      "limits": "Fresh sandbox, up to three simultaneous tests on Windows Debug build. Guest or compositor samples only. Input, audio, saves, performance and Android compatibility were outside this check."
+    }
+  ],
+  "touchhle-275": [
+    {
+      "date": "2026-12-13",
+      "platform": "Windows x64 · Debug · post-fix verification",
+      "version": "1.0.1",
+      "ipaSha256": "d17cb1d032ba13a0af688aeb59325bfd791b8944ec73f0e0a5c28c534c8b3449",
+      "buildSha256": "ce59bcce4951efaef522857c358158c2925b7a5a922bf0687ca5e7706da87ba4",
+      "bundleId": "com.ea.simsmedieval.bv",
+      "summary": "After adding CFNotificationCenter* exports, The Sims Medieval 1.0.1 reached the main menu (SIMS MEDIEVAL, QUESTS ACHIEVED, OPTIONS) with 3 changing frames and no missing symbol warnings.",
+      "checks": [
+        "Bundle com.ea.simsmedieval.bv · 1.0.1",
+        "3 captured frames in 35.2 s. Process stopped by the test runner.",
+        "Samples differed. This alone does not establish gameplay.",
+        "OCR sample: SIMs | EDIEVA | QUESTS ACHEVED | OPTIONS"
+      ],
+      "limits": "Fresh sandbox, up to three simultaneous tests on Windows Debug build. Guest or compositor samples only. Input, audio, saves, performance and Android compatibility were outside this check."
+    }
+  ],
+  "superduper-com-secretexit-trdismount": [
+    {
+      "date": "2026-12-13",
+      "platform": "Windows x64 · Debug · post-fix verification",
+      "version": "1.9.0",
+      "ipaSha256": "cd4ce972853f884d98bdf7ac61f16ab9b89f71d28dcec0a48f9c6b4bf494b9b0",
+      "buildSha256": "ce59bcce4951efaef522857c358158c2925b7a5a922bf0687ca5e7706da87ba4",
+      "bundleId": "com.secretexit.trdismount",
+      "summary": "Turbo Dismount 1.9.0 rendered the intro/splash screen (1 bright frame, luma 163.2) with no crashes.",
+      "checks": [
+        "Bundle com.secretexit.trdismount · 1.9.0",
+        "1 captured frames in 39.1 s. Process stopped by the test runner.",
+        "OCR sample: noun | An automobile equipped | with a turbocharger. | verb"
+      ],
+      "limits": "Fresh sandbox, up to three simultaneous tests on Windows Debug build. Guest or compositor samples only. Input, audio, saves, performance and Android compatibility were outside this check.",
+      "appTitle": "Turbo Dismount"
+    }
+  ],
+  "superduper-com-nbcuni-universal-talkingted": [
+    {
+      "date": "2026-12-13",
+      "platform": "Windows x64 · Debug · post-fix verification",
+      "version": "3.1",
+      "ipaSha256": "0756c2c484ba3338dcf80ae0ba8f0a4922f69b9fa292ca356fbe99733a3ff50e",
+      "buildSha256": "ce59bcce4951efaef522857c358158c2925b7a5a922bf0687ca5e7706da87ba4",
+      "bundleId": "com.nbcuni.universal.talkingted",
+      "summary": "Talking Ted 3.1 reached the 'how to play' tutorial screen with 3 changing frames and no crashes.",
+      "checks": [
+        "Bundle com.nbcuni.universal.talkingted · 3.1",
+        "3 captured frames in 35.2 s. Process stopped by the test runner.",
+        "Samples differed. This alone does not establish gameplay.",
+        "OCR sample: how to play | Interact with ted by tapping him or | using the icons below for hilarious | reactions and rhetoric."
+      ],
+      "limits": "Fresh sandbox, up to three simultaneous tests on Windows Debug build. Guest or compositor samples only. Input, audio, saves, performance and Android compatibility were outside this check.",
+      "appTitle": "Talking Ted"
+    }
+  ],
+  "superduper-com-gameloft-gangstar3": [
+    {
+      "date": "2026-12-13",
+      "platform": "Windows x64 · Debug · post-fix verification",
+      "version": "1.4.11",
+      "ipaSha256": "05467801ada8cbb02edb8aa35258a2594e81228438360397b1922e7e5afe92d0",
+      "buildSha256": "ce59bcce4951efaef522857c358158c2925b7a5a922bf0687ca5e7706da87ba4",
+      "bundleId": "com.gameloft.gangstar3",
+      "summary": "Gangstar Rio: City of Saints 1.4.11 launched without crashing and captured 1 dark frame (luma 5.0) within the 35 s debug observation window.",
+      "checks": [
+        "Bundle com.gameloft.gangstar3 · 1.4.11",
+        "1 captured frames in 35.0 s. Process stopped by the test runner."
+      ],
+      "limits": "Fresh sandbox, up to three simultaneous tests on Windows Debug build. Guest or compositor samples only. Input, audio, saves, performance and Android compatibility were outside this check.",
+      "appTitle": "Gangstar Rio: City of Saints"
     }
   ]
 }
