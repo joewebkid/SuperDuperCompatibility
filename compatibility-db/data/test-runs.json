@@ -2890,5 +2890,133 @@
       "limits": "Fresh sandbox, up to three simultaneous tests on Windows Debug build. Guest or compositor samples only. Input, audio, saves, performance and Android compatibility were outside this check.",
       "appTitle": "Gangstar Rio: City of Saints"
     }
+  ],
+  "superduper-com-dotgears-flap": [
+    {
+      "date": "2026-12-13",
+      "platform": "Windows x64 · Debug · launch check",
+      "version": "1.2",
+      "ipaSha256": "b306da69c5555b1e55aab1fd2e41708c4b1b53cb1893bc9a7f6bcc84d08e57bb",
+      "buildSha256": "5566d5f99e66b3615e3bd7147391252285ee4cd2372707848d64d7fccbf8cbfc",
+      "bundleId": "com.dotgears.flap",
+      "summary": "Flappy Bird 1.2 booted cleanly to the title screen with 3 changing frames (mean luma 178.0) and no crashes.",
+      "checks": [
+        "Bundle com.dotgears.flap · 1.2",
+        "3 captured frame(s) in 35.4 s. Process stopped by the test runner.",
+        "Samples differed. This alone does not establish gameplay.",
+        "OCR sample: FjappgBiöd"
+      ],
+      "limits": "Fresh sandbox on Windows x64 Debug build. Guest or compositor samples only. Input, audio, saves, performance and Android compatibility were outside this check.",
+      "appTitle": "Flappy Bird"
+    }
+  ],
+  "superduper-com-chesstiger-chesstiger": [
+    {
+      "date": "2026-12-13",
+      "platform": "Windows x64 · Debug · launch check",
+      "version": "2012.04",
+      "ipaSha256": "3a3936b75db8d35b8bc1220d905af72c51a8c702e8b6b1095357a230018ea592",
+      "buildSha256": "5566d5f99e66b3615e3bd7147391252285ee4cd2372707848d64d7fccbf8cbfc",
+      "bundleId": "com.chesstiger.ChessTiger",
+      "summary": "Chess Pro with Coach 2012.04 booted to the interactive chessboard UI with 2 changing frames (mean luma 66.3) and no crashes.",
+      "checks": [
+        "Bundle com.chesstiger.ChessTiger · 2012.04",
+        "2 captured frame(s) in 35.3 s. Process stopped by the test runner.",
+        "Samples differed. This alone does not establish gameplay.",
+        "OCR sample: White90:18 | Game | Threats | Moves | Details | Rules"
+      ],
+      "limits": "Fresh sandbox on Windows x64 Debug build. Guest or compositor samples only. Input, audio, saves, performance and Android compatibility were outside this check.",
+      "appTitle": "Chess Pro with Coach"
+    }
+  ],
+  "superduper-com-fingersoft-hillclimbracing": [
+    {
+      "date": "2026-12-13",
+      "platform": "Windows x64 · Debug · launch check",
+      "version": "112",
+      "ipaSha256": "933aa827f16a153d4ee478b0db33a629fd212a5d60aedea3777f2d89aa833525",
+      "buildSha256": "5566d5f99e66b3615e3bd7147391252285ee4cd2372707848d64d7fccbf8cbfc",
+      "bundleId": "com.fingersoft.hillclimbracing",
+      "summary": "Hill Climb Racing booted into landscape 480x320 rendering with 3 changing frames (mean luma 101.4) and no crashes.",
+      "checks": [
+        "Bundle com.fingersoft.hillclimbracing · 112",
+        "3 captured frame(s) in 35.4 s. Process stopped by the test runner.",
+        "Samples differed. This alone does not establish gameplay."
+      ],
+      "limits": "Fresh sandbox on Windows x64 Debug build. Guest or compositor samples only. Input, audio, saves, performance and Android compatibility were outside this check.",
+      "appTitle": "Hill Climb Racing"
+    }
+  ],
+  "touchhle-153": [
+    {
+      "date": "2026-12-13",
+      "platform": "Windows x64 · Debug · launch check",
+      "version": "1.1.84",
+      "ipaSha256": "f8e9dca59545154e5e5d4e5dcb28e1d4ca4036ac222baeba297e10f70201cc12",
+      "buildSha256": "5566d5f99e66b3615e3bd7147391252285ee4cd2372707848d64d7fccbf8cbfc",
+      "bundleId": "com.ea.sims3ambition.bv",
+      "summary": "The Sims 3 Ambitions 1.1.84 booted to the title screen with 2 changing frames (mean luma 119.6) and no crashes.",
+      "checks": [
+        "Bundle com.ea.sims3ambition.bv · 1.1.84",
+        "2 captured frame(s) in 35.3 s. Process stopped by the test runner.",
+        "Samples differed. This alone does not establish gameplay.",
+        "OCR sample: BITIONS"
+      ],
+      "limits": "Fresh sandbox on Windows x64 Debug build. Guest or compositor samples only. Input, audio, saves, performance and Android compatibility were outside this check."
+    }
+  ],
+  "superduper-com-imangi-templerun2": [
+    {
+      "date": "2026-12-13",
+      "platform": "Windows x64 · Debug · launch check",
+      "version": "1.18.2",
+      "ipaSha256": "5487cdad403a1d74441d07b97e5e5fc3e2e8892ee2ac38d9daf7dab4d77058db",
+      "buildSha256": "5566d5f99e66b3615e3bd7147391252285ee4cd2372707848d64d7fccbf8cbfc",
+      "bundleId": "com.imangi.templerun2",
+      "summary": "Temple Run 2 1.18.2 booted and rendered 1 bright frame (mean luma 91.1) without crashing during the 39 s window.",
+      "checks": [
+        "Bundle com.imangi.templerun2 · 1.18.2",
+        "1 captured frame(s) in 39.3 s. Process stopped by the test runner."
+      ],
+      "limits": "Fresh sandbox on Windows x64 Debug build. Guest or compositor samples only. Input, audio, saves, performance and Android compatibility were outside this check.",
+      "appTitle": "Temple Run 2"
+    }
+  ],
+  "superduper-com-halfbrick-jetpack": [
+    {
+      "date": "2026-12-13",
+      "platform": "Windows x64 · Debug · launch check",
+      "version": "1.5.2",
+      "ipaSha256": "2d8344eb936ba280f47fbff745e467ca66a48549110a4f00cdef57e13fddf324",
+      "buildSha256": "5566d5f99e66b3615e3bd7147391252285ee4cd2372707848d64d7fccbf8cbfc",
+      "bundleId": "com.halfbrick.jetpack",
+      "summary": "Jetpack Joyride 1.5.2 reached the HIRING NEW loading screen with 2 changing frames (1 ignored UndefinedInstruction warning, no crash).",
+      "checks": [
+        "Bundle com.halfbrick.jetpack · 1.5.2",
+        "2 captured frame(s) in 39.1 s. Process stopped by the test runner.",
+        "Samples differed. This alone does not establish gameplay.",
+        "OCR sample: HIRING NEW"
+      ],
+      "limits": "Fresh sandbox on Windows x64 Debug build. Guest or compositor samples only. Input, audio, saves, performance and Android compatibility were outside this check.",
+      "appTitle": "Jetpack Joyride"
+    }
+  ],
+  "superduper-com-ndemiccreations-plagueinc": [
+    {
+      "date": "2026-12-13",
+      "platform": "Windows x64 · Debug · post-fix verification",
+      "version": "1.14.5",
+      "ipaSha256": "803227f5b35a698365f4e3b066bb586859744f1c1d23b3d9a27581407122e6dd",
+      "buildSha256": "9b909989656d30f180d2b70608835025ce665e3a406a211bfa51c32c9c7feddc",
+      "bundleId": "com.ndemiccreations.plagueinc",
+      "summary": "After adding _mach_port_mod_refs, _mach_make_memory_entry_64, _CGContextAddPath, _CGContextClip, and _CFReadStreamCreateForStreamedHTTPRequest, Plague Inc. 1.14.5 rendered the main menu (mean luma 166.8) and reached its first GLES frame before guest exit().",
+      "checks": [
+        "Bundle com.ndemiccreations.plagueinc · 1.14.5",
+        "1 captured frame(s) in 26.4 s. Guest exited.",
+        "OCR sample: L.O r PAT | p o x •-1 L.•te"
+      ],
+      "limits": "Fresh sandbox on Windows x64 Debug build. Guest or compositor samples only. Input, audio, saves, performance and Android compatibility were outside this check.",
+      "appTitle": "Plague Inc."
+    }
   ]
 }
