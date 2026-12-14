@@ -1988,6 +1988,21 @@
   ],
   "superduper-www-fishlabs-net-sbh": [
     {
+      "date": "2026-12-14",
+      "platform": "POCO M2007J20CG · Android 12 · ARM64 Debug",
+      "version": "1.6",
+      "buildSha256": "f89b0cd3e892e859e4afd21e3f657c53d6bf6ebc5a9a8e425e21cc0364aae96e",
+      "bundleId": "www.fishlabs.net.sbh",
+      "summary": "On POCO X3 NFC, Snowboard Hero 1.6 booted cleanly past sigsetjmp/siglongjmp into the localized loading screen with progress bar (2 changing frames, no crashes).",
+      "checks": [
+        "Bundle www.fishlabs.net.sbh · 1.6",
+        "2 captured screenshot(s) in 57.5 s. App force-stopped and verified via with-phone-game-test.ps1.",
+        "OCR sample: nOÅGKA3KA | 3agepHMBafire, Harrpwmep, GRAB | ønø Hef€oropwe OC06bje rPfOKW, | qr06bf Ha6parb 60nbwe"
+      ],
+      "limits": "Bounded check on POCO X3 NFC (Android 12, ARM64 Debug) via with-phone-game-test.ps1 + DebugLaunchActivity; process force-stopped and verified after each run. No change to the historical Android rating.",
+      "appTitle": "Snowboard Hero"
+    },
+    {
       "date": "2026-12-13",
       "platform": "Windows x64 · Debug · post-fix verification",
       "version": "1.6",
@@ -2197,6 +2212,20 @@
     }
   ],
   "superduper-com-tapulous-taptaptour": [
+    {
+      "date": "2026-12-14",
+      "platform": "POCO M2007J20CG · Android 12 · ARM64 Debug",
+      "version": "1.0",
+      "buildSha256": "f89b0cd3e892e859e4afd21e3f657c53d6bf6ebc5a9a8e425e21cc0364aae96e",
+      "bundleId": "com.tapulous.taptaptour",
+      "summary": "On POCO X3 NFC after caching SDL_AndroidGetExternalStoragePath off the guest coroutine stack and clearing stale JNI exceptions before SDL_PollEvent, Tap Tap Revenge Tour 1.0 booted cleanly to the title screen with 2 changing frames and no StackOverflowError.",
+      "checks": [
+        "Bundle com.tapulous.taptaptour · 1.0",
+        "2 captured screenshot(s) in 35.7 s. App force-stopped and verified via with-phone-game-test.ps1."
+      ],
+      "limits": "Bounded check on POCO X3 NFC (Android 12, ARM64 Debug) via with-phone-game-test.ps1 + DebugLaunchActivity; process force-stopped and verified after each run. No change to the historical Android rating.",
+      "appTitle": "Tap Tap Revenge Tour"
+    },
     {
       "date": "2026-12-13",
       "platform": "Windows x64 · Debug · post-fix verification",
@@ -2838,15 +2867,15 @@
       "date": "2026-12-14",
       "platform": "POCO M2007J20CG · Android 12 · ARM64 Debug",
       "version": "2.7",
-      "buildSha256": "6405d8a142fcae37efe61d44786728f29f00f5eaa3f215dfc988f035662791b3",
+      "buildSha256": "f89b0cd3e892e859e4afd21e3f657c53d6bf6ebc5a9a8e425e21cc0364aae96e",
       "bundleId": "com.idsoftware.Doom",
-      "summary": "On POCO X3 NFC after adding _CAShow/_CAShowFile, DOOM Classic 2.7 reached the main menu (PLAY GAME / SETTINGS / ABOUT) with 2 changing frames and no crashes.",
+      "summary": "On POCO X3 NFC after scoping UIScreen bounds rotation to iOS 8+, DOOM Classic 2.7 rendered the full uncropped main menu (PLAY GAME / SETTINGS / ABOUT / EXTRAS) with no crashes.",
       "checks": [
         "Bundle com.idsoftware.Doom · 2.7",
-        "2 captured screenshot(s) in 29.6 s. App force-stopped and verified via with-phone-game-test.ps1.",
-        "OCR sample: GAM E | ABOU"
+        "2 captured screenshot(s) in 32.0 s. App force-stopped and verified via with-phone-game-test.ps1.",
+        "OCR sample: PLAY GAME | EXTRAS | SETTINGS | ABOUT"
       ],
-      "limits": "Bounded 22 s check on POCO X3 NFC (Android 12, ARM64 Debug) via with-phone-game-test.ps1 + DebugLaunchActivity; process force-stopped and verified after each run. No change to the historical Android rating."
+      "limits": "Bounded check on POCO X3 NFC (Android 12, ARM64 Debug) via with-phone-game-test.ps1 + DebugLaunchActivity; process force-stopped and verified after each run. No change to the historical Android rating."
     },
     {
       "date": "2026-12-13",
@@ -3107,6 +3136,23 @@
       ],
       "limits": "Bounded 22 s check on POCO X3 NFC (Android 12, ARM64 Debug) via with-phone-game-test.ps1 + DebugLaunchActivity; process force-stopped and verified after each run. No change to the historical Android rating.",
       "appTitle": "Scarface"
+    }
+  ],
+  "superduper-com-ea-simsmedieval-bv": [
+    {
+      "date": "2026-12-14",
+      "platform": "POCO M2007J20CG · Android 12 · ARM64 Debug",
+      "version": "1.0.1",
+      "buildSha256": "f89b0cd3e892e859e4afd21e3f657c53d6bf6ebc5a9a8e425e21cc0364aae96e",
+      "bundleId": "com.ea.simsmedieval.bv",
+      "summary": "On POCO X3 NFC, The Sims Medieval 1.0.1 reached the full main menu (QUESTS ACHIEVED / OPTIONS / HELP & ABOUT / MORE GAMES) with 2 changing frames and no crashes.",
+      "checks": [
+        "Bundle com.ea.simsmedieval.bv · 1.0.1",
+        "2 captured screenshot(s) in 41.2 s. App force-stopped and verified via with-phone-game-test.ps1.",
+        "OCR sample: EDIEVA | OPTIONS | HELP & | MORE GAMES"
+      ],
+      "limits": "Bounded check on POCO X3 NFC (Android 12, ARM64 Debug) via with-phone-game-test.ps1 + DebugLaunchActivity; process force-stopped and verified after each run. No change to the historical Android rating.",
+      "appTitle": "The Sims Medieval"
     }
   ]
 }
