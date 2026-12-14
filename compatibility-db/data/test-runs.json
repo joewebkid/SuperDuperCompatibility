@@ -1,6 +1,20 @@
 {
   "touchhle-1260": [
     {
+      "date": "2026-12-14",
+      "platform": "POCO M2007J20CG · Android 12 · ARM64 Debug",
+      "version": "1.1.5",
+      "buildSha256": "f37e9801a9b853aea0c3e7b9d8e38913e3d5a2ce61129993eba3ef7d9bcf52fd",
+      "bundleId": "www.fishlabs.net.GalaxyOnFire",
+      "summary": "On POCO X3 NFC with gof3d-true-widescreen enabled and LAYOUT_IN_DISPLAY_CUTOUT_MODE_ALWAYS, Galaxy on Fire 1.1.5 rendered edge-to-edge 2400x1080 across the camera cutout with zero black bars and no menu seam.",
+      "checks": [
+        "Bundle www.fishlabs.net.GalaxyOnFire · 1.1.5",
+        "2 captured screenshots (2400x1080) in 37.0 s. App force-stopped and verified via with-phone-game-test.ps1.",
+        "Patch applied: gof3d-true-widescreen (enabled), edge luma confirmed across x=0..2399."
+      ],
+      "limits": "Bounded check on POCO X3 NFC (Android 12, ARM64 Debug) via with-phone-game-test.ps1 + DebugLaunchActivity; process force-stopped and verified after each run. No change to the historical Android rating."
+    },
+    {
       "date": "2026-12-13",
       "platform": "POCO M2007J20CG · Android 12 · ARM64 Release",
       "version": null,
@@ -293,6 +307,20 @@
     }
   ],
   "touchhle-68": [
+    {
+      "date": "2026-12-14",
+      "platform": "POCO M2007J20CG · Android 12 · ARM64 Debug",
+      "version": "3.0.0",
+      "buildSha256": "f37e9801a9b853aea0c3e7b9d8e38913e3d5a2ce61129993eba3ef7d9bcf52fd",
+      "bundleId": "com.clickgamer.AngryBirds",
+      "summary": "On POCO X3 NFC with experimental opt-in angry-birds-fullscreen (host-aspect), Angry Birds 3.0.0 accepted the 320x711 (20:9) virtual canvas cleanly and rendered UI across 2400x1080 without crashing.",
+      "checks": [
+        "Bundle com.clickgamer.AngryBirds · 3.0.0",
+        "2 captured screenshots (2400x1080, mean luma 98.2) in 53.1 s. App force-stopped and verified via with-phone-game-test.ps1.",
+        "OCR sample: LOADING... (positioned in bottom-right 20:9 corner)."
+      ],
+      "limits": "Bounded check on POCO X3 NFC (Android 12, ARM64 Debug) via with-phone-game-test.ps1 + DebugLaunchActivity; process force-stopped and verified after each run. No change to the historical Android rating."
+    },
     {
       "date": "2026-12-13",
       "platform": "POCO M2007J20CG · Android 12 · ARM64 Release",
