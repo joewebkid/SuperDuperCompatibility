@@ -1025,6 +1025,20 @@
   ],
   "superduper-com-robtop-geometryjump": [
     {
+      "date": "2026-12-14",
+      "platform": "POCO M2007J20CG · Android 12 · ARM64 Debug",
+      "version": "1.81",
+      "buildSha256": "6405d8a142fcae37efe61d44786728f29f00f5eaa3f215dfc988f035662791b3",
+      "bundleId": "com.robtop.geometryjump",
+      "summary": "On POCO X3 NFC after adding _AudioUnitAddPropertyListener, Geometry Dash 1.81 booted past the missing import to the RobTop splash screen with 2 frames and no crashes.",
+      "checks": [
+        "Bundle com.robtop.geometryjump · 1.81",
+        "2 captured screenshot(s) in 29.5 s. App force-stopped and verified via with-phone-game-test.ps1."
+      ],
+      "limits": "Bounded 22 s check on POCO X3 NFC (Android 12, ARM64 Debug) via with-phone-game-test.ps1 + DebugLaunchActivity; process force-stopped and verified after each run. No change to the historical Android rating.",
+      "appTitle": "Geometry Dash"
+    },
+    {
       "date": "2026-12-13",
       "platform": "Windows x64 · Debug · post-fix verification",
       "version": "1.81",
@@ -1541,6 +1555,21 @@
     }
   ],
   "superduper-ubi-048-ww": [
+    {
+      "date": "2026-12-14",
+      "platform": "POCO M2007J20CG · Android 12 · ARM64 Debug",
+      "version": "2.0.1",
+      "buildSha256": "6405d8a142fcae37efe61d44786728f29f00f5eaa3f215dfc988f035662791b3",
+      "bundleId": "UBI-048-WW",
+      "summary": "On POCO X3 NFC, POP Classic HD 2.0.1 booted to the Game Center dialog with 2 frames and no crashes.",
+      "checks": [
+        "Bundle UBI-048-WW · 2.0.1",
+        "2 captured screenshot(s) in 29.3 s. App force-stopped and verified via with-phone-game-test.ps1.",
+        "OCR sample: Game Center account required. | The requested operation has been cancelled. | 0K"
+      ],
+      "limits": "Bounded 22 s check on POCO X3 NFC (Android 12, ARM64 Debug) via with-phone-game-test.ps1 + DebugLaunchActivity; process force-stopped and verified after each run. No change to the historical Android rating.",
+      "appTitle": "Prince of Persia Classic HD"
+    },
     {
       "date": "2026-12-13",
       "platform": "POCO M2007J20CG · Android 12 · ARM64 Release",
@@ -2518,6 +2547,21 @@
   ],
   "superduper-com-wavemachine-voiceband": [
     {
+      "date": "2026-12-14",
+      "platform": "POCO M2007J20CG · Android 12 · ARM64 Debug",
+      "version": "1.3",
+      "buildSha256": "6405d8a142fcae37efe61d44786728f29f00f5eaa3f215dfc988f035662791b3",
+      "bundleId": "com.wavemachine.voiceband",
+      "summary": "On POCO X3 NFC, Voice Band 1.3 booted cleanly to the Finishing Install screen with 2 changing frames and no crashes.",
+      "checks": [
+        "Bundle com.wavemachine.voiceband · 1.3",
+        "2 captured screenshot(s) in 29.1 s. App force-stopped and verified via with-phone-game-test.ps1.",
+        "OCR sample: Finishing Install | Time Left 00:09 | Voice Band needs to finish | installing your instruments."
+      ],
+      "limits": "Bounded 22 s check on POCO X3 NFC (Android 12, ARM64 Debug) via with-phone-game-test.ps1 + DebugLaunchActivity; process force-stopped and verified after each run. No change to the historical Android rating.",
+      "appTitle": "Voice Band"
+    },
+    {
       "date": "2026-12-13",
       "platform": "Windows x64 · Debug · post-fix verification",
       "version": "1.3",
@@ -2618,6 +2662,21 @@
     }
   ],
   "superduper-com-eutechnyx-sov": [
+    {
+      "date": "2026-12-14",
+      "platform": "POCO M2007J20CG · Android 12 · ARM64 Debug",
+      "version": "1.21",
+      "buildSha256": "6405d8a142fcae37efe61d44786728f29f00f5eaa3f215dfc988f035662791b3",
+      "bundleId": "com.Eutechnyx.SoV",
+      "summary": "On POCO X3 NFC, Storm of Vengeance 1.21 booted to the title splash screen with 2 frames and no crashes.",
+      "checks": [
+        "Bundle com.Eutechnyx.SoV · 1.21",
+        "2 captured screenshot(s) in 29.3 s. App force-stopped and verified via with-phone-game-test.ps1.",
+        "OCR sample: STOP\" | fid V | Leve"
+      ],
+      "limits": "Bounded 22 s check on POCO X3 NFC (Android 12, ARM64 Debug) via with-phone-game-test.ps1 + DebugLaunchActivity; process force-stopped and verified after each run. No change to the historical Android rating.",
+      "appTitle": "Warhammer 40,000: Storm of Vengeance"
+    },
     {
       "date": "2026-12-13",
       "platform": "Windows x64 · Debug · post-fix verification",
@@ -2775,6 +2834,20 @@
     }
   ],
   "touchhle-2": [
+    {
+      "date": "2026-12-14",
+      "platform": "POCO M2007J20CG · Android 12 · ARM64 Debug",
+      "version": "2.7",
+      "buildSha256": "6405d8a142fcae37efe61d44786728f29f00f5eaa3f215dfc988f035662791b3",
+      "bundleId": "com.idsoftware.Doom",
+      "summary": "On POCO X3 NFC after adding _CAShow/_CAShowFile, DOOM Classic 2.7 reached the main menu (PLAY GAME / SETTINGS / ABOUT) with 2 changing frames and no crashes.",
+      "checks": [
+        "Bundle com.idsoftware.Doom · 2.7",
+        "2 captured screenshot(s) in 29.6 s. App force-stopped and verified via with-phone-game-test.ps1.",
+        "OCR sample: GAM E | ABOU"
+      ],
+      "limits": "Bounded 22 s check on POCO X3 NFC (Android 12, ARM64 Debug) via with-phone-game-test.ps1 + DebugLaunchActivity; process force-stopped and verified after each run. No change to the historical Android rating."
+    },
     {
       "date": "2026-12-13",
       "platform": "POCO M2007J20CG · Android 12 · ARM64 Release",
@@ -3017,6 +3090,23 @@
       ],
       "limits": "Fresh sandbox on Windows x64 Debug build. Guest or compositor samples only. Input, audio, saves, performance and Android compatibility were outside this check.",
       "appTitle": "Plague Inc."
+    }
+  ],
+  "superduper-com-go-starwave-scarface": [
+    {
+      "date": "2026-12-14",
+      "platform": "POCO M2007J20CG · Android 12 · ARM64 Debug",
+      "version": "1.0",
+      "buildSha256": "6405d8a142fcae37efe61d44786728f29f00f5eaa3f215dfc988f035662791b3",
+      "bundleId": "com.go.starwave.scarface",
+      "summary": "On POCO X3 NFC after replacing the GLES1 TEXTURE_2D assert, Scarface 1.0 reached the SCARFACE LAST STAND loading screen with 2 changing frames and no crashes.",
+      "checks": [
+        "Bundle com.go.starwave.scarface · 1.0",
+        "2 captured screenshot(s) in 29.4 s. App force-stopped and verified via with-phone-game-test.ps1.",
+        "OCR sample: LAST STAND | I .3arpyjKa"
+      ],
+      "limits": "Bounded 22 s check on POCO X3 NFC (Android 12, ARM64 Debug) via with-phone-game-test.ps1 + DebugLaunchActivity; process force-stopped and verified after each run. No change to the historical Android rating.",
+      "appTitle": "Scarface"
     }
   ]
 }
