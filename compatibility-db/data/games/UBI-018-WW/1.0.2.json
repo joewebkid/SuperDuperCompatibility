@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "bundleId": "UBI-018-WW",
+  "title": "Prince of Persia Retro",
+  "version": "1.0.2",
+  "overallStatus": "verified",
+  "milestones": {
+    "launch": "verified",
+    "menu": "verified",
+    "gameplay": "verified",
+    "controls": "verified",
+    "fullPlaythrough": "unknown",
+    "saves": "unknown"
+  },
+  "notes": "Green compatibility status approved by the project owner. Two cold launches reached the first playable room. Verified movement in both directions, pause and return to the game. Later levels, completion and saves were not tested.",
+  "testedOn": [
+    {
+      "device": "POCO M2007J20CG, Android 12, ARM64",
+      "appBuild": "Debug APK SHA-256 1ab0ccf86c2360c9847fdc3c68713ff3f249f19c7296872aec42bb862cdcc978",
+      "profile": "Debug in-app touch input",
+      "result": "verified",
+      "notes": "Play passed the palace intro. The prince ran from the gate to the wall. Pause and Back to Game worked. The second launch confirmed both movement arrows."
+    }
+  ],
+  "updated": "2026-12-20"
+}
