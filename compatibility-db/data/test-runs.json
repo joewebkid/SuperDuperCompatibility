@@ -156,6 +156,26 @@
       "bundleId": "com.chillingo.Orions",
       "version": "1.1",
       "ipaSha256": "f3630157aad0b77df019d89ade445a26a59f824ddf12a39845839d687443c9d3",
+      "platform": "Windows x64 · Debug · load dialog",
+      "buildSha256": "fc714a75b274620ea8717ee6a6ac66f41b436f95e87108a116447c218bfaa688",
+      "summary": "The Day 2 slot now opens to a clear map. End Turn reaches Day 3 with 660 blue resources.",
+      "checks": [
+        "Compared identical slot files before and after the load patch. Day 2 restored 580 blue resources. In a separate new campaign, OK dismissed the greeting."
+      ],
+      "limits": "Orions 1.1 on Windows only. Battles and Android were not retested.",
+      "ru": {
+        "summary": "Слот второго дня открылся без старого письма поверх карты. После хода наступил третий день, на счётчике 660 синих ресурсов.",
+        "checks": [
+          "Сравнили загрузку одинаковых файлов до и после исправления. Восстановились 580 синих ресурсов. В отдельной новой кампании кнопка OK закрыла приветствие."
+        ],
+        "limits": "Проверена Orions 1.1 на Windows. Бои и Android в этом прогоне не проверяли."
+      }
+    },
+    {
+      "date": "2026-12-19",
+      "bundleId": "com.chillingo.Orions",
+      "version": "1.1",
+      "ipaSha256": "f3630157aad0b77df019d89ade445a26a59f824ddf12a39845839d687443c9d3",
       "platform": "Windows x64 · Debug · write fix",
       "buildSha256": "9f3605d247dc457cbd75f4247bde2c6d95020ad6b65b0b313f0b1d08d22b63b7",
       "summary": "A fresh Day 2 save now reopens on Day 2. End Turn reaches Day 3.",
@@ -219,6 +239,26 @@
     }
   ],
   "superduper-com-chillingo-orions2": [
+    {
+      "date": "2026-12-19",
+      "bundleId": "com.chillingo.orions2",
+      "version": "1.0",
+      "ipaSha256": "cfe6a18b1111dab38424bb991d6021a9227fb7b843a9b06088e195d41415f07f",
+      "platform": "Windows x64 · Debug · load dialog",
+      "buildSha256": "fc714a75b274620ea8717ee6a6ac66f41b436f95e87108a116447c218bfaa688",
+      "summary": "The old letter is gone after loading Day 2. End Turn reaches Day 3 with the map unobstructed.",
+      "checks": [
+        "The same save restored 520 blue resources, then 540 after one turn. Both the city and the load dialog patches matched."
+      ],
+      "limits": "New campaigns were inconsistent. One greeting lacked OK, another closed normally. Battles and Android not retested.",
+      "ru": {
+        "summary": "После загрузки второго дня старое письмо исчезло. После хода до третьего дня карта осталась открытой.",
+        "checks": [
+          "Из того же сохранения вернулись 520 синих ресурсов. После хода стало 540. Применились оба патча для города и загрузки."
+        ],
+        "limits": "В двух новых кампаниях результаты различались. В первой не было кнопки OK, во второй она закрыла письмо. Бои и Android не проверяли."
+      }
+    },
     {
       "date": "2026-12-19",
       "bundleId": "com.chillingo.orions2",
