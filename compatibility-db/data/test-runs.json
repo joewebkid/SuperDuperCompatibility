@@ -244,6 +244,26 @@
       "bundleId": "com.chillingo.orions2",
       "version": "1.0",
       "ipaSha256": "cfe6a18b1111dab38424bb991d6021a9227fb7b843a9b06088e195d41415f07f",
+      "platform": "Windows x64 · Debug · campaign greeting",
+      "buildSha256": "16367b3c6aa9e2efc8219970e610a382d0052de09d8b87fa39efdec37d713e9e",
+      "summary": "Both new campaigns showed a working OK button. With Show Tutorial enabled the greeting led into the training battle.",
+      "checks": [
+        "Started two campaigns without the tutorial, dismissed both greetings and reached Day 2. Saved one, restarted, loaded Day 2 with 520 blue resources and advanced to Day 3 with 540. A separate tutorial reached the health explanation."
+      ],
+      "limits": "Windows Debug only. This run did not finish the battle or test Android.",
+      "ru": {
+        "summary": "В двух новых партиях кнопка OK закрыла приветствие. С включённым Show Tutorial после приветствия открылся учебный бой.",
+        "checks": [
+          "Начали две кампании без обучения, закрыли оба письма и завершили первый ход. Одну партию сохранили. После перезапуска загрузился второй день с 520 синими ресурсами, после хода наступил третий день с 540. Отдельно в учебном бою дошли до объяснения здоровья."
+        ],
+        "limits": "Проверка на Windows Debug. Бой не завершали, Android на этой сборке не проверяли."
+      }
+    },
+    {
+      "date": "2026-12-19",
+      "bundleId": "com.chillingo.orions2",
+      "version": "1.0",
+      "ipaSha256": "cfe6a18b1111dab38424bb991d6021a9227fb7b843a9b06088e195d41415f07f",
       "platform": "Windows x64 · Debug · load dialog",
       "buildSha256": "fc714a75b274620ea8717ee6a6ac66f41b436f95e87108a116447c218bfaa688",
       "summary": "The old letter is gone after loading Day 2. End Turn reaches Day 3 with the map unobstructed.",
