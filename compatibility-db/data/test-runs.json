@@ -1889,6 +1889,27 @@
       "bundleId": "UBI-018-WW",
       "version": "1.0.2",
       "ipaSha256": "e9cc82caac774f1d3e9a4efaa3ff354c1a78b699f00e246e5537b0f1dfe32ab1",
+      "platform": "Windows x64 · Debug · menu",
+      "buildSha256": "73953a0ca80af93bd839a29a05d906aafe3098baa7d5774821144701dc12f767",
+      "summary": "The white rectangle on the right of the Prince of Persia Retro menu is gone.",
+      "checks": [
+        "Tapped the former login placeholder. The menu stayed open and Play started the palace intro."
+      ],
+      "limits": "Legacy Facebook sign-in remains unavailable. Menu and intro only. No Android or save test.",
+      "ru": {
+        "summary": "В меню Prince of Persia Retro исчез белый прямоугольник справа.",
+        "checks": [
+          "Нажали на место прежней заглушки входа. Меню осталось открытым, а Play запустила заставку во дворце."
+        ],
+        "limits": "Вход через Facebook недоступен. Проверили меню и заставку. Android и сохранения не проверяли."
+      },
+      "appTitle": "Prince of Persia Retro"
+    },
+    {
+      "date": "2026-12-19",
+      "bundleId": "UBI-018-WW",
+      "version": "1.0.2",
+      "ipaSha256": "e9cc82caac774f1d3e9a4efaa3ff354c1a78b699f00e246e5537b0f1dfe32ab1",
       "platform": "Windows x64 · Debug · first level",
       "buildSha256": "6bc822f0f830815a8b59d6177ae2792dc1a0abfa57e7ddee68df89fd15f96201",
       "summary": "Prince of Persia Retro opened the first playable room after the startup crash was fixed.",
