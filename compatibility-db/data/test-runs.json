@@ -2393,6 +2393,26 @@
       "bundleId": "com.go.starwave.scarface",
       "version": "1.0",
       "ipaSha256": "89660b2afd898ed18be8a876876509c15dd3ceecd0321ea742aad0c7f83846e3",
+      "platform": "POCO M2007J20CG · Android 12 · ARM64 Debug · profile",
+      "buildSha256": "0a11beaab457a7b72727d574efa544d01fbcd5cdbe77d6774985c3676c6ca6f3",
+      "summary": "Scarface accepted the default profile and opened the Russian menu. Selecting Play led to a black screen.",
+      "checks": [
+        "Confirmed the name with Enter, selected Play and tapped the screen again. The profile file was created."
+      ],
+      "limits": "The screen was still black about 50 seconds after Play. No shooting, checkpoints or mission progress confirmed.",
+      "ru": {
+        "summary": "Scarface приняла стандартный профиль и открыла русское меню. После выбора «Игра» экран стал чёрным.",
+        "checks": [
+          "Подтвердили имя клавишей Enter, выбрали «Игра» и ещё раз коснулись экрана. Появился файл профиля."
+        ],
+        "limits": "Спустя примерно 50 секунд после выбора «Игра» экран оставался чёрным. Стрельбу и прохождение миссии не подтвердили."
+      }
+    },
+    {
+      "date": "2026-12-19",
+      "bundleId": "com.go.starwave.scarface",
+      "version": "1.0",
+      "ipaSha256": "89660b2afd898ed18be8a876876509c15dd3ceecd0321ea742aad0c7f83846e3",
       "platform": "POCO M2007J20CG · Android 12 · ARM64 Debug · launch",
       "buildSha256": "18ba012c6213680078c299c258c12aebf1eb42c9ed72314b4e20c01745e0329c",
       "summary": "Scarface reached the Russian loading screen.",
