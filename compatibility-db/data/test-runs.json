@@ -156,6 +156,26 @@
       "bundleId": "com.chillingo.Orions",
       "version": "1.1",
       "ipaSha256": "f3630157aad0b77df019d89ade445a26a59f824ddf12a39845839d687443c9d3",
+      "platform": "POCO M2007J20CG · Android 12 · ARM64 Debug · day 3 repeat",
+      "buildSha256": "0a11beaab457a7b72727d574efa544d01fbcd5cdbe77d6774985c3676c6ca6f3",
+      "summary": "Orions reached day 3 after a second cold reload of the same save.",
+      "checks": [
+        "Loaded Gliding Waters on day 2 with 580 blue crystals. End Turn showed Enemy Turn and returned to the player on day 3 with 660 crystals. The in-game menu opened."
+      ],
+      "limits": "Early campaign without the tutorial. Battles and full completion untested.",
+      "ru": {
+        "summary": "После повторной загрузки того же сохранения Orions дошла до третьего дня.",
+        "checks": [
+          "Загрузили Gliding Waters на второй день с 580 синими кристаллами. Дождались конца хода противника. На третий день стало 660 кристаллов, открылось игровое меню."
+        ],
+        "limits": "Начало кампании без обучения. Бои и полное прохождение не проверяли."
+      }
+    },
+    {
+      "date": "2026-12-19",
+      "bundleId": "com.chillingo.Orions",
+      "version": "1.1",
+      "ipaSha256": "f3630157aad0b77df019d89ade445a26a59f824ddf12a39845839d687443c9d3",
       "platform": "POCO M2007J20CG · Android 12 · ARM64 Debug · day 2 reload",
       "buildSha256": "0a11beaab457a7b72727d574efa544d01fbcd5cdbe77d6774985c3676c6ca6f3",
       "summary": "Orions restored Gliding Waters on day 2. End Turn started the enemy turn.",
