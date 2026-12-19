@@ -156,6 +156,26 @@
       "bundleId": "com.chillingo.Orions",
       "version": "1.1",
       "ipaSha256": "f3630157aad0b77df019d89ade445a26a59f824ddf12a39845839d687443c9d3",
+      "platform": "POCO M2007J20CG · Android 12 · ARM64 Debug · day 2 reload",
+      "buildSha256": "0a11beaab457a7b72727d574efa544d01fbcd5cdbe77d6774985c3676c6ca6f3",
+      "summary": "Orions restored Gliding Waters on day 2. End Turn started the enemy turn.",
+      "checks": [
+        "After restarting the app, loaded the first slot and confirmed the selected island, governor Marfera and resources (580/100/0/0). The map moved to the enemy airship."
+      ],
+      "limits": "This run ended during Enemy Turn. No battle or later campaign progress verified.",
+      "ru": {
+        "summary": "Orions восстановила остров Gliding Waters на второй день. После завершения хода начал действовать противник.",
+        "checks": [
+          "Перезапустили приложение, загрузили первый слот и сверили остров, губернатора Marfera и ресурсы (580/100/0/0). Карта переместилась к дирижаблю противника."
+        ],
+        "limits": "Этот запуск остановили во время Enemy Turn. Бои и дальнейшее прохождение не проверены."
+      }
+    },
+    {
+      "date": "2026-12-19",
+      "bundleId": "com.chillingo.Orions",
+      "version": "1.1",
+      "ipaSha256": "f3630157aad0b77df019d89ade445a26a59f824ddf12a39845839d687443c9d3",
       "platform": "POCO M2007J20CG · Android 12 · ARM64 Debug · day 2 save",
       "buildSha256": "0a11beaab457a7b72727d574efa544d01fbcd5cdbe77d6774985c3676c6ca6f3",
       "summary": "Orions reached day 2 on POCO and saved to the first empty slot.",
