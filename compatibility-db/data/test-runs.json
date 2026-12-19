@@ -1682,6 +1682,48 @@
   ],
   "superduper-ubi-018-ww": [
     {
+      "date": "2026-12-19",
+      "bundleId": "UBI-018-WW",
+      "version": "1.0.2",
+      "ipaSha256": "e9cc82caac774f1d3e9a4efaa3ff354c1a78b699f00e246e5537b0f1dfe32ab1",
+      "platform": "POCO M2007J20CG · Android 12 · ARM64 Debug",
+      "buildSha256": "6d7f83af39891b375f21c542120c3534ee9807a76e914b414209d2b5d70f2ee9",
+      "summary": "Prince of Persia Retro 1.0.2 called abort() before gameplay.",
+      "checks": [
+        "The device recorded a guest failure. The earlier Release menu observation had no confirmed version."
+      ],
+      "limits": "Input and saves could not be tested.",
+      "ru": {
+        "summary": "Prince of Persia Retro 1.0.2 завершилась с abort() до начала игры.",
+        "checks": [
+          "Телефон записал ошибку гостевой игры. В предыдущей проверке Release версия игры в меню не была установлена."
+        ],
+        "limits": "Проверить управление и сохранения не удалось."
+      },
+      "appTitle": "Prince of Persia Retro"
+    },
+    {
+      "date": "2026-12-19",
+      "bundleId": "UBI-018-WW",
+      "version": "1.0.2",
+      "ipaSha256": "e9cc82caac774f1d3e9a4efaa3ff354c1a78b699f00e246e5537b0f1dfe32ab1",
+      "platform": "Windows x64 · Debug",
+      "buildSha256": "560a9a7a8dfecd62752e673b3f6265322db0afcf597d3bf9d0050bfce99d44bc",
+      "summary": "Prince of Persia Retro 1.0.2 called abort() before gameplay.",
+      "checks": [
+        "The Windows log reported __gnu_cxx::__concurrence_lock_error before abort()."
+      ],
+      "limits": "Input and saves could not be tested.",
+      "ru": {
+        "summary": "Prince of Persia Retro 1.0.2 завершилась с abort() до начала игры.",
+        "checks": [
+          "В журнале Windows перед остановкой записано __gnu_cxx::__concurrence_lock_error."
+        ],
+        "limits": "Проверить управление и сохранения не удалось."
+      },
+      "appTitle": "Prince of Persia Retro"
+    },
+    {
       "date": "2026-12-13",
       "platform": "POCO M2007J20CG · Android 12 · ARM64 Release",
       "version": null,
@@ -2052,7 +2094,9 @@
       "summary": "Shrek Forever After HD reached language selection. The logo and language screen appeared upside down relative to the emulator overlay.",
       "ru": {
         "summary": "Shrek Forever After HD дошёл до выбора языка. Логотип и экран выбора языка были перевёрнуты относительно панели эмулятора.",
-        "checks": ["Запуск из тестовой библиотеки. Получены два кадра с телефона. Завершение процесса проверено."],
+        "checks": [
+          "Запуск из тестовой библиотеки. Получены два кадра с телефона. Завершение процесса проверено."
+        ],
         "limits": "Проверен только запуск. Точная версия игры не подтверждена. Геймплей, звук, скорость и сохранения не проверялись."
       },
       "checks": [
@@ -2072,7 +2116,11 @@
       "summary": "Reached the language selection screen in Shrek Forever After HD.",
       "ru": {
         "summary": "В Shrek Forever After HD открылся экран выбора языка.",
-        "checks": ["Версия 1.0.0, com.gameloft.Shrek4iPad.", "За 53,3 секунды получено три кадра. Затем тест завершил процесс.", "Кадры отличаются, но это не доказывает работоспособность управления."],
+        "checks": [
+          "Версия 1.0.0, com.gameloft.Shrek4iPad.",
+          "За 53,3 секунды получено три кадра. Затем тест завершил процесс.",
+          "Кадры отличаются, но это не доказывает работоспособность управления."
+        ],
         "limits": "Чистая тестовая папка, до четырёх параллельных запусков. Ввод, звук, сохранения, скорость и работа на Android не проверялись."
       },
       "checks": [
