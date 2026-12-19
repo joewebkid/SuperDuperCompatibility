@@ -1043,6 +1043,27 @@
   ],
   "superduper-com-bigbluebubble-elvenchronicles": [
     {
+      "date": "2026-12-19",
+      "bundleId": "com.bigbluebubble.ElvenChronicles",
+      "version": "1.0",
+      "ipaSha256": "e8bea3df5a5e6d2ac7f5bf1f169c3f0d0659009b7938492d694a4e04dcb55731",
+      "platform": "POCO M2007J20CG · Android 12 · ARM64 Debug",
+      "buildSha256": "6d7f83af39891b375f21c542120c3534ee9807a76e914b414209d2b5d70f2ee9",
+      "summary": "Elven Chronicles 1.0 reached New Game on POCO.",
+      "checks": [
+        "The publisher logo and Presents screen preceded the main menu."
+      ],
+      "limits": "Device input restriction. Movement and save reload remain untested.",
+      "ru": {
+        "summary": "Elven Chronicles 1.0 дошла до меню New Game на POCO.",
+        "checks": [
+          "После заставки издателя и надписи Presents открылось главное меню."
+        ],
+        "limits": "Из-за ограничения автоматического ввода на телефоне перемещение и загрузка сохранения не проверены."
+      },
+      "appTitle": "Elven Chronicles"
+    },
+    {
       "date": "2026-12-13",
       "platform": "POCO M2007J20CG · Android 12 · ARM64 Release",
       "version": null,
@@ -2040,6 +2061,26 @@
     }
   ],
   "touchhle-920": [
+    {
+      "date": "2026-12-19",
+      "bundleId": "com.go.starwave.scarface",
+      "version": "1.0",
+      "ipaSha256": "89660b2afd898ed18be8a876876509c15dd3ceecd0321ea742aad0c7f83846e3",
+      "platform": "POCO M2007J20CG · Android 12 · ARM64 Debug",
+      "buildSha256": "6d7f83af39891b375f21c542120c3534ee9807a76e914b414209d2b5d70f2ee9",
+      "summary": "Scarface 1.0 reached the Russian name entry screen with Tony prefilled.",
+      "checks": [
+        "Android rejected the automated tap before confirmation."
+      ],
+      "limits": "Gameplay and saving untested. This is a device automation restriction.",
+      "ru": {
+        "summary": "Scarface 1.0 открыла русскую клавиатуру. В поле имени уже стояло «Тони».",
+        "checks": [
+          "Android отклонил автоматическое нажатие до подтверждения имени."
+        ],
+        "limits": "Проверку ввода ограничили настройки телефона. Игровой процесс и сохранения не проверены."
+      }
+    },
     {
       "date": "2026-12-19",
       "bundleId": "com.go.starwave.scarface",
