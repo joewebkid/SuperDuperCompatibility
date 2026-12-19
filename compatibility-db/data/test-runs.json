@@ -284,6 +284,26 @@
       "bundleId": "com.chillingo.orions2",
       "version": "1.0",
       "ipaSha256": "cfe6a18b1111dab38424bb991d6021a9227fb7b843a9b06088e195d41415f07f",
+      "platform": "POCO M2007J20CG · Android 12 · ARM64 Debug · day 3 reload",
+      "buildSha256": "0a11beaab457a7b72727d574efa544d01fbcd5cdbe77d6774985c3676c6ca6f3",
+      "summary": "Orions 2 reloaded day 2 on POCO and advanced to day 3.",
+      "checks": [
+        "After a full restart the first slot showed Day 2. Load restored the same map, selected island and resources (520/500/500/500). End Turn advanced to day 3 and 540 blue crystals."
+      ],
+      "limits": "One manual save and reload without tutorial. No battle or full campaign verified.",
+      "ru": {
+        "summary": "Orions 2 на POCO загрузила второй день и перешла к третьему.",
+        "checks": [
+          "После полного перезапуска в первом слоте был второй день. Загрузились та же карта, выбранный остров и ресурсы (520/500/500/500). Завершили ход и получили третий день с 540 синими кристаллами."
+        ],
+        "limits": "Один цикл ручного сохранения и загрузки без обучения. Бои и полное прохождение не проверяли."
+      }
+    },
+    {
+      "date": "2026-12-19",
+      "bundleId": "com.chillingo.orions2",
+      "version": "1.0",
+      "ipaSha256": "cfe6a18b1111dab38424bb991d6021a9227fb7b843a9b06088e195d41415f07f",
       "platform": "POCO M2007J20CG · Android 12 · ARM64 Debug · day 2 save",
       "buildSha256": "0a11beaab457a7b72727d574efa544d01fbcd5cdbe77d6774985c3676c6ca6f3",
       "summary": "The Orions 2 campaign reached day 2 and created a manual save on POCO.",
