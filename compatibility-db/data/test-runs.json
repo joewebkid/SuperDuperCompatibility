@@ -1267,6 +1267,27 @@
       "bundleId": "com.bigbluebubble.ElvenChronicles",
       "version": "1.0",
       "ipaSha256": "e8bea3df5a5e6d2ac7f5bf1f169c3f0d0659009b7938492d694a4e04dcb55731",
+      "platform": "POCO M2007J20CG · Android 12 · ARM64 Debug · village save",
+      "buildSha256": "0a11beaab457a7b72727d574efa544d01fbcd5cdbe77d6774985c3676c6ca6f3",
+      "summary": "Elven Chronicles reached the village and saved the game on POCO.",
+      "checks": [
+        "The screen was black at 50 seconds. Waited for New Game, tapped through the opening dialogue, reached the village and saved from the book menu. Save Complete appeared and EC.dat was created (3398 bytes)."
+      ],
+      "limits": "Save creation only. No combat or later quests tested.",
+      "ru": {
+        "summary": "В Elven Chronicles на POCO удалось выйти в деревню и сохранить игру.",
+        "checks": [
+          "На 50-й секунде экран ещё был чёрным. Дождались меню, выбрали New Game, прошли диалог и вышли в деревню. В меню книги подтвердили сохранение. Игра показала Save Complete и создала EC.dat размером 3398 байт."
+        ],
+        "limits": "В этом запуске проверили запись сохранения. Бои и следующие задания не проверены."
+      },
+      "appTitle": "Elven Chronicles"
+    },
+    {
+      "date": "2026-12-19",
+      "bundleId": "com.bigbluebubble.ElvenChronicles",
+      "version": "1.0",
+      "ipaSha256": "e8bea3df5a5e6d2ac7f5bf1f169c3f0d0659009b7938492d694a4e04dcb55731",
       "platform": "POCO M2007J20CG · Android 12 · ARM64 Debug · launch",
       "buildSha256": "18ba012c6213680078c299c258c12aebf1eb42c9ed72314b4e20c01745e0329c",
       "summary": "Elven Chronicles showed a black portrait screen during the short run.",
