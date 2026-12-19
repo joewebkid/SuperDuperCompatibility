@@ -1267,6 +1267,27 @@
       "bundleId": "com.bigbluebubble.ElvenChronicles",
       "version": "1.0",
       "ipaSha256": "e8bea3df5a5e6d2ac7f5bf1f169c3f0d0659009b7938492d694a4e04dcb55731",
+      "platform": "POCO M2007J20CG · Android 12 · ARM64 Debug · Continue",
+      "buildSha256": "0a11beaab457a7b72727d574efa544d01fbcd5cdbe77d6774985c3676c6ca6f3",
+      "summary": "Continue restored the village after a full app restart on POCO.",
+      "checks": [
+        "EC.dat matched the previous save byte for byte before relaunch. Selected Continue, returned to the same village and opened the party screen. Rogan and Jada were level 1 with 500 gold."
+      ],
+      "limits": "One early save and reload only. No combat or later story progress tested.",
+      "ru": {
+        "summary": "После полного перезапуска на POCO кнопка Continue вернула отряд в деревню.",
+        "checks": [
+          "Перед запуском сверили файл EC.dat с созданным сохранением. Нажали Continue, вернулись в ту же деревню и открыли меню отряда. Роган и Джада первого уровня, в кошельке 500 золотых."
+        ],
+        "limits": "Один цикл сохранения и загрузки в начале игры. Бои и следующие задания не проверены."
+      },
+      "appTitle": "Elven Chronicles"
+    },
+    {
+      "date": "2026-12-19",
+      "bundleId": "com.bigbluebubble.ElvenChronicles",
+      "version": "1.0",
+      "ipaSha256": "e8bea3df5a5e6d2ac7f5bf1f169c3f0d0659009b7938492d694a4e04dcb55731",
       "platform": "POCO M2007J20CG · Android 12 · ARM64 Debug · village save",
       "buildSha256": "0a11beaab457a7b72727d574efa544d01fbcd5cdbe77d6774985c3676c6ca6f3",
       "summary": "Elven Chronicles reached the village and saved the game on POCO.",
