@@ -2250,6 +2250,49 @@
   ],
   "superduper-com-turner-surgeon2": [
     {
+      "bundleId": "com.turner.Surgeon2",
+      "version": "2.3",
+      "ipaSha256": "051dd3284388f25b04750600edabfc8cdbfe361e2f2998709e708755bb116fb9",
+      "appTitle": "Surgeon 2",
+      "date": "2026-12-19",
+      "platform": "Windows x64 · Debug · extended launch",
+      "buildSha256": "560a9a7a8dfecd62752e673b3f6265322db0afcf597d3bf9d0050bfce99d44bc",
+      "limits": "Launch check only. No level completion, sound, save or performance assessment.",
+      "summary": "Amateur Surgeon 2 reached Play Game and Buy Junk in the 175-second sample. The 140-second sample was still dark. The earlier short runs missed the menu.",
+      "checks": [
+        "The same IPA and Windows executable were used in all three launches. The sample times do not measure the exact time to menu."
+      ]
+    },
+    {
+      "bundleId": "com.turner.Surgeon2",
+      "version": "2.3",
+      "ipaSha256": "051dd3284388f25b04750600edabfc8cdbfe361e2f2998709e708755bb116fb9",
+      "appTitle": "Surgeon 2",
+      "date": "2026-12-19",
+      "platform": "POCO M2007J20CG · Android 12 · ARM64 Debug",
+      "buildSha256": "6d7f83af39891b375f21c542120c3534ee9807a76e914b414209d2b5d70f2ee9",
+      "limits": "Launch check only. No level completion, sound, save or performance assessment.",
+      "summary": "Amateur Surgeon 2 reached Play Game and Buy Junk. An early dark frame was followed by the Mediatonic logo and then the main menu.",
+      "checks": [
+        "The menu appeared in the third and fourth samples. The runtime confirmed version 2.3. No operation was started.",
+        "The runtime bundle and version matched the selected archive. Process cleanup verified."
+      ]
+    },
+    {
+      "bundleId": "com.turner.Surgeon2",
+      "version": "2.3",
+      "ipaSha256": "051dd3284388f25b04750600edabfc8cdbfe361e2f2998709e708755bb116fb9",
+      "appTitle": "Surgeon 2",
+      "date": "2026-12-19",
+      "platform": "Windows x64 · Debug · launch repeat",
+      "buildSha256": "560a9a7a8dfecd62752e673b3f6265322db0afcf597d3bf9d0050bfce99d44bc",
+      "limits": "Launch check only. No level completion, sound, save or performance assessment.",
+      "summary": "The first run showed a Mediatonic logo. A separate 95-second run showed the Adult Swim logo between dark samples. The main menu seen on December 13 was not confirmed in these runs.",
+      "checks": [
+        "The render loop reached 300 frames in the repeat. This does not establish a freeze or playable state."
+      ]
+    },
+    {
       "date": "2026-12-13",
       "platform": "Windows x64 · Debug · launch check",
       "version": "2.3",
@@ -2515,6 +2558,33 @@
     }
   ],
   "touchhle-75": [
+    {
+      "bundleId": "com.activision.thps2",
+      "version": "1.2.1",
+      "ipaSha256": "79ecc259360998f4760b4331d5b90503b378b162b7c5d9380dd4e6050b3edd7b",
+      "date": "2026-12-19",
+      "platform": "POCO M2007J20CG · Android 12 · ARM64 Debug",
+      "buildSha256": "6d7f83af39891b375f21c542120c3534ee9807a76e914b414209d2b5d70f2ee9",
+      "limits": "Launch check only. No level completion, sound, save or performance assessment.",
+      "summary": "Tony Hawk’s Pro Skater 2 reached the wheel menu with Career Mode selected and Accept visible.",
+      "checks": [
+        "The loading screen and main menu were visible. No skating session was started.",
+        "The runtime bundle and version matched the selected archive. Process cleanup verified."
+      ]
+    },
+    {
+      "bundleId": "com.activision.thps2",
+      "version": "1.2.1",
+      "ipaSha256": "79ecc259360998f4760b4331d5b90503b378b162b7c5d9380dd4e6050b3edd7b",
+      "date": "2026-12-19",
+      "platform": "Windows x64 · Debug · launch repeat",
+      "buildSha256": "560a9a7a8dfecd62752e673b3f6265322db0afcf597d3bf9d0050bfce99d44bc",
+      "limits": "Launch check only. No level completion, sound, save or performance assessment.",
+      "summary": "The menu wheel appeared first. The Select Player screen with skater statistics was visible at 53 seconds.",
+      "checks": [
+        "The log shows mouse input during this run. This was not an unattended navigation replay."
+      ]
+    },
     {
       "date": "2026-12-13",
       "platform": "Windows x64 · Debug · launch check",
