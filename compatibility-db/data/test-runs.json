@@ -2132,6 +2132,27 @@
       "bundleId": "UBI-018-WW",
       "version": "1.0.2",
       "ipaSha256": "e9cc82caac774f1d3e9a4efaa3ff354c1a78b699f00e246e5537b0f1dfe32ab1",
+      "platform": "POCO M2007J20CG · Android 12 · ARM64 Debug · first room",
+      "buildSha256": "1ab0ccf86c2360c9847fdc3c68713ff3f249f19c7296872aec42bb862cdcc978",
+      "summary": "Prince of Persia Retro passed the palace crash and reached the first playable room on POCO.",
+      "checks": [
+        "Tapped Play and advanced the intro. The prince ran right from the gate to the wall. Pause opened and Back to Game returned to the room."
+      ],
+      "limits": "Debug in-app input. Level completion, saves and physical gamepads were not tested.",
+      "ru": {
+        "summary": "В Prince of Persia Retro на POCO удалось пройти место вылета во дворце и попасть в первую игровую комнату.",
+        "checks": [
+          "Нажали Play и прошли заставку. Принц пробежал от решётки до стены по экранной стрелке вправо. Открыли паузу и вернулись в комнату через Back to Game."
+        ],
+        "limits": "Нажатия внутри отладочной сборки. Прохождение уровня, сохранения и физический геймпад не проверены."
+      },
+      "appTitle": "Prince of Persia Retro"
+    },
+    {
+      "date": "2026-12-20",
+      "bundleId": "UBI-018-WW",
+      "version": "1.0.2",
+      "ipaSha256": "e9cc82caac774f1d3e9a4efaa3ff354c1a78b699f00e246e5537b0f1dfe32ab1",
       "platform": "Windows x64 · Debug · draw thread handoff",
       "buildSha256": "be58270ae9dce46d29eaa6df53ded3a11c9300be245fe0e90679e798a4a19d63",
       "summary": "Prince of Persia Retro reached the first playable room with the draw thread fix on Windows.",
