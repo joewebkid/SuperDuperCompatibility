@@ -200,6 +200,26 @@
   ],
   "superduper-com-chillingo-orions2": [
     {
+      "date": "2026-12-19",
+      "bundleId": "com.chillingo.orions2",
+      "version": "1.0",
+      "ipaSha256": "cfe6a18b1111dab38424bb991d6021a9227fb7b843a9b06088e195d41415f07f",
+      "platform": "Windows x64 · Debug · save test",
+      "buildSha256": "560a9a7a8dfecd62752e673b3f6265322db0afcf597d3bf9d0050bfce99d44bc",
+      "summary": "Day 2 and 520 blue resources returned after loading. End Turn reached Day 3, but a greeting covered the map.",
+      "checks": [
+        "Started a campaign, dismissed the greeting, ended a turn, saved in the first slot and loaded it in a new process. After another turn the counter reached 540. The city composition patch applied automatically."
+      ],
+      "limits": "The greeting returned without OK. Tapping the text and former OK location did not dismiss it. Battles and longer campaigns remain untested.",
+      "ru": {
+        "summary": "После загрузки вернулись второй день и 520 синих ресурсов. Удалось перейти на третий день, но приветствие перекрыло карту.",
+        "checks": [
+          "Начали кампанию, закрыли приветствие, завершили ход и сохранились в первый слот. Загрузили его в новом процессе. После следующего хода счётчик вырос до 540. Патч отображения города применился автоматически."
+        ],
+        "limits": "Приветствие вернулось без OK. Нажатия на текст и на прежнее место кнопки не закрыли окно. Бои и длительное прохождение не проверены."
+      }
+    },
+    {
       "date": "2026-12-13",
       "platform": "POCO M2007J20CG · Android 12 · ARM64 Release",
       "version": "1.0",
