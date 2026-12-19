@@ -2044,6 +2044,20 @@
       "ipaSha256": "051dd3284388f25b04750600edabfc8cdbfe361e2f2998709e708755bb116fb9",
       "appTitle": "Surgeon 2",
       "date": "2026-12-19",
+      "platform": "Windows x64 · Debug · extended launch",
+      "buildSha256": "560a9a7a8dfecd62752e673b3f6265322db0afcf597d3bf9d0050bfce99d44bc",
+      "limits": "Launch check only. No level completion, sound, save or performance assessment.",
+      "summary": "Amateur Surgeon 2 reached Play Game and Buy Junk in the 175-second sample. The 140-second sample was still dark. The earlier short runs missed the menu.",
+      "checks": [
+        "The same IPA and Windows executable were used in all three launches. The sample times do not measure the exact time to menu."
+      ]
+    },
+    {
+      "bundleId": "com.turner.Surgeon2",
+      "version": "2.3",
+      "ipaSha256": "051dd3284388f25b04750600edabfc8cdbfe361e2f2998709e708755bb116fb9",
+      "appTitle": "Surgeon 2",
+      "date": "2026-12-19",
       "platform": "POCO M2007J20CG · Android 12 · ARM64 Debug",
       "buildSha256": "6d7f83af39891b375f21c542120c3534ee9807a76e914b414209d2b5d70f2ee9",
       "limits": "Launch check only. No level completion, sound, save or performance assessment.",
