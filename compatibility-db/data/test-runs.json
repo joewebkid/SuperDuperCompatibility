@@ -1950,6 +1950,27 @@
       "bundleId": "UBI-018-WW",
       "version": "1.0.2",
       "ipaSha256": "e9cc82caac774f1d3e9a4efaa3ff354c1a78b699f00e246e5537b0f1dfe32ab1",
+      "platform": "POCO M2007J20CG · Android 12 · ARM64 Debug · Play",
+      "buildSha256": "0a11beaab457a7b72727d574efa544d01fbcd5cdbe77d6774985c3676c6ca6f3",
+      "summary": "The menu appeared without the white block. Play opened the palace intro, then emulation stopped.",
+      "checks": [
+        "The Play tap was dispatched inside the debug app. The palace was visible before an UndefinedInstruction loop at 0x1000."
+      ],
+      "limits": "First room, movement and saves unverified on this phone.",
+      "ru": {
+        "summary": "Меню открылось без белого прямоугольника. После Play появилась заставка с дворцом, затем эмуляция остановилась.",
+        "checks": [
+          "Нажатие Play внутри отладочной сборки открыло вид на дворец. Затем журнал зафиксировал повтор UndefinedInstruction по адресу 0x1000."
+        ],
+        "limits": "До первой игровой комнаты не дошли. Управление персонажем и сохранения не проверены."
+      },
+      "appTitle": "Prince of Persia Retro"
+    },
+    {
+      "date": "2026-12-19",
+      "bundleId": "UBI-018-WW",
+      "version": "1.0.2",
+      "ipaSha256": "e9cc82caac774f1d3e9a4efaa3ff354c1a78b699f00e246e5537b0f1dfe32ab1",
       "platform": "POCO M2007J20CG · Android 12 · ARM64 Debug · launch",
       "buildSha256": "18ba012c6213680078c299c258c12aebf1eb42c9ed72314b4e20c01745e0329c",
       "summary": "Prince of Persia Retro stayed on the Ubisoft splash during the short run.",
