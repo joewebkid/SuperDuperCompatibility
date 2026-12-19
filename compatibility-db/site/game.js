@@ -1,3 +1,6 @@
+import {initLocale,localizedRun} from "./locale.mjs";
+const {lang,t,Russian,localize} = initLocale();
+document.querySelectorAll('a[href="../"]').forEach(link=>link.href="../?lang="+lang);
 const reportForm = new URL("report/", new URL("./", import.meta.url));
 const dataRoot = new URL("data/", import.meta.url);
 
@@ -16,9 +19,10 @@ function testHistory(runs) {
     <div class="section-heading"><div><p class="section-kicker">TEST HISTORY</p>
       <h2>Recent checks</h2></div></div>
     <p class="muted">These checks do not change the Android rating.</p>
-    <div class="report-cards">${runs.map((run) => `
+    <div class="report-cards">${runs.map(run=>localizedRun(run,lang)).map((run) => `
       <article class="report-card">
-        <p class="muted">${escapeHtml(run.date)} · ${escapeHtml(run.version || "Version unconfirmed")}</p>
+        <p class="muted">${escapeHtml(run.date)} · ${escapeHtml(run.version || t("Version unconfirmed"))}</p>
+        ${run.buildSha256 ? `<small>SHA-256: <code title="${escapeHtml(run.buildSha256)}">${escapeHtml(run.buildSha256.slice(0,12))}</code></small>` : ""}
         <h3>${escapeHtml(run.platform)}</h3>
         <p>${escapeHtml(run.summary)}</p>
         <ul>${run.checks.map((item) => `<li>${escapeHtml(item)}</li>`).join("")}</ul>
@@ -32,7 +36,7 @@ function stars(rating, source = "superduper") {
   const value = Math.max(0, Math.min(5, rating));
   const sourceLabel = source === "touchhle" ? "touchHLE" : "Super Duper";
   const icons = Array.from({ length: 5 }, (_, index) => `<span class="star-icon ${index < value ? "filled" : "empty"}" aria-hidden="true"></span>`).join("");
-  return `<span class="star-rating ${source}" role="img" aria-label="${sourceLabel}: ${value} of 5 stars">${icons}</span>`;
+  return `<span class="star-rating ${source}" role="img" aria-label="${sourceLabel}: ${value} ${Russian?'из 5':'of 5 stars'}">${icons}</span>`;
 }
 
 function statusLabel(status) {
@@ -69,7 +73,7 @@ function reportCard(record) {
   const profile = record.recommendedProfile ? `<p><strong>Recommended profile:</strong> <code>${escapeHtml(record.recommendedProfile)}</code></p>` : "";
   return `
     <article class="report-card">
-      <div class="report-card-title"><div><h3>Super Duper Android report</h3><p class="muted">${escapeHtml(record.version)} · updated ${escapeHtml(record.updated)}</p></div><strong class="rating">${stars(record.androidRating)}</strong></div>
+      <div class="report-card-title"><div><h3>Super Duper Android report</h3><p class="muted">${escapeHtml(record.version)} · ${Russian?'обновлено':'updated'} ${escapeHtml(record.updated)}</p></div><strong class="rating">${stars(record.androidRating)}</strong></div>
       <p><span class="status ${escapeHtml(record.overallStatus)}">${escapeHtml(statusLabel(record.overallStatus))}</span></p>
       ${record.notes ? `<p>${escapeHtml(record.notes)}</p>` : ""}
       ${profile}
@@ -157,13 +161,13 @@ async function load() {
     if (defaultVersion) submitUrl.searchParams.set("version", defaultVersion);
     const bundleId = androidRecords[0]?.bundleId ?? sourceRecord?.versions?.[0]?.bundleId ?? app.testRuns?.[0]?.bundleId;
     if (bundleId) submitUrl.searchParams.set("bundle", bundleId);
-    document.title = `${app.title} · Super Duper Compatibility`;
+    document.title = app.title + " · " + t("Super Duper Android Compatibility");
 
     const facts = rows([
       ["App name", escapeHtml(app.title)],
       ["Release year", escapeHtml(app.releaseYear || "—")],
       ["Developer / Publisher", escapeHtml(app.developerPublisher || "—")],
-      ["Genres", escapeHtml((app.genres ?? []).join(", ") || "—")],
+      ["Genres", escapeHtml((app.genres ?? []).map(t).join(", ") || "—")],
       ["Super Duper Android result", `<span class="status ${escapeHtml(app.android?.overallStatus ?? "unknown")}">${escapeHtml(statusLabel(app.android?.overallStatus))}</span> ${app.android?.bestRating ? `<span class="rating">${stars(app.android.bestRating)}</span>` : ""}`],
       ["Last Super Duper update", escapeHtml(app.android?.lastUpdated || "—")],
     ]);
@@ -204,8 +208,13 @@ async function load() {
       </section>
       ${communityBlock}
       ${sourceBlock}`;
+    target.querySelectorAll('h1,.facts-table tr:first-child td,.facts-table tr:nth-child(3) td,.game-hero-row p:not(:empty)').forEach(el=>{
+      if (el.textContent !== 'Unknown developer / publisher') el.setAttribute('data-original','');
+    });
+    localize(target);
   } catch (error) {
     target.innerHTML = `<div class="error-state"><h1>Compatibility record unavailable</h1><p>${escapeHtml(error.message)}</p><a href="../">Return to the catalogue</a></div>`;
+    localize(target);
     console.error(error);
   }
 }

@@ -1,5 +1,89 @@
 {
+  "touchhle-275": [
+    {
+      "date": "2026-12-14",
+      "platform": "POCO M2007J20CG · Android 12 · ARM64 Debug",
+      "version": "1.0.1",
+      "bundleId": "com.ea.simsmedieval.bv",
+      "frameSha256": "ac799544135d7a3c170ae0a54743bc9bda44f68222111f10244b7191d43ffdd5",
+      "summary": "The main menu showed the play button, quests, options and help.",
+      "checks": [
+        "Captured on the device. Process shutdown verified."
+      ],
+      "limits": "Launch observation only. Interaction, sound, saves and speed were not assessed.",
+      "ru": {
+        "summary": "В главном меню видны кнопка запуска, задания, настройки и справка.",
+        "checks": [
+          "Кадр получен с телефона. Завершение процесса проверено."
+        ],
+        "limits": "Проверен только запуск. Управление, звук, сохранения и скорость не оценивались."
+      }
+    }
+  ],
+  "superduper-com-gameloft-sharkdash": [
+    {
+      "date": "2026-12-18",
+      "platform": "Redmi Turbo 4 Pro · 25053RT47C · ARM64 Debug",
+      "version": "1.0.3",
+      "bundleId": "com.gameloft.SharkDash",
+      "appTitle": "Shark Dash",
+      "ipaSha256": "5b01515e7ed165fb0c062855307b7868ab42910601ed000fc06e1932eacd7e46",
+      "buildSha256": "55f90cb392d84fef3609a70c54a39298223cbc92d5e3f034953d074b79bf20ad",
+      "summary": "The updated debug build displayed the Shark Dash splash screen. The app then lost foreground focus.",
+      "checks": [
+        "Launch after updating the test package. The runner stopped when focus changed."
+      ],
+      "limits": "Interrupted run, not a confirmed crash. No level, audio, save or performance verdict.",
+      "ru": {
+        "summary": "После обновления тестовой сборки появилась заставка Shark Dash. Затем игра ушла в фон.",
+        "checks": [
+          "Запуск после обновления. Проверка остановлена при переключении приложения."
+        ],
+        "limits": "Прогон прерван, вылет не подтверждён. Уровни, звук, сохранения и скорость не оценивались."
+      }
+    },
+    {
+      "date": "2026-12-18",
+      "platform": "Redmi Turbo 4 Pro · 25053RT47C · ARM64 Debug",
+      "version": "1.0.3",
+      "bundleId": "com.gameloft.SharkDash",
+      "appTitle": "Shark Dash",
+      "ipaSha256": "5b01515e7ed165fb0c062855307b7868ab42910601ed000fc06e1932eacd7e46",
+      "buildSha256": "e2bb31631370c8a279e75b49cca54638f1c8bd5bbdd0ad439ef3085015026efe",
+      "summary": "Reached the HOME level selector after choosing English. The first level was available.",
+      "checks": [
+        "Language screen, splash screen, HOME menu and level selection on the earlier debug build."
+      ],
+      "limits": "Menu input only. No level, audio, save or performance verdict.",
+      "ru": {
+        "summary": "После выбора английского языка открылась сетка уровней HOME. Первый уровень доступен.",
+        "checks": [
+          "На предыдущей тестовой сборке проверены выбор языка, заставка, меню HOME и выбор уровня."
+        ],
+        "limits": "Проверены только меню и ввод в них. Уровни, звук, сохранения и скорость не оценивались."
+      }
+    }
+  ],
   "touchhle-1260": [
+    {
+      "date": "2026-12-14",
+      "platform": "POCO M2007J20CG · Android 12 · ARM64 Debug",
+      "version": "1.1.5",
+      "bundleId": "www.fishlabs.net.GalaxyOnFire",
+      "frameSha256": "b391090b720a5b556e067f445986e82e828b90efcb628e6e03e9f031ccfa7a3a",
+      "summary": "The German audio prompt was visible across the landscape screen.",
+      "checks": [
+        "Captured on the device. Process shutdown verified."
+      ],
+      "limits": "Launch observation only. Interaction, sound, saves and speed were not assessed.",
+      "ru": {
+        "summary": "В альбомной ориентации виден экран выбора звука на немецком языке.",
+        "checks": [
+          "Кадр получен с телефона. Завершение процесса проверено."
+        ],
+        "limits": "Проверен только запуск. Управление, звук, сохранения и скорость не оценивались."
+      }
+    },
     {
       "date": "2026-12-13",
       "platform": "POCO M2007J20CG · Android 12 · ARM64 Release",
@@ -293,6 +377,25 @@
     }
   ],
   "touchhle-68": [
+    {
+      "date": "2026-12-14",
+      "platform": "POCO M2007J20CG · Android 12 · ARM64 Debug",
+      "version": "3.0.0",
+      "bundleId": "com.clickgamer.AngryBirds",
+      "frameSha256": "acaab241fb71d885d690eca8da2afbf31fc859766cfc7fae645a417885936a02",
+      "summary": "The splash artwork had side bars. LOADING appeared at lower right. The fullscreen patch was not confirmed.",
+      "checks": [
+        "Captured on the device. Process shutdown verified."
+      ],
+      "limits": "Launch observation only. Interaction, sound, saves and speed were not assessed.",
+      "ru": {
+        "summary": "Заставка с полями по бокам, надпись LOADING справа внизу. Применение полноэкранного патча не подтверждено.",
+        "checks": [
+          "Кадр получен с телефона. Завершение процесса проверено."
+        ],
+        "limits": "Проверен только запуск. Управление, звук, сохранения и скорость не оценивались."
+      }
+    },
     {
       "date": "2026-12-13",
       "platform": "POCO M2007J20CG · Android 12 · ARM64 Release",
@@ -737,6 +840,25 @@
   ],
   "touchhle-56": [
     {
+      "date": "2026-12-14",
+      "platform": "POCO M2007J20CG · Android 12 · ARM64 Debug",
+      "version": "2.7",
+      "bundleId": "com.idsoftware.Doom",
+      "frameSha256": "9699493434bae2d5e533df2adb4e02f2cc72dca1ed55496c521209d1e9681222",
+      "summary": "The full main menu displayed Play Game, Settings, About and Extras.",
+      "checks": [
+        "Captured on the device. Process shutdown verified."
+      ],
+      "limits": "Launch observation only. Interaction, sound, saves and speed were not assessed.",
+      "ru": {
+        "summary": "В главном меню видны все четыре пункта: Play Game, Settings, About и Extras.",
+        "checks": [
+          "Кадр получен с телефона. Завершение процесса проверено."
+        ],
+        "limits": "Проверен только запуск. Управление, звук, сохранения и скорость не оценивались."
+      }
+    },
+    {
       "date": "2026-12-13",
       "platform": "POCO M2007J20CG · Android 12 · ARM64 Release",
       "version": "2.7",
@@ -992,6 +1114,26 @@
     }
   ],
   "superduper-com-robtop-geometryjump": [
+    {
+      "date": "2026-12-14",
+      "platform": "POCO M2007J20CG · Android 12 · ARM64 Debug",
+      "version": "1.81",
+      "bundleId": "com.robtop.geometryjump",
+      "appTitle": "Geometry Dash",
+      "frameSha256": "cf20aeb51f06649b06ca7b40fd6e63f6883e0c97006f938a59d32dce8b60399b",
+      "summary": "The RobTop logo appeared sideways in a portrait capture.",
+      "checks": [
+        "Captured on the device. Process shutdown verified."
+      ],
+      "limits": "Launch observation only. Interaction, sound, saves and speed were not assessed.",
+      "ru": {
+        "summary": "На вертикальном снимке логотип RobTop повёрнут набок.",
+        "checks": [
+          "Кадр получен с телефона. Завершение процесса проверено."
+        ],
+        "limits": "Проверен только запуск. Управление, звук, сохранения и скорость не оценивались."
+      }
+    },
     {
       "date": "2026-12-13",
       "platform": "POCO M2007J20CG · Android 12 · ARM64 Release",
@@ -1493,6 +1635,26 @@
   ],
   "superduper-ubi-048-ww": [
     {
+      "date": "2026-12-14",
+      "platform": "POCO M2007J20CG · Android 12 · ARM64 Debug",
+      "version": "2.0.1",
+      "bundleId": "UBI-048-WW",
+      "appTitle": "Prince of Persia Classic HD",
+      "frameSha256": "c952159c7499f6e0e7838364b1a1d5a645e8b7aeee0fbdd10039532442751463",
+      "summary": "A Game Center account prompt reported a cancelled operation.",
+      "checks": [
+        "Captured on the device. Process shutdown verified."
+      ],
+      "limits": "Launch observation only. Interaction, sound, saves and speed were not assessed.",
+      "ru": {
+        "summary": "Диалог Game Center сообщил, что требуется учётная запись и операция отменена.",
+        "checks": [
+          "Кадр получен с телефона. Завершение процесса проверено."
+        ],
+        "limits": "Проверен только запуск. Управление, звук, сохранения и скорость не оценивались."
+      }
+    },
+    {
       "date": "2026-12-13",
       "platform": "POCO M2007J20CG · Android 12 · ARM64 Release",
       "version": null,
@@ -1837,6 +1999,25 @@
   ],
   "touchhle-920": [
     {
+      "date": "2026-12-14",
+      "platform": "POCO M2007J20CG · Android 12 · ARM64 Debug",
+      "version": "1.0",
+      "bundleId": "com.go.starwave.scarface",
+      "frameSha256": "5fa431dc8c9e9d1aaa1d8457b4f94d0f6e9a746be5f79b1e38a725ee3ad62a44",
+      "summary": "The title and Russian loading label appeared.",
+      "checks": [
+        "Captured on the device. Process shutdown verified."
+      ],
+      "limits": "Launch observation only. Interaction, sound, saves and speed were not assessed.",
+      "ru": {
+        "summary": "Видны логотип и надпись «Загрузка».",
+        "checks": [
+          "Кадр получен с телефона. Завершение процесса проверено."
+        ],
+        "limits": "Проверен только запуск. Управление, звук, сохранения и скорость не оценивались."
+      }
+    },
+    {
       "date": "2026-12-13",
       "platform": "POCO M2007J20CG · Android 12 · ARM64 Release",
       "version": null,
@@ -1869,6 +2050,11 @@
       "version": null,
       "buildSha256": "5b97a2867bf5a3c866a641cee964b6a39d0f83af5db862e8cfdba7d21612b9e4",
       "summary": "Shrek Forever After HD reached language selection. The logo and language screen appeared upside down relative to the emulator overlay.",
+      "ru": {
+        "summary": "Shrek Forever After HD дошёл до выбора языка. Логотип и экран выбора языка были перевёрнуты относительно панели эмулятора.",
+        "checks": ["Запуск из тестовой библиотеки. Получены два кадра с телефона. Завершение процесса проверено."],
+        "limits": "Проверен только запуск. Точная версия игры не подтверждена. Геймплей, звук, скорость и сохранения не проверялись."
+      },
       "checks": [
         "Library launch in the test app. 2 on-device screenshots. Cleanup verified."
       ],
@@ -1884,6 +2070,11 @@
       "buildSha256": "758578af3abb637c272315b2848c8536d1714bf98f7decf48c2ff50bb7d8a050",
       "bundleId": "com.gameloft.Shrek4iPad",
       "summary": "Reached the language selection screen in Shrek Forever After HD.",
+      "ru": {
+        "summary": "В Shrek Forever After HD открылся экран выбора языка.",
+        "checks": ["Версия 1.0.0, com.gameloft.Shrek4iPad.", "За 53,3 секунды получено три кадра. Затем тест завершил процесс.", "Кадры отличаются, но это не доказывает работоспособность управления."],
+        "limits": "Чистая тестовая папка, до четырёх параллельных запусков. Ввод, звук, сохранения, скорость и работа на Android не проверялись."
+      },
       "checks": [
         "Bundle com.gameloft.Shrek4iPad · 1.0.0",
         "3 captured frames in 53.3 s. Process stopped by the test runner.",
@@ -1894,6 +2085,26 @@
     }
   ],
   "superduper-www-fishlabs-net-sbh": [
+    {
+      "date": "2026-12-14",
+      "platform": "POCO M2007J20CG · Android 12 · ARM64 Debug",
+      "version": "1.6",
+      "bundleId": "www.fishlabs.net.sbh",
+      "appTitle": "Snowboard Hero",
+      "frameSha256": "d3272062f8b29b006fed3a82f404bd40d28ab7f291f412467e95c83fa861822f",
+      "summary": "A Russian loading tip and progress bar appeared.",
+      "checks": [
+        "Captured on the device. Process shutdown verified."
+      ],
+      "limits": "Launch observation only. Interaction, sound, saves and speed were not assessed.",
+      "ru": {
+        "summary": "На экране загрузки видны подсказка на русском и полоса прогресса.",
+        "checks": [
+          "Кадр получен с телефона. Завершение процесса проверено."
+        ],
+        "limits": "Проверен только запуск. Управление, звук, сохранения и скорость не оценивались."
+      }
+    },
     {
       "date": "2026-12-13",
       "platform": "POCO M2007J20CG · Android 12 · ARM64 Release",
@@ -2130,6 +2341,26 @@
     }
   ],
   "superduper-com-tapulous-taptaptour": [
+    {
+      "date": "2026-12-14",
+      "platform": "POCO M2007J20CG · Android 12 · ARM64 Debug",
+      "version": "1.0",
+      "bundleId": "com.tapulous.taptaptour",
+      "appTitle": "Tap Tap Revenge Tour",
+      "frameSha256": "973e760bd172a6d3115970fb20f98cf4aecd60d1ad62442895eca8e1c854fcff",
+      "summary": "The Tap Tap Revenge Tour title screen appeared.",
+      "checks": [
+        "Captured on the device. Process shutdown verified."
+      ],
+      "limits": "Launch observation only. Interaction, sound, saves and speed were not assessed.",
+      "ru": {
+        "summary": "Появилась заставка Tap Tap Revenge Tour.",
+        "checks": [
+          "Кадр получен с телефона. Завершение процесса проверено."
+        ],
+        "limits": "Проверен только запуск. Управление, звук, сохранения и скорость не оценивались."
+      }
+    },
     {
       "date": "2026-12-13",
       "platform": "POCO M2007J20CG · Android 12 · ARM64 Release",
@@ -2490,6 +2721,26 @@
   ],
   "superduper-com-wavemachine-voiceband": [
     {
+      "date": "2026-12-14",
+      "platform": "POCO M2007J20CG · Android 12 · ARM64 Debug",
+      "version": "1.3",
+      "bundleId": "com.wavemachine.voiceband",
+      "appTitle": "Voice Band",
+      "frameSha256": "3ad4429a3f16b760f20c9c6b29e174888fe294ccca59e8b38d9663ca0f8b0220",
+      "summary": "The instrument installation screen displayed 00:09 remaining. Completion was not observed.",
+      "checks": [
+        "Captured on the device. Process shutdown verified."
+      ],
+      "limits": "Launch observation only. Interaction, sound, saves and speed were not assessed.",
+      "ru": {
+        "summary": "На экране установки инструментов оставалось 00:09. Окончание установки не проверено.",
+        "checks": [
+          "Кадр получен с телефона. Завершение процесса проверено."
+        ],
+        "limits": "Проверен только запуск. Управление, звук, сохранения и скорость не оценивались."
+      }
+    },
+    {
       "date": "2026-12-13",
       "platform": "POCO M2007J20CG · Android 12 · ARM64 Release",
       "version": "1.1",
@@ -2573,6 +2824,26 @@
     }
   ],
   "superduper-com-eutechnyx-sov": [
+    {
+      "date": "2026-12-14",
+      "platform": "POCO M2007J20CG · Android 12 · ARM64 Debug",
+      "version": "1.21",
+      "bundleId": "com.Eutechnyx.SoV",
+      "appTitle": "Warhammer 40,000: Storm of Vengeance",
+      "frameSha256": "9e509d5e87c9877685f28c7f1683a1d5c27a5c0e4332d7a6d19e727225bc3924",
+      "summary": "The Storm of Vengeance title screen appeared.",
+      "checks": [
+        "Captured on the device. Process shutdown verified."
+      ],
+      "limits": "Launch observation only. Interaction, sound, saves and speed were not assessed.",
+      "ru": {
+        "summary": "Появилась заставка Storm of Vengeance.",
+        "checks": [
+          "Кадр получен с телефона. Завершение процесса проверено."
+        ],
+        "limits": "Проверен только запуск. Управление, звук, сохранения и скорость не оценивались."
+      }
+    },
     {
       "date": "2026-12-13",
       "platform": "POCO M2007J20CG · Android 12 · ARM64 Release",
