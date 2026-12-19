@@ -1167,6 +1167,27 @@
       "bundleId": "com.bigbluebubble.ElvenChronicles",
       "version": "1.0",
       "ipaSha256": "e8bea3df5a5e6d2ac7f5bf1f169c3f0d0659009b7938492d694a4e04dcb55731",
+      "platform": "Windows x64 · Debug · save reload",
+      "buildSha256": "5e1833b7f36cb077cec0931eac312cbf880646c1be3d2c2356b2ca3eb5c0d351",
+      "summary": "Continue now restores the party near the circular platform after restarting the emulator.",
+      "checks": [
+        "Saved after walking through the village. A new process loaded EC.dat (3398 bytes). Rogan and Jada retained their stats and 500 coins. Walking worked after loading."
+      ],
+      "limits": "Early village only. Combat, later saves and Android were not tested. No previous missing save was recovered.",
+      "ru": {
+        "summary": "После перезапуска появилась кнопка Continue. Отряд вернулся к круглой площадке.",
+        "checks": [
+          "Прошли по деревне и сохранились. В новом процессе загрузили EC.dat размером 3398 байт. У Рогана и Джады сохранились характеристики, в кошельке осталось 500 монет. После загрузки герой двигается."
+        ],
+        "limits": "Проверено начало игры в деревне. Бои, поздние сохранения и Android не проверяли. Старые пропавшие сохранения не восстанавливали."
+      },
+      "appTitle": "Elven Chronicles"
+    },
+    {
+      "date": "2026-12-19",
+      "bundleId": "com.bigbluebubble.ElvenChronicles",
+      "version": "1.0",
+      "ipaSha256": "e8bea3df5a5e6d2ac7f5bf1f169c3f0d0659009b7938492d694a4e04dcb55731",
       "platform": "Windows x64 · Debug · save test",
       "buildSha256": "560a9a7a8dfecd62752e673b3f6265322db0afcf597d3bf9d0050bfce99d44bc",
       "summary": "Save Complete appeared, but the campaign could not be resumed.",
