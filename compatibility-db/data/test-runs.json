@@ -284,6 +284,26 @@
       "bundleId": "com.chillingo.orions2",
       "version": "1.0",
       "ipaSha256": "cfe6a18b1111dab38424bb991d6021a9227fb7b843a9b06088e195d41415f07f",
+      "platform": "POCO M2007J20CG · Android 12 · ARM64 Debug · day 2 save",
+      "buildSha256": "0a11beaab457a7b72727d574efa544d01fbcd5cdbe77d6774985c3676c6ca6f3",
+      "summary": "The Orions 2 campaign reached day 2 and created a manual save on POCO.",
+      "checks": [
+        "Started without the tutorial, dismissed the governor greeting with OK and advanced the turn. Blue crystals increased from 500 to 520. Saving in the first empty slot created save1.sav."
+      ],
+      "limits": "Save creation only. Battles were not tested.",
+      "ru": {
+        "summary": "В кампании Orions 2 на POCO дошли до второго дня и записали сохранение вручную.",
+        "checks": [
+          "Начали без обучения, закрыли приветствие губернатора кнопкой OK и завершили ход. Число синих кристаллов выросло с 500 до 520. Запись в первый пустой слот создала save1.sav."
+        ],
+        "limits": "В этом запуске проверили запись сохранения. Бои не проверены."
+      }
+    },
+    {
+      "date": "2026-12-19",
+      "bundleId": "com.chillingo.orions2",
+      "version": "1.0",
+      "ipaSha256": "cfe6a18b1111dab38424bb991d6021a9227fb7b843a9b06088e195d41415f07f",
       "platform": "POCO M2007J20CG · Android 12 · ARM64 Debug · Load Game",
       "buildSha256": "0a11beaab457a7b72727d574efa544d01fbcd5cdbe77d6774985c3676c6ca6f3",
       "summary": "Orions 2 opened the Load Game screen on POCO.",
