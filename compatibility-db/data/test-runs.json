@@ -152,6 +152,26 @@
   ],
   "touchhle-274": [
     {
+      "date": "2026-12-19",
+      "bundleId": "com.chillingo.Orions",
+      "version": "1.1",
+      "ipaSha256": "f3630157aad0b77df019d89ade445a26a59f824ddf12a39845839d687443c9d3",
+      "platform": "Windows x64 · Debug · save test",
+      "buildSha256": "560a9a7a8dfecd62752e673b3f6265322db0afcf597d3bf9d0050bfce99d44bc",
+      "summary": "The Day 2 slot reopened on Day 1 after restarting Windows Debug.",
+      "checks": [
+        "Started a campaign, closed the greeting, ended a turn and saved to slot 1. Load listed Day 2. The map showed Day 1, 580 blue resources and a greeting without OK. The side menu still responded."
+      ],
+      "limits": "The save write logged Windows error 1784. The file was 393186 bytes. Reliable progress restoration failed in this run.",
+      "ru": {
+        "summary": "После перезапуска «Шарлотки» слот Day 2 открылся на первом дне.",
+        "checks": [
+          "Начали кампанию, закрыли приветствие, завершили ход и сохранились в первый слот. В списке загрузки указан второй день. На карте остались 580 синих ресурсов, но показан первый день и приветствие без кнопки OK. Боковое меню открылось."
+        ],
+        "limits": "При записи файла журнал зафиксировал ошибку Windows 1784. Размер файла 393186 байт. Восстановить состояние кампании целиком не удалось."
+      }
+    },
+    {
       "date": "2026-12-13",
       "platform": "POCO M2007J20CG · Android 12 · ARM64 Release",
       "version": "1.1",
