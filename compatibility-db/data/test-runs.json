@@ -3694,6 +3694,26 @@
   ],
   "superduper-com-secretexit-zenbound1": [
     {
+      "date": "2026-12-20",
+      "bundleId": "com.secretexit.zenbound1",
+      "version": "1.5.0",
+      "ipaSha256": "631bfd730339dd8f9ab37ff3a404cc49a30c85cc5da418267d102d98b72a3d0e",
+      "platform": "Windows x64 · Debug · Humility reload",
+      "buildSha256": "be58270ae9dce46d29eaa6df53ded3a11c9300be245fe0e90679e798a4a19d63",
+      "summary": "Zen Bound completed Humility at 86% and retained access to Insecurity after a cold restart.",
+      "checks": [
+        "Wrapped the first figure using 21.4 of 25 m, tied the glowing nail and selected End. The tree retained two flowers after restarting. Opened Insecurity and increased coverage from 3% to 9% with swipes."
+      ],
+      "limits": "Windows only. Dark triangular shapes appeared near the rope. The second level was not completed. No new Android result.",
+      "ru": {
+        "summary": "В Zen Bound прошли Humility на 86%. После перезапуска следующий уровень Insecurity остался доступен.",
+        "checks": [
+          "Обмотали первую фигуру, использовали 21,4 м из 25, закрепили верёвку на светящемся гвозде и нажали End. После перезапуска на дереве остались два цветка. Открыли Insecurity и жестами подняли покрытие с 3% до 9%."
+        ],
+        "limits": "Проверка на Windows. У верёвки видны тёмные треугольники. Второй уровень не завершали. Нового результата Android нет."
+      }
+    },
+    {
       "date": "2026-12-13",
       "platform": "POCO M2007J20CG · Android 12 · ARM64 Release",
       "version": null,
