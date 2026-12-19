@@ -1047,6 +1047,27 @@
       "bundleId": "com.bigbluebubble.ElvenChronicles",
       "version": "1.0",
       "ipaSha256": "e8bea3df5a5e6d2ac7f5bf1f169c3f0d0659009b7938492d694a4e04dcb55731",
+      "platform": "Windows x64 · Debug · save test",
+      "buildSha256": "560a9a7a8dfecd62752e673b3f6265322db0afcf597d3bf9d0050bfce99d44bc",
+      "summary": "Save Complete appeared, but the campaign could not be resumed.",
+      "checks": [
+        "Completed the opening dialogue, walked to a circular platform, opened the party screen, saved and exited via the game menu. Both the title screen and a fresh process offered New Game without a load option."
+      ],
+      "limits": "The isolated sandbox contained no files. The log warned of a read-only parent for Documents/. Cause unconfirmed.",
+      "ru": {
+        "summary": "Игра показала Save Complete, но продолжить с сохранённого места не удалось.",
+        "checks": [
+          "После диалога герой дошёл до круглой площадки. Открыли характеристики отряда, сохранились и вышли через меню игры. И сразу после выхода, и после перезапуска доступна только новая игра."
+        ],
+        "limits": "В отдельной папке игры файлов не появилось. Журнал предупредил о запрете записи в родительский каталог Documents/. Причина пока не установлена."
+      },
+      "appTitle": "Elven Chronicles"
+    },
+    {
+      "date": "2026-12-19",
+      "bundleId": "com.bigbluebubble.ElvenChronicles",
+      "version": "1.0",
+      "ipaSha256": "e8bea3df5a5e6d2ac7f5bf1f169c3f0d0659009b7938492d694a4e04dcb55731",
       "platform": "POCO M2007J20CG · Android 12 · ARM64 Debug",
       "buildSha256": "6d7f83af39891b375f21c542120c3534ee9807a76e914b414209d2b5d70f2ee9",
       "summary": "Elven Chronicles 1.0 reached New Game on POCO.",
