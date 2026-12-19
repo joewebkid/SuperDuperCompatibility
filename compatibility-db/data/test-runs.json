@@ -1889,6 +1889,27 @@
       "bundleId": "UBI-018-WW",
       "version": "1.0.2",
       "ipaSha256": "e9cc82caac774f1d3e9a4efaa3ff354c1a78b699f00e246e5537b0f1dfe32ab1",
+      "platform": "Windows x64 · Debug · first level",
+      "buildSha256": "6bc822f0f830815a8b59d6177ae2792dc1a0abfa57e7ddee68df89fd15f96201",
+      "summary": "Prince of Persia Retro opened the first playable room after the startup crash was fixed.",
+      "checks": [
+        "Selected Play and passed the intro. The prince moved right and left with the on-screen arrows. Pause and Back to Game worked. A second process reached the palace intro without aborting."
+      ],
+      "limits": "The first level was not completed. Save recovery and Android were not tested on this build.",
+      "ru": {
+        "summary": "Prince of Persia Retro открыла первую игровую комнату после исправления вылета при запуске.",
+        "checks": [
+          "Нажали Play и прошли заставку. Принц двигался вправо и влево по экранным стрелкам. Пауза и Back to Game сработали. При повторном запуске открылась сцена во дворце без вылета."
+        ],
+        "limits": "Первый уровень не завершали. Сохранения и Android на этой сборке не проверяли."
+      },
+      "appTitle": "Prince of Persia Retro"
+    },
+    {
+      "date": "2026-12-19",
+      "bundleId": "UBI-018-WW",
+      "version": "1.0.2",
+      "ipaSha256": "e9cc82caac774f1d3e9a4efaa3ff354c1a78b699f00e246e5537b0f1dfe32ab1",
       "platform": "POCO M2007J20CG · Android 12 · ARM64 Debug",
       "buildSha256": "6d7f83af39891b375f21c542120c3534ee9807a76e914b414209d2b5d70f2ee9",
       "summary": "Prince of Persia Retro 1.0.2 called abort() before gameplay.",
@@ -2243,6 +2264,26 @@
     }
   ],
   "touchhle-920": [
+    {
+      "date": "2026-12-19",
+      "bundleId": "com.go.starwave.scarface",
+      "version": "1.0",
+      "ipaSha256": "89660b2afd898ed18be8a876876509c15dd3ceecd0321ea742aad0c7f83846e3",
+      "platform": "Windows x64 · Debug · aiming and firing",
+      "buildSha256": "6bc822f0f830815a8b59d6177ae2792dc1a0abfa57e7ddee68df89fd15f96201",
+      "summary": "Scarface kept the 3D room visible while aiming and firing. The score reached 20.",
+      "checks": [
+        "Loaded a test profile, dismissed the tutorial, moved the stick and fired. Paused, resumed, moved the sight and fired again. The room was still visible in the later capture."
+      ],
+      "limits": "First room only. Mission completion, checkpoints and Android were not verified.",
+      "ru": {
+        "summary": "В Scarface комната осталась видимой при прицеливании и стрельбе. Счёт вырос до 20.",
+        "checks": [
+          "Загрузили тестовый профиль, закрыли обучение, сдвинули джойстик и выстрелили. После паузы продолжили, переместили прицел и снова выстрелили. Комната осталась видимой и на контрольном кадре."
+        ],
+        "limits": "Проверена первая комната. Завершение задания, контрольные точки и Android не проверены."
+      }
+    },
     {
       "date": "2026-12-19",
       "bundleId": "com.go.starwave.scarface",
