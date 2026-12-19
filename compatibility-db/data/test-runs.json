@@ -2128,6 +2128,27 @@
   ],
   "superduper-ubi-018-ww": [
     {
+      "date": "2026-12-20",
+      "bundleId": "UBI-018-WW",
+      "version": "1.0.2",
+      "ipaSha256": "e9cc82caac774f1d3e9a4efaa3ff354c1a78b699f00e246e5537b0f1dfe32ab1",
+      "platform": "Windows x64 · Debug · draw thread handoff",
+      "buildSha256": "be58270ae9dce46d29eaa6df53ded3a11c9300be245fe0e90679e798a4a19d63",
+      "summary": "Prince of Persia Retro reached the first playable room with the draw thread fix on Windows.",
+      "checks": [
+        "Play opened the palace intro. The prince ran right with the on-screen arrow. Pause and Back to Game worked."
+      ],
+      "limits": "One run. No level completion or save recovery tested.",
+      "ru": {
+        "summary": "Prince of Persia Retro с исправлением отрисовки на Windows дошла до первой игровой комнаты.",
+        "checks": [
+          "После Play появилась сцена во дворце. В первой комнате принц побежал вправо по экранной стрелке. Сработали пауза и Back to Game."
+        ],
+        "limits": "Один прогон. Уровень до конца не проходили, сохранения не проверяли."
+      },
+      "appTitle": "Prince of Persia Retro"
+    },
+    {
       "date": "2026-12-19",
       "bundleId": "UBI-018-WW",
       "version": "1.0.2",
