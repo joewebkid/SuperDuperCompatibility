@@ -2041,6 +2041,26 @@
   ],
   "touchhle-920": [
     {
+      "date": "2026-12-19",
+      "bundleId": "com.go.starwave.scarface",
+      "version": "1.0",
+      "ipaSha256": "89660b2afd898ed18be8a876876509c15dd3ceecd0321ea742aad0c7f83846e3",
+      "platform": "Windows x64 · Debug · gameplay",
+      "buildSha256": "560a9a7a8dfecd62752e673b3f6265322db0afcf597d3bf9d0050bfce99d44bc",
+      "summary": "Scarface reached the tutorial in a new process using the saved profile. The 3D scene disappeared after a stick gesture, before the next fire press. The HUD remained visible.",
+      "checks": [
+        "Pause, resume and restart responded. The room and enemies returned after restarting the scene. The direct EAGL capture showed the room before the stick gesture."
+      ],
+      "limits": "No completed mission or later checkpoint verified. The exact cause of the rendering failure is unknown.",
+      "ru": {
+        "summary": "Scarface открыла обучение в новом процессе с сохранённым профилем. После движения стика сцена исчезла ещё до выстрела. Индикаторы остались.",
+        "checks": [
+          "Пауза, продолжение и перезапуск сработали. После перезапуска снова появилась комната с противниками. Перед движением стика она видна в буфере EAGL."
+        ],
+        "limits": "Завершение миссии и загрузка следующей контрольной точки не проверены. Причина пропажи сцены пока неизвестна."
+      }
+    },
+    {
       "date": "2026-12-14",
       "platform": "POCO M2007J20CG · Android 12 · ARM64 Debug",
       "version": "1.0",
