@@ -156,6 +156,26 @@
       "bundleId": "com.chillingo.Orions",
       "version": "1.1",
       "ipaSha256": "f3630157aad0b77df019d89ade445a26a59f824ddf12a39845839d687443c9d3",
+      "platform": "POCO M2007J20CG · Android 12 · ARM64 Debug · menu",
+      "buildSha256": "18ba012c6213680078c299c258c12aebf1eb42c9ed72314b4e20c01745e0329c",
+      "summary": "Orions reached the main menu on POCO.",
+      "checks": [
+        "The title, version, New and Load were visible."
+      ],
+      "limits": "Launch only. This run does not verify campaign or save loading.",
+      "ru": {
+        "summary": "Orions дошла до главного меню на POCO.",
+        "checks": [
+          "На экране видны название, номер версии и кнопки New и Load."
+        ],
+        "limits": "Проверка запуска. Кампанию и загрузку сохранения в этом прогоне не проверяли."
+      }
+    },
+    {
+      "date": "2026-12-19",
+      "bundleId": "com.chillingo.Orions",
+      "version": "1.1",
+      "ipaSha256": "f3630157aad0b77df019d89ade445a26a59f824ddf12a39845839d687443c9d3",
       "platform": "Windows x64 · Debug · load dialog",
       "buildSha256": "fc714a75b274620ea8717ee6a6ac66f41b436f95e87108a116447c218bfaa688",
       "summary": "The Day 2 slot now opens to a clear map. End Turn reaches Day 3 with 660 blue resources.",
@@ -239,6 +259,26 @@
     }
   ],
   "superduper-com-chillingo-orions2": [
+    {
+      "date": "2026-12-19",
+      "bundleId": "com.chillingo.orions2",
+      "version": "1.0",
+      "ipaSha256": "cfe6a18b1111dab38424bb991d6021a9227fb7b843a9b06088e195d41415f07f",
+      "platform": "POCO M2007J20CG · Android 12 · ARM64 Debug · menu",
+      "buildSha256": "18ba012c6213680078c299c258c12aebf1eb42c9ed72314b4e20c01745e0329c",
+      "summary": "Orions 2 reached the main menu on POCO.",
+      "checks": [
+        "The title, version, New and Load were visible."
+      ],
+      "limits": "Launch only. This run does not verify campaign or save loading.",
+      "ru": {
+        "summary": "Orions 2 дошла до главного меню на POCO.",
+        "checks": [
+          "На экране видны название, номер версии и кнопки New и Load."
+        ],
+        "limits": "Проверка запуска. Кампанию и загрузку сохранения в этом прогоне не проверяли."
+      }
+    },
     {
       "date": "2026-12-19",
       "bundleId": "com.chillingo.orions2",
@@ -1182,6 +1222,27 @@
     }
   ],
   "superduper-com-bigbluebubble-elvenchronicles": [
+    {
+      "date": "2026-12-19",
+      "bundleId": "com.bigbluebubble.ElvenChronicles",
+      "version": "1.0",
+      "ipaSha256": "e8bea3df5a5e6d2ac7f5bf1f169c3f0d0659009b7938492d694a4e04dcb55731",
+      "platform": "POCO M2007J20CG · Android 12 · ARM64 Debug · launch",
+      "buildSha256": "18ba012c6213680078c299c258c12aebf1eb42c9ed72314b4e20c01745e0329c",
+      "summary": "Elven Chronicles showed a black portrait screen during the short run.",
+      "checks": [
+        "The guest identity was confirmed. Both captures were black."
+      ],
+      "limits": "Stopped after about 35 seconds. A slow start cannot be ruled out.",
+      "ru": {
+        "summary": "В короткой проверке Elven Chronicles на экране оставался чёрный фон.",
+        "checks": [
+          "Проверили идентификатор игры. На двух снимках виден чёрный экран."
+        ],
+        "limits": "Проверку остановили примерно через 35 секунд. Возможно, загрузка занимает больше времени."
+      },
+      "appTitle": "Elven Chronicles"
+    },
     {
       "date": "2026-12-19",
       "bundleId": "com.bigbluebubble.ElvenChronicles",
