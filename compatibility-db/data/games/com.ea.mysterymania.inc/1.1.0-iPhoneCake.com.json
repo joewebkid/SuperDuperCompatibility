@@ -1,0 +1,16 @@
+{
+  "schemaVersion": 1,
+  "bundleId": "com.ea.mysterymania.inc",
+  "title": "Mystery Mania",
+  "version": "1.1.0 iPhoneCake.com",
+  "milestones": {
+    "launch": "verified"
+  },
+  "overallStatus": "verified",
+  "updated": "2026-12-20",
+  "statusReview": {
+    "date": "2026-12-20",
+    "en": "On POCO the game reached the Hall of Reflection and resumed after restart with the patch.",
+    "ru": "С патчем на POCO удалось дойти до Зала отражений и продолжить игру после перезапуска."
+  }
+}

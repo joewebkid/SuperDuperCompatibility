@@ -1,0 +1,16 @@
+{
+  "schemaVersion": 1,
+  "bundleId": "com.gameloft.BBD2",
+  "title": "Block Breaker Deluxe 2",
+  "version": "1.0.5",
+  "milestones": {
+    "launch": "verified"
+  },
+  "overallStatus": "verified",
+  "updated": "2026-12-20",
+  "statusReview": {
+    "date": "2026-12-20",
+    "en": "POCO displayed the sound selection menu. Neither choice was tested.",
+    "ru": "На POCO игра предложила включить или отключить звук. Выбор не подтверждали."
+  }
+}

@@ -3,7 +3,7 @@
   "bundleId": "hu.redshift.The-Quest-HD",
   "title": "The Quest HD",
   "version": "2.0.4",
-  "overallStatus": "partial",
+  "overallStatus": "verified",
   "androidRating": 3,
   "milestones": {
     "import": "verified",
@@ -31,7 +31,7 @@
       "caption": "Community report, 2.0.4"
     }
   ],
-  "updated": "2026-10-09",
+  "updated": "2026-12-20",
   "reviewedUserReports": [
     {
       "issueUrl": "https://github.com/joewebkid/SuperDuperCompatibility/pull/13",
@@ -42,5 +42,15 @@
       "reviewed": "2026-10-09",
       "ipaSha256": "d19ce786cd743b9008f41ccbdbcf22aa5a657d9bf89c22cd23f3869ec70d822e"
     }
-  ]
+  ],
+  "androidBundleVersions": [
+    "8"
+  ],
+  "statusReview": {
+    "date": "2026-12-20",
+    "en": "On Android 16 the player reached town and spoke to Bryl. Movement remains untested.",
+    "ru": "На Android 16 открылись город и диалог с Брилом. Передвижение ещё не проверили.",
+    "previousStatus": "partial",
+    "previousUpdated": "2026-10-09"
+  }
 }

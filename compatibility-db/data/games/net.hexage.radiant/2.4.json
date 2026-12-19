@@ -3,7 +3,7 @@
   "bundleId": "net.hexage.radiant",
   "title": "Radiant",
   "version": "2.4",
-  "overallStatus": "partial",
+  "overallStatus": "verified",
   "milestones": {
     "import": "verified",
     "launch": "verified",
@@ -47,7 +47,7 @@
       "caption": "Community report, 2.4"
     }
   ],
-  "updated": "2026-10-09",
+  "updated": "2026-12-20",
   "reviewedUserReports": [
     {
       "issueUrl": "https://github.com/joewebkid/SuperDuperCompatibility/pull/24",
@@ -58,5 +58,12 @@
       "reviewed": "2026-10-12",
       "ipaSha256": "ed119fea93fc65845795f1bd71d48df12fe5b45c6a12fa7e2cc7ad505d911a4c"
     }
-  ]
+  ],
+  "statusReview": {
+    "date": "2026-12-20",
+    "en": "On POCO the ship moved in response to touch.",
+    "ru": "На POCO корабль двигался вслед за касанием.",
+    "previousStatus": "partial",
+    "previousUpdated": "2026-10-09"
+  }
 }

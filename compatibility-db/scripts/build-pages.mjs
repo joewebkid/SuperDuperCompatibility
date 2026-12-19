@@ -168,17 +168,19 @@ function exactVersion(bundleId, version, title, catalogueId) {
 }
 
 for (const { record, relative } of gameEntries) {
-  const target = exactVersion(
-    record.bundleId,
-    record.version,
-    record.title,
-    catalogueIdByRecord.get(relative) ?? null,
-  );
-  target?.superDuper.push({
-    status: record.overallStatus,
-    rating: record.androidRating ?? null,
-    updated: record.updated,
-  });
+  for (const version of new Set([record.version, ...(record.androidBundleVersions ?? [])])) {
+    const target = exactVersion(
+      record.bundleId,
+      version,
+      record.title,
+      catalogueIdByRecord.get(relative) ?? null,
+    );
+    target?.superDuper.push({
+      status: record.overallStatus,
+      rating: record.androidRating ?? null,
+      updated: record.updated,
+    });
+  }
 }
 
 for (const app of catalogue.apps) {

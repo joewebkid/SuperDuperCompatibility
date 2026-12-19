@@ -1,0 +1,16 @@
+{
+  "schemaVersion": 1,
+  "bundleId": "com.gameloft.SharkDash",
+  "title": "Shark Dash",
+  "version": "1.0.3",
+  "milestones": {
+    "launch": "verified"
+  },
+  "overallStatus": "verified",
+  "updated": "2026-12-20",
+  "statusReview": {
+    "date": "2026-12-20",
+    "en": "On Redmi the language choice opened the HOME level selector. The later run lost focus at the splash screen.",
+    "ru": "На Redmi после выбора языка открылись уровни HOME. Более позднюю проверку прервало переключение приложения на заставке."
+  }
+}

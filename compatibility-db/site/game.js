@@ -75,7 +75,11 @@ function reportCard(record) {
     <article class="report-card">
       <div class="report-card-title"><div><h3>Super Duper Android report</h3><p class="muted">${escapeHtml(record.version)} · ${Russian?'обновлено':'updated'} ${escapeHtml(record.updated)}</p></div><strong class="rating">${stars(record.androidRating)}</strong></div>
       <p><span class="status ${escapeHtml(record.overallStatus)}">${escapeHtml(statusLabel(record.overallStatus))}</span></p>
-      ${record.notes ? `<p>${escapeHtml(record.notes)}</p>` : ""}
+      ${record.statusReview && record.statusReview.date === record.updated
+        ? `<p>${escapeHtml(Russian ? record.statusReview.ru : record.statusReview.en)}</p>` : ""}
+      ${record.notes && record.statusReview?.previousUpdated
+        ? `<details><summary>${Russian ? "Прежняя проверка" : "Earlier test"} · ${escapeHtml(record.statusReview.previousUpdated)}</summary><p>${escapeHtml(record.notes)}</p></details>`
+        : record.notes ? `<p>${escapeHtml(record.notes)}</p>` : ""}
       ${profile}
       ${milestones ? `<h4>Milestones</h4><ul class="milestones">${milestones}</ul>` : ""}
       ${deviceRows ? `<h4>Tested on</h4><ul class="plain-list">${deviceRows}</ul>` : ""}

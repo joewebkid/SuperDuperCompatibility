@@ -105,9 +105,18 @@ for (const gamePath of gamePaths) {
     }
   }
   if (game.recommendedProfile) assert(profileIds.has(game.recommendedProfile), `${label}: unknown profile`);
-  const key = `${game.bundleId}@${game.version}`;
-  assert(!gameKeys.has(key), `${label}: duplicate game/version ${key}`);
-  gameKeys.add(key);
+  if (game.statusReview !== undefined) {
+    for (const field of ["date", "en", "ru"]) {
+      assert(typeof game.statusReview?.[field] === "string" && game.statusReview[field].trim(), label + ": invalid status review " + field);
+    }
+  }
+  assert(Array.isArray(game.androidBundleVersions ?? []), label + ": invalid build list");
+  for (const version of [game.version, ...(game.androidBundleVersions ?? [])]) {
+    assert(typeof version === "string" && version.trim(), label + ": invalid build version");
+    const key = game.bundleId.toLowerCase() + "@" + version.trim();
+    assert(!gameKeys.has(key), label + ": duplicate game/version " + key);
+    gameKeys.add(key);
+  }
 }
 
 const sourcePaths = await jsonFiles(path.join(dataRoot, "source", "touchhle", "apps"));

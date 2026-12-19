@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "bundleId": "com.gameloft.Shrek4iPad",
+  "title": "Shrek Forever After HD",
+  "version": "1.0.0",
+  "overallStatus": "issues",
+  "milestones": {
+    "launch": "verified",
+    "graphics": "issues"
+  },
+  "updated": "2026-12-20",
+  "statusReview": {
+    "date": "2026-12-20",
+    "en": "On POCO the language menu appeared upside down relative to the emulator controls.",
+    "ru": "На POCO меню выбора языка перевёрнуто относительно кнопок эмулятора."
+  }
+}

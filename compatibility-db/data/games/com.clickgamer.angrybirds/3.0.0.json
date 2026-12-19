@@ -1,0 +1,16 @@
+{
+  "schemaVersion": 1,
+  "bundleId": "com.clickgamer.AngryBirds",
+  "title": "Angry Birds",
+  "version": "3.0.0",
+  "milestones": {
+    "launch": "verified"
+  },
+  "overallStatus": "verified",
+  "updated": "2026-12-20",
+  "statusReview": {
+    "date": "2026-12-20",
+    "en": "After a long initial load, the slingshot, pause and resume worked on POCO in level one.",
+    "ru": "После долгой загрузки на POCO на первом уровне сработали рогатка, пауза и продолжение игры."
+  }
+}

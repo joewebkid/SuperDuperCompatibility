@@ -1,0 +1,16 @@
+{
+  "schemaVersion": 1,
+  "bundleId": "com.2k.bioshock",
+  "title": "BioShock",
+  "version": "1.3.5",
+  "overallStatus": "blocked",
+  "milestones": {
+    "launch": "blocked"
+  },
+  "updated": "2026-12-20",
+  "statusReview": {
+    "date": "2026-12-20",
+    "en": "BioShock stopped on POCO because the _setrlimit import was missing.",
+    "ru": "На POCO BioShock остановилась при запуске из-за отсутствующей функции _setrlimit."
+  }
+}

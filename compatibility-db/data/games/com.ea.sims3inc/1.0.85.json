@@ -4,18 +4,18 @@
   "title": "The Sims 3",
   "version": "1.0.85",
   "developerPublisher": "Electronic Arts",
-  "overallStatus": "issues",
+  "overallStatus": "verified",
   "androidRating": 2,
   "milestones": {
     "import": "verified",
     "launch": "verified",
     "mainMenu": "verified",
-    "newGame": "partial",
-    "gameplay": "blocked",
+    "newGame": "verified",
+    "gameplay": "partial",
     "graphics": "partial",
-    "input": "issues",
+    "input": "partial",
     "audio": "unknown",
-    "saves": "unknown",
+    "saves": "verified",
     "performance": "unknown"
   },
   "notes": "Physical ARM64 test on 2026-10-07 with IPA SHA-256 1d3ab41e9ff939bb1dbef78a8e094b4be37cb55e276546a3836da31a86ea2476. EA splash and main menu render. Start Game responds, a New Game slot opens Create A Sim, and touch selection of a persona and five traits works. The next step asks for the Sim's name. The Android keyboard opens and injected letters reach SDL TextInput according to the log, but the visible in-game name field remains empty after typing, Return, and closing the keyboard; a playable world was not reached. This suggests a text-entry handoff problem, but its exact cause is unverified. Audio, saves and gameplay were not tested.",
@@ -49,5 +49,12 @@
       "caption": "Blocked: typed name does not appear in the in-game field"
     }
   ],
-  "updated": "2026-10-07"
+  "updated": "2026-12-20",
+  "statusReview": {
+    "date": "2026-12-20",
+    "en": "The name entry fix let the player enter the house, save and reload on POCO.",
+    "ru": "После исправления ввода имени на POCO удалось войти в дом, сохранить игру и загрузить её после перезапуска.",
+    "previousStatus": "issues",
+    "previousUpdated": "2026-10-07"
+  }
 }

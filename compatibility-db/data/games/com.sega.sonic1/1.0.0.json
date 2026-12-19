@@ -1,0 +1,16 @@
+{
+  "schemaVersion": 1,
+  "bundleId": "com.sega.sonic1",
+  "title": "Sonic the Hedgehog",
+  "version": "1.0.0",
+  "milestones": {
+    "launch": "verified"
+  },
+  "overallStatus": "verified",
+  "updated": "2026-12-20",
+  "statusReview": {
+    "date": "2026-12-20",
+    "en": "POCO displayed the Touch Screen title prompt.",
+    "ru": "На POCO после логотипа SEGA появился стартовый экран с командой Touch Screen."
+  }
+}

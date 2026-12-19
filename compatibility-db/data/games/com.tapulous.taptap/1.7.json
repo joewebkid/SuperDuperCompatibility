@@ -1,0 +1,16 @@
+{
+  "schemaVersion": 1,
+  "bundleId": "com.tapulous.TapTap",
+  "title": "Tap Tap Revenge",
+  "version": "1.7",
+  "overallStatus": "blocked",
+  "milestones": {
+    "launch": "blocked"
+  },
+  "updated": "2026-12-20",
+  "statusReview": {
+    "date": "2026-12-20",
+    "en": "On POCO launch returned to the library. Android logged an abort and StackOverflowError.",
+    "ru": "На POCO игра вернулась в библиотеку при запуске. Android зарегистрировал аварийное завершение и StackOverflowError."
+  }
+}

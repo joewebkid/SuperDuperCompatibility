@@ -1,0 +1,16 @@
+{
+  "schemaVersion": 1,
+  "bundleId": "com.gameloft.CastleofMagic",
+  "title": "Castle of Magic",
+  "version": "1.0.4",
+  "milestones": {
+    "launch": "verified"
+  },
+  "overallStatus": "verified",
+  "updated": "2026-12-20",
+  "statusReview": {
+    "date": "2026-12-20",
+    "en": "POCO displayed six flags for language selection.",
+    "ru": "На POCO открылось меню выбора языка с шестью флагами."
+  }
+}

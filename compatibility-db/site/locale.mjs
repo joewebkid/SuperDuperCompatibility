@@ -30,6 +30,7 @@ const ru = new Map([["Compatibility Database","База совместимост
   ["Untested","Не проверено"],
   ["Major issues","Серьёзные проблемы"],
   ["Verified","Проверено"],
+  ["Green means the game reached a start screen, menu or gameplay without a known issue. Open the report to see how far the test went.","Зелёный значок означает, что игра дошла до выбора действий, меню или игрового процесса без известных проблем. В отчёте указано, до какого момента проверили игру."],
   ["Small issues","Небольшие проблемы"],
   ["Blocked","Не работает"],
   ["The compatibility database could not be loaded.","Не удалось загрузить базу совместимости."],
