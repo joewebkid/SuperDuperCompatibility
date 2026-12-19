@@ -1,0 +1,16 @@
+{
+  "schemaVersion": 1,
+  "bundleId": "com.gameloft.Terminator",
+  "title": "Terminator Salvation",
+  "version": "1.0.4",
+  "milestones": {
+    "launch": "verified"
+  },
+  "overallStatus": "verified",
+  "updated": "2026-12-20",
+  "statusReview": {
+    "date": "2026-12-20",
+    "en": "POCO displayed the language selection menu.",
+    "ru": "На POCO открылось меню выбора языка."
+  }
+}

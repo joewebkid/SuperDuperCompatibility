@@ -1,0 +1,16 @@
+{
+  "schemaVersion": 1,
+  "bundleId": "hb.doomanddestiny",
+  "title": "Doom and Destiny",
+  "version": "1.7.9.11",
+  "overallStatus": "blocked",
+  "milestones": {
+    "launch": "blocked"
+  },
+  "updated": "2026-12-20",
+  "statusReview": {
+    "date": "2026-12-20",
+    "en": "The game called abort() during startup on POCO and Windows.",
+    "ru": "На POCO и Windows игра завершилась при запуске с вызовом abort()."
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "schemaVersion": 1,
+  "bundleId": "com.bigbluebubble.ElvenChronicles",
+  "title": "Elven Chronicles",
+  "version": "1.0",
+  "milestones": {
+    "launch": "verified"
+  },
+  "overallStatus": "verified",
+  "updated": "2026-12-20",
+  "statusReview": {
+    "date": "2026-12-20",
+    "en": "Continue restored the village on POCO after a full restart.",
+    "ru": "На POCO после полного перезапуска кнопка Continue вернула героя в деревню."
+  }
+}

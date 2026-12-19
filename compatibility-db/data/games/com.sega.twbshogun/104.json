@@ -1,0 +1,16 @@
+{
+  "schemaVersion": 1,
+  "bundleId": "com.sega.twbshogun",
+  "title": "Total War Battles SHOGUN",
+  "version": "104",
+  "milestones": {
+    "launch": "verified"
+  },
+  "overallStatus": "verified",
+  "updated": "2026-12-20",
+  "statusReview": {
+    "date": "2026-12-20",
+    "en": "With the optional dispatch patch and display overrides on POCO, the player deployed a Ronin and restarted the battle. Reloading took about three minutes.",
+    "ru": "На POCO с дополнительным патчем dispatch и настройками экрана удалось вывести ронина в бой и перезапустить миссию. Загрузка заняла около трёх минут."
+  }
+}

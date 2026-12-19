@@ -1,5 +1,15 @@
 # Compatibility data format
 
+Green (verified) means a reviewed Super Duper Android run reached an
+interactive start screen, a menu or gameplay without a known unresolved
+problem. A logo or loading screen alone is insufficient. Report the furthest
+confirmed step. Untested features and incomplete playthroughs do not prevent
+green. Keep numeric ratings and historical reports independent. When a bug
+is observed or reported, update the affected version to issues (minor),
+partial (major) or blocked as appropriate and record the symptom. Restore
+green after a successful retest of that path. Use androidBundleVersions only
+for documented CFBundleVersion values of the same tested release.
+
 The catalogue follows the AppDB hierarchy: **app → version → report**.
 
 - `data/index.json` is the Android catalogue index used by the web site.
@@ -11,8 +21,7 @@ The catalogue follows the AppDB hierarchy: **app → version → report**.
   yellow fallback badge in the Android launcher; they can never produce green.
 - `data/games/<bundle-id>/<version>.json` holds a version-specific Super Duper
   Android test record. Moderator-approved Telegram observations are stored in
-  its `reviewedUserReports` list; a new user-only record never becomes green
-  without a separate full-game verification.
+  its `reviewedUserReports` list.
 - `data/profiles/<profile-id>.json` contains a reusable recommended profile.
 - `schema/game-report.schema.json` documents a Super Duper game record.
 

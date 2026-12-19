@@ -1,0 +1,16 @@
+{
+  "schemaVersion": 1,
+  "bundleId": "com.gameloft.ZombieInfection",
+  "title": "Zombie Infection",
+  "version": "1.0.0",
+  "milestones": {
+    "launch": "verified"
+  },
+  "overallStatus": "verified",
+  "updated": "2026-12-20",
+  "statusReview": {
+    "date": "2026-12-20",
+    "en": "POCO displayed the language menu including Russian.",
+    "ru": "На POCO открылся выбор языка, в списке есть русский."
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "schemaVersion": 1,
+  "bundleId": "com.ooi.supermonkeyball",
+  "title": "Super Monkey Ball",
+  "version": "1.02",
+  "milestones": {
+    "launch": "verified"
+  },
+  "overallStatus": "verified",
+  "updated": "2026-12-20",
+  "statusReview": {
+    "date": "2026-12-20",
+    "en": "POCO displayed Touch the Screen.",
+    "ru": "На POCO игра предложила коснуться экрана для старта."
+  }
+}

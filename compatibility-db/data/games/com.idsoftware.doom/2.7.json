@@ -1,0 +1,16 @@
+{
+  "schemaVersion": 1,
+  "bundleId": "com.idsoftware.Doom",
+  "title": "Doom",
+  "version": "2.7",
+  "milestones": {
+    "launch": "verified"
+  },
+  "overallStatus": "verified",
+  "updated": "2026-12-20",
+  "statusReview": {
+    "date": "2026-12-20",
+    "en": "After the earlier startup failure, POCO reached Play Game, Settings, About and Extras.",
+    "ru": "После прежнего сбоя при запуске на POCO открылось меню с Play Game, Settings, About и Extras."
+  }
+}

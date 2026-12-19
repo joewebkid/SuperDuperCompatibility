@@ -1,0 +1,16 @@
+{
+  "schemaVersion": 1,
+  "bundleId": "com.gameloft.SandStormIPad",
+  "title": "Modern Combat Sandstorm (iPad)",
+  "version": "1.0.4",
+  "milestones": {
+    "launch": "verified"
+  },
+  "overallStatus": "verified",
+  "updated": "2026-12-20",
+  "statusReview": {
+    "date": "2026-12-20",
+    "en": "POCO displayed the Russian touch-to-start screen.",
+    "ru": "На POCO появилась просьба коснуться экрана для старта на русском языке."
+  }
+}

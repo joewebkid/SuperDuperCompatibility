@@ -1,0 +1,16 @@
+{
+  "schemaVersion": 1,
+  "bundleId": "com.ea.candcra.row",
+  "title": "Command & Conquer: Red Alert",
+  "version": "1.1.0",
+  "milestones": {
+    "launch": "verified"
+  },
+  "overallStatus": "verified",
+  "updated": "2026-12-20",
+  "statusReview": {
+    "date": "2026-12-20",
+    "en": "POCO displayed the Russian main menu with Campaign.",
+    "ru": "На POCO открылось русское главное меню с выбором кампании."
+  }
+}

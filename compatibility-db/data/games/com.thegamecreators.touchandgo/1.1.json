@@ -1,0 +1,16 @@
+{
+  "schemaVersion": 1,
+  "bundleId": "com.thegamecreators.TouchAndGo",
+  "title": "Touch & Go",
+  "version": "1.1",
+  "milestones": {
+    "launch": "verified"
+  },
+  "overallStatus": "verified",
+  "updated": "2026-12-20",
+  "statusReview": {
+    "date": "2026-12-20",
+    "en": "On POCO the board responded to input and the round reached Game Over.",
+    "ru": "На POCO игровое поле реагировало на касания, раунд дошёл до Game Over."
+  }
+}

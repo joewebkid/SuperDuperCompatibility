@@ -1,0 +1,16 @@
+{
+  "schemaVersion": 1,
+  "bundleId": "com.gameloft.Asphalt6",
+  "title": "Asphalt 6: Adrenaline",
+  "version": "1.3.7",
+  "overallStatus": "blocked",
+  "milestones": {
+    "launch": "blocked"
+  },
+  "updated": "2026-12-20",
+  "statusReview": {
+    "date": "2026-12-20",
+    "en": "On POCO the game stopped at ARM_UnpredictableInstruction during launch.",
+    "ru": "На POCO запуск остановился с ошибкой ARM_UnpredictableInstruction."
+  }
+}

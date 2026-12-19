@@ -1,0 +1,16 @@
+{
+  "schemaVersion": 1,
+  "bundleId": "com.madfingergames.Samurai",
+  "title": "Samurai: Way of the warrior",
+  "version": "1.5",
+  "milestones": {
+    "launch": "verified"
+  },
+  "overallStatus": "verified",
+  "updated": "2026-12-20",
+  "statusReview": {
+    "date": "2026-12-20",
+    "en": "POCO displayed Touch the Screen.",
+    "ru": "На POCO появилась стартовая команда Touch the Screen."
+  }
+}

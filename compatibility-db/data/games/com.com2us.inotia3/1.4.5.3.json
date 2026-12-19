@@ -1,0 +1,16 @@
+{
+  "schemaVersion": 1,
+  "bundleId": "com.com2us.inotia3",
+  "title": "Inotia 3: Children of Carnia",
+  "version": "1.4.5.3",
+  "milestones": {
+    "launch": "verified"
+  },
+  "overallStatus": "verified",
+  "updated": "2026-12-20",
+  "statusReview": {
+    "date": "2026-12-20",
+    "en": "With the patch on POCO the main menu and Barbarian story opened on the tested route. The alternate route showed a UDID prompt.",
+    "ru": "С патчем на POCO открылись главное меню и история варвара. При другом порядке действий появлялся запрос UDID."
+  }
+}

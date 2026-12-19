@@ -1,0 +1,16 @@
+{
+  "schemaVersion": 1,
+  "bundleId": "com.gameloft.BBD3",
+  "title": "Block Breaker 3 Unlimited",
+  "version": "1.0.0",
+  "milestones": {
+    "launch": "verified"
+  },
+  "overallStatus": "verified",
+  "updated": "2026-12-20",
+  "statusReview": {
+    "date": "2026-12-20",
+    "en": "POCO displayed nine flags for language selection.",
+    "ru": "На POCO открылось меню выбора языка с девятью флагами."
+  }
+}

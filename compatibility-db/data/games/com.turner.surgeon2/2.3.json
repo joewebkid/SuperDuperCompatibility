@@ -1,0 +1,16 @@
+{
+  "schemaVersion": 1,
+  "bundleId": "com.turner.Surgeon2",
+  "title": "Amateur Surgeon 2",
+  "version": "2.3",
+  "milestones": {
+    "launch": "verified"
+  },
+  "overallStatus": "verified",
+  "updated": "2026-12-20",
+  "statusReview": {
+    "date": "2026-12-20",
+    "en": "POCO reached Play Game and Buy Junk after the initial dark frame.",
+    "ru": "На POCO после первого тёмного кадра появились кнопки Play Game и Buy Junk."
+  }
+}

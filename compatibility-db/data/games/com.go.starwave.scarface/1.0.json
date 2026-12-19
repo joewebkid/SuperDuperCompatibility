@@ -1,0 +1,16 @@
+{
+  "schemaVersion": 1,
+  "bundleId": "com.go.starwave.scarface",
+  "title": "Scarface Last Stand",
+  "version": "1.0",
+  "milestones": {
+    "launch": "verified"
+  },
+  "overallStatus": "verified",
+  "updated": "2026-12-20",
+  "statusReview": {
+    "date": "2026-12-20",
+    "en": "The first attempt went black after Play. After restart on POCO, shooting in the first room scored 20.",
+    "ru": "После первого нажатия Play экран потемнел. После перезапуска на POCO удалось набрать 20 очков стрельбой в первой комнате."
+  }
+}

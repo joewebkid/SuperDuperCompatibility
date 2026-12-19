@@ -64,3 +64,14 @@ test("android index rejects external green records", () => {
     }],
   }), /cannot produce verified/);
 });
+
+test("a reviewed launch needs no stars and a later bug replaces green", () => {
+  const launch = { status: "verified", updated: "2026-12-18" };
+  const bug = { status: "issues", updated: "2026-12-19" };
+  const result = aggregateCompatibility({ superDuper: [launch] });
+  assert.equal(result.status, "verified");
+  assert.equal(result.rating, null);
+  assert.equal(aggregateCompatibility({ superDuper: [launch, bug] }).status, "issues");
+  const retest = { ...launch, updated: "2026-12-20" };
+  assert.equal(aggregateCompatibility({ superDuper: [bug, retest] }).status, "verified");
+});

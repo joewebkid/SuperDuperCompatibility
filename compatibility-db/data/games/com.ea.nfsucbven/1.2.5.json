@@ -1,0 +1,16 @@
+{
+  "schemaVersion": 1,
+  "bundleId": "com.ea.nfsucbven",
+  "title": "Need for Speed Undercover",
+  "version": "1.2.5",
+  "milestones": {
+    "launch": "verified"
+  },
+  "overallStatus": "verified",
+  "updated": "2026-12-20",
+  "statusReview": {
+    "date": "2026-12-20",
+    "en": "On POCO a tap advanced the briefing and the driving tutorial started.",
+    "ru": "На POCO касание закрыло инструктаж и начался учебный заезд."
+  }
+}

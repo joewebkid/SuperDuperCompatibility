@@ -1,0 +1,16 @@
+{
+  "schemaVersion": 1,
+  "bundleId": "uk.co.rodeogames.warhammerquest",
+  "title": "Warhammer Quest",
+  "version": "3",
+  "overallStatus": "blocked",
+  "milestones": {
+    "launch": "blocked"
+  },
+  "updated": "2026-12-20",
+  "statusReview": {
+    "date": "2026-12-20",
+    "en": "Warhammer Quest called abort() during startup on POCO and Windows.",
+    "ru": "На POCO и Windows Warhammer Quest завершилась при запуске с вызовом abort()."
+  }
+}

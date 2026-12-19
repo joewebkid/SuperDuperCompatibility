@@ -1,0 +1,16 @@
+{
+  "schemaVersion": 1,
+  "bundleId": "com.activision.thps2",
+  "title": "Tony Hawk's Pro Skater 2",
+  "version": "1.2.1",
+  "milestones": {
+    "launch": "verified"
+  },
+  "overallStatus": "verified",
+  "updated": "2026-12-20",
+  "statusReview": {
+    "date": "2026-12-20",
+    "en": "POCO displayed the menu wheel with Career Mode selected.",
+    "ru": "На POCO открылось круговое меню с выбранным режимом карьеры."
+  }
+}

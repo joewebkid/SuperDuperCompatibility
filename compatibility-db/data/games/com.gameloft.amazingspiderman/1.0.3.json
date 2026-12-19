@@ -1,0 +1,16 @@
+{
+  "schemaVersion": 1,
+  "bundleId": "com.gameloft.AmazingSpiderMan",
+  "title": "The Amazing Spider-Man",
+  "version": "1.0.3",
+  "overallStatus": "blocked",
+  "milestones": {
+    "launch": "blocked"
+  },
+  "updated": "2026-12-20",
+  "statusReview": {
+    "date": "2026-12-20",
+    "en": "On POCO the screen went dark and the app crashed back to the library. The cause is unknown.",
+    "ru": "На POCO после тёмного экрана произошёл вылет в библиотеку. Причина пока неизвестна."
+  }
+}

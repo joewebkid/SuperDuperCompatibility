@@ -3,7 +3,7 @@
   "bundleId": "com.turner.AmateurSurgeon",
   "title": "Amateur Surgeon",
   "version": "1.1.9",
-  "overallStatus": "partial",
+  "overallStatus": "verified",
   "androidRating": 3,
   "milestones": {
     "import": "verified",
@@ -32,7 +32,7 @@
       "caption": "Community report, 1.1.9"
     }
   ],
-  "updated": "2026-10-09",
+  "updated": "2026-12-20",
   "reviewedUserReports": [
     {
       "issueUrl": "https://github.com/joewebkid/SuperDuperCompatibility/pull/12",
@@ -43,5 +43,12 @@
       "reviewed": "2026-10-09",
       "ipaSha256": "6cf2d2e1ec7abe460cd782c736c1c7883cf0b1fb30ef88926dc828a5650c91ea"
     }
-  ]
+  ],
+  "statusReview": {
+    "date": "2026-12-20",
+    "en": "The first incision scored 6 and opened the next instruction on Android 16.",
+    "ru": "На Android 16 за первый разрез игра дала 6 очков и показала следующую подсказку.",
+    "previousStatus": "partial",
+    "previousUpdated": "2026-10-09"
+  }
 }

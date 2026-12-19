@@ -1,0 +1,16 @@
+{
+  "schemaVersion": 1,
+  "bundleId": "com.vgmobile.cnk2",
+  "title": "Crash Bandicoot Nitro Kart 3D",
+  "version": "1.0",
+  "milestones": {
+    "launch": "verified"
+  },
+  "overallStatus": "verified",
+  "updated": "2026-12-20",
+  "statusReview": {
+    "date": "2026-12-20",
+    "en": "POCO displayed five language choices.",
+    "ru": "На POCO открылось меню выбора из пяти языков."
+  }
+}
