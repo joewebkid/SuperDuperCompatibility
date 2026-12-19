@@ -1889,6 +1889,27 @@
       "bundleId": "UBI-018-WW",
       "version": "1.0.2",
       "ipaSha256": "e9cc82caac774f1d3e9a4efaa3ff354c1a78b699f00e246e5537b0f1dfe32ab1",
+      "platform": "POCO M2007J20CG · Android 12 · ARM64 Debug · launch",
+      "buildSha256": "18ba012c6213680078c299c258c12aebf1eb42c9ed72314b4e20c01745e0329c",
+      "summary": "Prince of Persia Retro stayed on the Ubisoft splash during the short run.",
+      "checks": [
+        "Two captures about 12 seconds apart showed the same upside-down logo. No abort observed before stopping."
+      ],
+      "limits": "No menu within the observation window. Gameplay and saves untested.",
+      "ru": {
+        "summary": "В коротком прогоне Prince of Persia Retro оставалась на заставке Ubisoft.",
+        "checks": [
+          "На двух кадрах с интервалом около 12 секунд виден тот же перевёрнутый логотип. До остановки игра не вылетела."
+        ],
+        "limits": "За время проверки меню не появилось. Управление и сохранения не проверены."
+      },
+      "appTitle": "Prince of Persia Retro"
+    },
+    {
+      "date": "2026-12-19",
+      "bundleId": "UBI-018-WW",
+      "version": "1.0.2",
+      "ipaSha256": "e9cc82caac774f1d3e9a4efaa3ff354c1a78b699f00e246e5537b0f1dfe32ab1",
       "platform": "Windows x64 · Debug · menu",
       "buildSha256": "73953a0ca80af93bd839a29a05d906aafe3098baa7d5774821144701dc12f767",
       "summary": "The white rectangle on the right of the Prince of Persia Retro menu is gone.",
@@ -2285,6 +2306,26 @@
     }
   ],
   "touchhle-920": [
+    {
+      "date": "2026-12-19",
+      "bundleId": "com.go.starwave.scarface",
+      "version": "1.0",
+      "ipaSha256": "89660b2afd898ed18be8a876876509c15dd3ceecd0321ea742aad0c7f83846e3",
+      "platform": "POCO M2007J20CG · Android 12 · ARM64 Debug · launch",
+      "buildSha256": "18ba012c6213680078c299c258c12aebf1eb42c9ed72314b4e20c01745e0329c",
+      "summary": "Scarface reached the Russian loading screen.",
+      "checks": [
+        "Starwave logo followed by a visible loading bar. Both the text and touch patches were active."
+      ],
+      "limits": "Stopped during loading. No menu, aiming or shooting verified in this run.",
+      "ru": {
+        "summary": "Scarface дошла до экрана загрузки на русском языке.",
+        "checks": [
+          "После заставки Starwave появилась шкала загрузки. По журналу применились исправления текста и обработки касаний."
+        ],
+        "limits": "Остановили во время загрузки. Меню, прицеливание и стрельбу в этом запуске не проверяли."
+      }
+    },
     {
       "date": "2026-12-19",
       "bundleId": "com.go.starwave.scarface",
