@@ -1,3 +1,6 @@
+import {initLocale} from "./locale.mjs";
+const {lang,t,Russian} = initLocale();
+document.title = t(document.title);
 const labels = {
   all: "All apps",
   unknown: "Untested",
@@ -39,7 +42,7 @@ function genresOf(app) {
 function starRating(rating, source) {
   const value = Number.isInteger(rating) ? Math.max(0, Math.min(5, rating)) : 0;
   const sourceLabel = source === "touchhle" ? "touchHLE" : "Super Duper";
-  const label = Number.isInteger(rating) ? `${sourceLabel}: ${value} of 5 stars` : `${sourceLabel}: tested without a numeric rating`;
+  const label = sourceLabel + ": " + (Number.isInteger(rating) ? (Russian ? value+" из 5" : value+" of 5 stars") : (Russian ? "без оценки" : "tested without a numeric rating"));
   const icons = Array.from({ length: 5 }, (_, index) => `<span class="star-icon ${index < value ? "filled" : "empty"}" aria-hidden="true"></span>`).join("");
   return `<span class="star-rating ${source}" role="img" aria-label="${escapeHtml(label)}">${icons}</span>`;
 }
@@ -57,18 +60,19 @@ function resultMarkup(app) {
   if (reports === 0) {
     const references = app.reference?.androidReports ?? 0;
     if (references > 0) {
-      return `<span class="rating">${starRating(app.reference?.bestRating, "touchhle")}</span><small>touchHLE · ${references} Android report${references === 1 ? "" : "s"}</small>`;
+      return `<span class="rating">${starRating(app.reference?.bestRating, "touchhle")}</span><small>touchHLE · ${Russian ? "отчётов Android: "+references : references+" Android report"+(references===1?"":"s")}</small>`;
     }
-    return `<span class="status unknown">Untested</span>`;
+    const info = app.testRuns?.length ? (Russian ? "История проверок" : "Test history") : t("Untested");
+    return `<span class="status unknown">${info}</span>`;
   }
-  return `<span class="rating">${starRating(rating, "superduper")}</span><small><span class="status ${escapeHtml(status)}">${escapeHtml(labels[status])}</span> · ${reports} Super Duper report${reports === 1 ? "" : "s"}</small>`;
+  return `<span class="rating">${starRating(rating, "superduper")}</span><small><span class="status ${escapeHtml(status)}">${escapeHtml(t(labels[status]))}</span> · ${Russian ? "отчётов: "+reports : reports+" Super Duper report"+(reports===1?"":"s")}</small>`;
 }
 
 function renderFilters() {
   filtersNode.replaceChildren(...filters.map((status) => {
     const button = document.createElement("button");
     button.type = "button";
-    button.textContent = labels[status];
+    button.textContent = t(labels[status]);
     button.className = status === selectedStatus ? "selected" : "";
     button.addEventListener("click", () => {
       selectedStatus = status;
@@ -82,23 +86,23 @@ function renderFilters() {
 function renderGenreFilter() {
   const selected = genreFilter.value;
   const genres = [...new Set(apps.flatMap(genresOf))].sort((a, b) => a.localeCompare(b));
-  genreFilter.replaceChildren(new Option("All genres", ""), ...genres.map((genre) => new Option(genre, genre)));
+  genreFilter.replaceChildren(new Option(t("All genres"), ""), ...genres.map((genre) => new Option(t(genre), genre)));
   genreFilter.value = genres.includes(selected) ? selected : "";
 }
 
 function appRow(app) {
   const row = document.createElement("a");
   row.className = "catalogue-row";
-  row.href = `game/?id=${encodeURIComponent(app.id)}`;
+  row.href = `game/?id=${encodeURIComponent(app.id)}&lang=${lang}`;
   const release = app.releaseYear || "—";
   const publisher = app.developerPublisher || "—";
   const lastUpdated = displayedLastUpdated(app)?.slice(0, 10) || "—";
   row.innerHTML = `
-    <span class="app-cell"><strong>${escapeHtml(app.title)}</strong><small>${app.versions} version${app.versions === 1 ? "" : "s"}</small></span>
-    <span data-label="Release">${escapeHtml(release)}</span>
-    <span data-label="Developer / Publisher">${escapeHtml(publisher)}</span>
-    <span class="result-cell" data-label="Android result">${resultMarkup(app)}</span>
-    <span data-label="Last update">${escapeHtml(lastUpdated)}</span>
+    <span class="app-cell"><strong>${escapeHtml(app.title)}</strong><small>${Russian ? "Версий: "+Number(app.versions) : Number(app.versions)+" version"+(app.versions===1?"":"s")}</small></span>
+    <span data-label="${t('Release')}">${escapeHtml(release)}</span>
+    <span data-label="${t('Developer / Publisher')}">${escapeHtml(publisher)}</span>
+    <span class="result-cell" data-label="${t('Android result')}">${resultMarkup(app)}</span>
+    <span data-label="${t('Last update')}">${escapeHtml(lastUpdated)}</span>
   `;
   return row;
 }
@@ -115,7 +119,7 @@ function renderApps() {
       developer.includes(developerQuery) && searchable.includes(query);
   });
   gamesNode.replaceChildren(...matching.map(appRow));
-  countNode.textContent = `${matching.length.toLocaleString()} of ${apps.length.toLocaleString()} apps`;
+  countNode.textContent = Russian ? `Показано: ${matching.length} из ${apps.length}` : `${matching.length.toLocaleString()} of ${apps.length.toLocaleString()} apps`;
   emptyNode.hidden = matching.length !== 0;
 }
 
@@ -138,7 +142,7 @@ async function load() {
     renderGenreFilter();
     renderApps();
   } catch (error) {
-    gamesNode.textContent = "The compatibility database could not be loaded.";
+    gamesNode.textContent = t("The compatibility database could not be loaded.");
     console.error(error);
   }
 }

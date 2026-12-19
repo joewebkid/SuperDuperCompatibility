@@ -9,6 +9,10 @@
 body { min-width: 320px; margin: 0; background: radial-gradient(900px 500px at 12% -10%, #27344d 0%, #121720 46%, #0d0f14 100%); }
 a { color: #9eeedc; text-underline-offset: 3px; }
 button, input { font: inherit; }
+.shell .lang-picker { display:block; width:auto; margin:0 0 16px auto; padding:8px 12px; }
+.lang-picker:focus-visible { outline:2px solid #72e2c6; outline-offset:3px; }
+html[lang=ru] .hero h1 { font-size:clamp(2rem,5vw,3.8rem); overflow-wrap:anywhere; }
+html[lang=ru] .table-shell span { overflow-wrap:anywhere; }
 select { width: 100%; padding: 12px 14px; border: 1px solid #4c5b73; border-radius: 10px; outline: none; background: #0e121a; color: inherit; font: inherit; }
 h1, h2, h3, h4, p { margin-top: 0; }
 h1 { margin-bottom: 12px; font-size: clamp(2.35rem, 6vw, 4.6rem); letter-spacing: -.06em; line-height: .96; }
