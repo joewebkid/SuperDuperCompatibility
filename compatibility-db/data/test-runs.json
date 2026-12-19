@@ -156,6 +156,26 @@
       "bundleId": "com.chillingo.Orions",
       "version": "1.1",
       "ipaSha256": "f3630157aad0b77df019d89ade445a26a59f824ddf12a39845839d687443c9d3",
+      "platform": "POCO M2007J20CG · Android 12 · ARM64 Debug · day 2 save",
+      "buildSha256": "0a11beaab457a7b72727d574efa544d01fbcd5cdbe77d6774985c3676c6ca6f3",
+      "summary": "Orions reached day 2 on POCO and saved to the first empty slot.",
+      "checks": [
+        "Closed the governor greeting with OK, advanced the turn and saved on Gliding Waters. Blue crystals increased from 500 to 580. The game created save1.sav."
+      ],
+      "limits": "Manual save only. No battle or full campaign verified.",
+      "ru": {
+        "summary": "В Orions на POCO дошли до второго дня и сохранили игру в первый пустой слот.",
+        "checks": [
+          "Закрыли приветствие губернатора кнопкой OK, завершили ход и сохранились на острове Gliding Waters. Число синих кристаллов выросло с 500 до 580. Игра создала save1.sav."
+        ],
+        "limits": "В этом запуске проверили ручное сохранение. Бои и полное прохождение не проверены."
+      }
+    },
+    {
+      "date": "2026-12-19",
+      "bundleId": "com.chillingo.Orions",
+      "version": "1.1",
+      "ipaSha256": "f3630157aad0b77df019d89ade445a26a59f824ddf12a39845839d687443c9d3",
       "platform": "POCO M2007J20CG · Android 12 · ARM64 Debug · Load Game",
       "buildSha256": "0a11beaab457a7b72727d574efa544d01fbcd5cdbe77d6774985c3676c6ca6f3",
       "summary": "Orions opened the Load Game screen on POCO.",
