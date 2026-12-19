@@ -156,6 +156,26 @@
       "bundleId": "com.chillingo.Orions",
       "version": "1.1",
       "ipaSha256": "f3630157aad0b77df019d89ade445a26a59f824ddf12a39845839d687443c9d3",
+      "platform": "POCO M2007J20CG · Android 12 · ARM64 Debug · Load Game",
+      "buildSha256": "0a11beaab457a7b72727d574efa544d01fbcd5cdbe77d6774985c3676c6ca6f3",
+      "summary": "Orions opened the Load Game screen on POCO.",
+      "checks": [
+        "Tapped Load in the main menu. All four manual slots and the autosave slot displayed Empty Slot."
+      ],
+      "limits": "No saved game was available to restore in this run.",
+      "ru": {
+        "summary": "Orions открыла экран Load Game на POCO.",
+        "checks": [
+          "Нажали Load в главном меню. Во всех четырёх ручных слотах и в строке автосохранения видно Empty Slot."
+        ],
+        "limits": "В этом запуске не было сохранения для восстановления."
+      }
+    },
+    {
+      "date": "2026-12-19",
+      "bundleId": "com.chillingo.Orions",
+      "version": "1.1",
+      "ipaSha256": "f3630157aad0b77df019d89ade445a26a59f824ddf12a39845839d687443c9d3",
       "platform": "POCO M2007J20CG · Android 12 · ARM64 Debug · menu",
       "buildSha256": "18ba012c6213680078c299c258c12aebf1eb42c9ed72314b4e20c01745e0329c",
       "summary": "Orions reached the main menu on POCO.",
@@ -259,6 +279,26 @@
     }
   ],
   "superduper-com-chillingo-orions2": [
+    {
+      "date": "2026-12-19",
+      "bundleId": "com.chillingo.orions2",
+      "version": "1.0",
+      "ipaSha256": "cfe6a18b1111dab38424bb991d6021a9227fb7b843a9b06088e195d41415f07f",
+      "platform": "POCO M2007J20CG · Android 12 · ARM64 Debug · Load Game",
+      "buildSha256": "0a11beaab457a7b72727d574efa544d01fbcd5cdbe77d6774985c3676c6ca6f3",
+      "summary": "Orions 2 opened the Load Game screen on POCO.",
+      "checks": [
+        "Tapped Load in the main menu. All four manual slots and the autosave slot displayed Empty Slot."
+      ],
+      "limits": "No saved game was available to restore in this run.",
+      "ru": {
+        "summary": "Orions 2 открыла экран Load Game на POCO.",
+        "checks": [
+          "Нажали Load в главном меню. Во всех четырёх ручных слотах и в строке автосохранения видно Empty Slot."
+        ],
+        "limits": "В этом запуске не было сохранения для восстановления."
+      }
+    },
     {
       "date": "2026-12-19",
       "bundleId": "com.chillingo.orions2",
