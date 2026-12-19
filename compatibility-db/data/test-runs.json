@@ -156,6 +156,26 @@
       "bundleId": "com.chillingo.Orions",
       "version": "1.1",
       "ipaSha256": "f3630157aad0b77df019d89ade445a26a59f824ddf12a39845839d687443c9d3",
+      "platform": "Windows x64 · Debug · write fix",
+      "buildSha256": "9f3605d247dc457cbd75f4247bde2c6d95020ad6b65b0b313f0b1d08d22b63b7",
+      "summary": "A fresh Day 2 save now reopens on Day 2. End Turn reaches Day 3.",
+      "checks": [
+        "After preparing Windows file buffers the save grew from 393186 to 566046 bytes. Error 1784 was absent. A fresh process restored 580 blue resources. The next turn raised the count to 660."
+      ],
+      "limits": "A greeting without OK still covers the map. This test did not repair old saves or cover battles.",
+      "ru": {
+        "summary": "Новое сохранение второго дня теперь открывается на втором дне. Удалось сделать ход до третьего дня.",
+        "checks": [
+          "После подготовки памяти для записи файл вырос с 393186 до 566046 байт. Ошибка 1784 исчезла. После перезапуска осталось 580 синих ресурсов, после следующего хода стало 660."
+        ],
+        "limits": "Приветствие без OK по-прежнему закрывает карту. Старые сохранения не восстанавливали, бои не проверяли."
+      }
+    },
+    {
+      "date": "2026-12-19",
+      "bundleId": "com.chillingo.Orions",
+      "version": "1.1",
+      "ipaSha256": "f3630157aad0b77df019d89ade445a26a59f824ddf12a39845839d687443c9d3",
       "platform": "Windows x64 · Debug · save test",
       "buildSha256": "560a9a7a8dfecd62752e673b3f6265322db0afcf597d3bf9d0050bfce99d44bc",
       "summary": "The Day 2 slot reopened on Day 1 after restarting Windows Debug.",
@@ -199,6 +219,26 @@
     }
   ],
   "superduper-com-chillingo-orions2": [
+    {
+      "date": "2026-12-19",
+      "bundleId": "com.chillingo.orions2",
+      "version": "1.0",
+      "ipaSha256": "cfe6a18b1111dab38424bb991d6021a9227fb7b843a9b06088e195d41415f07f",
+      "platform": "Windows x64 · Debug · write fix",
+      "buildSha256": "9f3605d247dc457cbd75f4247bde2c6d95020ad6b65b0b313f0b1d08d22b63b7",
+      "summary": "Day 2 and 520 blue resources were restored in a fresh process. End Turn reached Day 3 with 540.",
+      "checks": [
+        "Rechecked slot 1 after the Windows save buffer change. The file was 566314 bytes."
+      ],
+      "limits": "The greeting obscured the map both before saving and after loading. Battles untested.",
+      "ru": {
+        "summary": "После перезапуска восстановились второй день и 520 синих ресурсов. Ход до третьего дня увеличил счётчик до 540.",
+        "checks": [
+          "Проверили первый слот после исправления записи в Windows. Размер файла 566314 байт."
+        ],
+        "limits": "Приветствие перекрывало карту до сохранения и после загрузки. Бои не проверяли."
+      }
+    },
     {
       "date": "2026-12-19",
       "bundleId": "com.chillingo.orions2",
