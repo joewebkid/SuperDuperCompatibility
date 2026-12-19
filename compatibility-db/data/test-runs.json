@@ -3750,6 +3750,26 @@
   ],
   "touchhle-2": [
     {
+      "date": "2026-12-20",
+      "bundleId": "com.vgmobile.cnk2",
+      "version": "1.0",
+      "ipaSha256": "053d69277f420538dfec6d815bbe1ea8f4c2deb105f104ceed99a8a08af1cba6",
+      "platform": "Windows x64 · Debug · Quick Race",
+      "buildSha256": "be58270ae9dce46d29eaa6df53ded3a11c9300be245fe0e90679e798a4a19d63",
+      "summary": "Crash Bandicoot Nitro Kart 3D reached lap 1 of 3 in Quick Race on Windows.",
+      "checks": [
+        "Selected English, entered the tutorial, paused and skipped it. The race started with opponents, a timer and a track map. Pause and Resume worked. After a cold restart, English was retained and Quick Race opened the starting grid without repeating the tutorial."
+      ],
+      "limits": "Consistent tilt steering and race completion were not confirmed. No new Android test.",
+      "ru": {
+        "summary": "В Crash Bandicoot Nitro Kart 3D на Windows начался первый круг из трёх в Quick Race.",
+        "checks": [
+          "Выбрали английский язык и открыли обучение. Через паузу пропустили его. На трассе видны соперники, таймер и карта. Пауза и возврат в гонку сработали. После перезапуска сохранился английский язык, Quick Race открыла стартовую решётку без повторного обучения."
+        ],
+        "limits": "Устойчивое управление наклоном и финиш не подтверждены. Повторной проверки Android не было."
+      }
+    },
+    {
       "date": "2026-12-13",
       "platform": "POCO M2007J20CG · Android 12 · ARM64 Release",
       "version": null,
