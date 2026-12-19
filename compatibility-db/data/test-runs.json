@@ -3053,6 +3053,27 @@
   ],
   "superduper-com-clapfootgames-tankhero": [
     {
+      "date": "2026-12-20",
+      "bundleId": "com.clapfootgames.tankhero",
+      "version": "1.1.2",
+      "ipaSha256": "bfcb83edf3a55b6ca000fa5e8cb2d7d4821d58411067eb3a522d410a38140823",
+      "platform": "Windows x64 · Debug · campaign reload",
+      "buildSha256": "be58270ae9dce46d29eaa6df53ded3a11c9300be245fe0e90679e798a4a19d63",
+      "summary": "Tank Hero cleared level 1 and reopened level 2 after a full restart.",
+      "checks": [
+        "Moved with the D-pad and fired by tapping. Victory showed 609/1500. Next opened level 2 and pause worked. After restarting, the world showed 1 of 40 complete, level 1 retained the high score of 609, and level 2 launched again."
+      ],
+      "limits": "First level complete. Survival, Time Trial and later levels were not tested. No new Android check.",
+      "ru": {
+        "summary": "В Tank Hero прошли первый уровень и после перезапуска снова запустили второй.",
+        "checks": [
+          "Двигались крестовиной, стреляли касанием. На экране победы 609 из 1500. Через Next открыли второй уровень и поставили на паузу. После перезапуска мир показывал 1 из 40, рекорд первого уровня остался 609. Второй уровень запустился снова."
+        ],
+        "limits": "Пройден первый уровень. Survival, Time Trial и следующие уровни не проходили. Повторной проверки Android не было."
+      },
+      "appTitle": "Tank Hero"
+    },
+    {
       "date": "2026-12-13",
       "platform": "POCO M2007J20CG · Android 12 · ARM64 Release",
       "version": null,
