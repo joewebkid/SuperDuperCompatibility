@@ -1,0 +1,16 @@
+{
+  "schemaVersion": 1,
+  "bundleId": "com.disney.AlicePremium",
+  "title": "Alice in Wonderland - An Adventure Beyond The Mirror",
+  "version": "1.0.1",
+  "overallStatus": "verified",
+  "milestones": {
+    "launch": "verified"
+  },
+  "updated": "2026-12-26",
+  "statusReview": {
+    "date": "2026-12-26",
+    "en": "On POCO the Russian Alice in Wonderland title screen with moving cards appeared.",
+    "ru": "На POCO открылся русский титульный экран «Алисы в Стране чудес» с движущимися картами."
+  }
+}

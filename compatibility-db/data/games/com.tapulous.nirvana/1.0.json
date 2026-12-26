@@ -3,7 +3,7 @@
   "bundleId": "com.tapulous.nirvana",
   "title": "Tap Tap Revenge: Nirvana",
   "version": "1.0",
-  "overallStatus": "partial",
+  "overallStatus": "verified",
   "androidRating": 3,
   "milestones": {
     "import": "verified",
@@ -54,5 +54,10 @@
       "caption": "High Scores tab opens from Game Stats; this image is from a separate no-input control run"
     }
   ],
-  "updated": "2026-11-03"
+  "updated": "2026-12-26",
+  "statusReview": {
+    "date": "2026-12-26",
+    "en": "On ARM64 song list, scored gameplay and pause/continue were verified.",
+    "ru": "На ARM64 подтверждены список треков, игровой процесс с набором очков, пауза и продолжение."
+  }
 }

@@ -3,7 +3,7 @@
   "bundleId": "com.palmheroes.PalmHeroes2-iPhone",
   "title": "Palm Heroes 2 Deluxe",
   "version": "2.2.2",
-  "overallStatus": "partial",
+  "overallStatus": "verified",
   "androidRating": 3,
   "milestones": {
     "reviewedUserReport": "partial"
@@ -17,7 +17,7 @@
       "result": "partial"
     }
   ],
-  "updated": "2026-10-16",
+  "updated": "2026-12-26",
   "source": "community-reviewed",
   "reviewedUserReports": [
     {
@@ -46,5 +46,10 @@
       "alt": "Palm Heroes 2 Deluxe snowy map after loading and moving the hero",
       "caption": "ARM64: native save loaded, turn advanced and hero moved"
     }
-  ]
+  ],
+  "statusReview": {
+    "date": "2026-12-26",
+    "en": "On POCO upright menu, adventure-map movement, rendered tactical battle and unit movement were verified.",
+    "ru": "На POCO подтверждены правильная ориентация меню, движение по карте, тактический бой и перемещение отрядов."
+  }
 }

@@ -9,7 +9,7 @@
     "Music",
     "Rhythm"
   ],
-  "overallStatus": "partial",
+  "overallStatus": "verified",
   "androidRating": 3,
   "milestones": {
     "import": "verified",
@@ -46,7 +46,7 @@
       "caption": "Community report, 1.0 iPhoneCake.com"
     }
   ],
-  "updated": "2026-10-10",
+  "updated": "2026-12-26",
   "reviewedUserReports": [
     {
       "issueUrl": "https://github.com/joewebkid/SuperDuperCompatibility/pull/15",
@@ -57,5 +57,10 @@
       "reviewed": "2026-10-09",
       "ipaSha256": "b0054fadfc42b0a8f6276e5abba52e0626aa4e7d1a05a260935fb07a92eed52a"
     }
-  ]
+  ],
+  "statusReview": {
+    "date": "2026-12-26",
+    "en": "On ARM64 Arcade/Easy song list, moving gameplay notes and track completion (score 13,260) were verified.",
+    "ru": "На ARM64 подтверждены список треков, движение нот и завершение песни со счётом 13 260."
+  }
 }

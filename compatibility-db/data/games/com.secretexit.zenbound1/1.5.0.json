@@ -3,7 +3,7 @@
   "bundleId": "com.secretexit.zenbound1",
   "title": "Zen Bound",
   "version": "1.5.0",
-  "overallStatus": "partial",
+  "overallStatus": "verified",
   "milestones": {
     "import": "verified",
     "launch": "verified",
@@ -47,7 +47,7 @@
       "caption": "Community report, 1.5.0"
     }
   ],
-  "updated": "2026-10-09",
+  "updated": "2026-12-26",
   "reviewedUserReports": [
     {
       "issueUrl": "https://github.com/joewebkid/SuperDuperCompatibility/pull/25",
@@ -58,5 +58,10 @@
       "reviewed": "2026-10-12",
       "ipaSha256": "631bfd730339dd8f9ab37ff3a404cc49a30c85cc5da418267d102d98b72a3d0e"
     }
-  ]
+  ],
+  "statusReview": {
+    "date": "2026-12-26",
+    "en": "Zen Bound completed Humility at 86% and retained access to Insecurity after a cold restart.",
+    "ru": "Zen Bound прошла Humility на 86% и сохранила доступ к Insecurity после холодного перезапуска."
+  }
 }

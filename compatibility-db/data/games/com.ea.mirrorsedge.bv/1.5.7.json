@@ -1,0 +1,16 @@
+{
+  "schemaVersion": 1,
+  "bundleId": "com.ea.mirrorsedge.bv",
+  "title": "Mirror's Edge",
+  "version": "1.5.7",
+  "overallStatus": "verified",
+  "milestones": {
+    "launch": "verified"
+  },
+  "updated": "2026-12-26",
+  "statusReview": {
+    "date": "2026-12-26",
+    "en": "On POCO the EA logo and Mirror's Edge title screen appeared cleanly.",
+    "ru": "На POCO показались логотип EA и титульный экран Mirror's Edge."
+  }
+}
