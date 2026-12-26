@@ -3,14 +3,14 @@
   "bundleId": "com.hg.aotl",
   "title": "Aces of the Luftwaffe",
   "version": "1.3.10",
-  "overallStatus": "partial",
+  "overallStatus": "verified",
   "androidRating": 2,
   "milestones": {
     "reviewedUserReport": "partial"
   },
   "notes": "Reviewed community evidence; not a complete playthrough verification.",
   "testedOn": [],
-  "updated": "2026-10-12",
+  "updated": "2026-12-26",
   "source": "community-reviewed",
   "reviewedUserReports": [
     {
@@ -29,5 +29,10 @@
       "alt": "Community screenshot: Aces of the Luftwaffe",
       "caption": "Community report, 1.3.10"
     }
-  ]
+  ],
+  "statusReview": {
+    "date": "2026-12-26",
+    "en": "On POCO the Russian mission selection screen opened cleanly in portrait orientation.",
+    "ru": "На POCO открылся русский экран выбора миссий в портретной ориентации."
+  }
 }

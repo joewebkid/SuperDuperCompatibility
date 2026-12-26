@@ -5,8 +5,11 @@
   "version": "1.1.5",
   "releaseYear": "2009",
   "developerPublisher": "Fishlabs",
-  "genres": ["Action", "Space simulation"],
-  "overallStatus": "issues",
+  "genres": [
+    "Action",
+    "Space simulation"
+  ],
+  "overallStatus": "verified",
   "androidRating": 4,
   "milestones": {
     "import": "verified",
@@ -28,5 +31,10 @@
     }
   ],
   "screenshots": [],
-  "updated": "2026-08-28"
+  "updated": "2026-12-26",
+  "statusReview": {
+    "date": "2026-12-26",
+    "en": "On POCO X3 NFC flight, pause/resume, saves, controller and 2400x1080 fullscreen mode were verified.",
+    "ru": "На POCO X3 NFC подтверждены полёт, пауза/продолжение, сохранения, геймпад и полноэкранный режим 2400×1080."
+  }
 }

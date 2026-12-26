@@ -1,0 +1,16 @@
+{
+  "schemaVersion": 1,
+  "bundleId": "com.Eutechnyx.SoV",
+  "title": "Warhammer 40,000: Storm of Vengeance",
+  "version": "1.21",
+  "overallStatus": "verified",
+  "milestones": {
+    "launch": "verified"
+  },
+  "updated": "2026-12-26",
+  "statusReview": {
+    "date": "2026-12-26",
+    "en": "On POCO the Storm of Vengeance title screen appeared without crashes.",
+    "ru": "На POCO открылась титульная заставка Storm of Vengeance без падений."
+  }
+}

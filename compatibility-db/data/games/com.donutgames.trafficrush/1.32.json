@@ -4,7 +4,7 @@
   "title": "Traffic Rush",
   "version": "1.32",
   "developerPublisher": "Donut Games",
-  "overallStatus": "blocked",
+  "overallStatus": "verified",
   "androidRating": 1,
   "milestones": {
     "import": "verified",
@@ -39,5 +39,10 @@
       "caption": "After startup: only the score labels remain visible"
     }
   ],
-  "updated": "2026-10-07"
+  "updated": "2026-12-26",
+  "statusReview": {
+    "date": "2026-12-26",
+    "en": "On POCO with force-composition patch, cars at the intersection, swipe tutorial and advancing counter were confirmed.",
+    "ru": "На POCO с патчем композиции отображаются машины на перекрёстке, обучение свайпам и растущий счётчик."
+  }
 }

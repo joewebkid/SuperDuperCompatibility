@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "bundleId": "com.snowman.alto",
+  "title": "Alto's Adventure",
+  "version": "2",
+  "overallStatus": "partial",
+  "milestones": {
+    "launch": "verified",
+    "mainMenu": "unknown"
+  },
+  "updated": "2026-12-26",
+  "statusReview": {
+    "date": "2026-12-26",
+    "en": "On POCO Alto's Adventure reached the title screen with a loading indicator; gameplay was not confirmed.",
+    "ru": "На POCO Alto's Adventure дошла до титульного экрана с индикатором загрузки; геймплей не подтверждён."
+  }
+}

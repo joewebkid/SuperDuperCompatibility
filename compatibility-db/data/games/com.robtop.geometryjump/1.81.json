@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "bundleId": "com.robtop.geometryjump",
+  "title": "Geometry Dash",
+  "version": "1.81",
+  "overallStatus": "partial",
+  "milestones": {
+    "launch": "verified",
+    "mainMenu": "unknown"
+  },
+  "updated": "2026-12-26",
+  "statusReview": {
+    "date": "2026-12-26",
+    "en": "On POCO the RobTop logo appeared sideways without crashing; the main menu was not yet confirmed.",
+    "ru": "На POCO экран ROBTOP появился боком без падений; главное меню пока не подтверждено."
+  }
+}

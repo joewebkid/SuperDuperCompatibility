@@ -1,0 +1,16 @@
+{
+  "schemaVersion": 1,
+  "bundleId": "com.joybits.doodlecreatures-ipad",
+  "title": "Doodle Creatures",
+  "version": "2.0.5",
+  "overallStatus": "verified",
+  "milestones": {
+    "launch": "verified"
+  },
+  "updated": "2026-12-26",
+  "statusReview": {
+    "date": "2026-12-26",
+    "en": "On POCO Doodle Creatures reached its title screen.",
+    "ru": "На POCO Doodle Creatures дошла до титульного экрана."
+  }
+}

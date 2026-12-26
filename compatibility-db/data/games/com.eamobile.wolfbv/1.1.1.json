@@ -1,0 +1,16 @@
+{
+  "schemaVersion": 1,
+  "bundleId": "com.eamobile.wolfbv",
+  "title": "Wolfenstein RPG",
+  "version": "1.1.1",
+  "overallStatus": "verified",
+  "milestones": {
+    "launch": "verified"
+  },
+  "updated": "2026-12-26",
+  "statusReview": {
+    "date": "2026-12-26",
+    "en": "On POCO Wolfenstein RPG displayed the opening sequence over a city.",
+    "ru": "На POCO Wolfenstein RPG показала вступительную сцену над городом."
+  }
+}

@@ -3,7 +3,7 @@
   "bundleId": "com.hip.683",
   "title": "Rock Band",
   "version": "1.3.55",
-  "overallStatus": "partial",
+  "overallStatus": "verified",
   "androidRating": 2,
   "milestones": {
     "import": "verified",
@@ -25,5 +25,10 @@
     }
   ],
   "screenshots": [],
-  "updated": "2026-08-05"
+  "updated": "2026-12-26",
+  "statusReview": {
+    "date": "2026-12-26",
+    "en": "On POCO the five-language selection screen opened cleanly in portrait orientation.",
+    "ru": "На POCO открылся экран выбора из пяти языков в портретной ориентации."
+  }
 }

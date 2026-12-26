@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "bundleId": "com.gameloft.NovaiPad",
+  "title": "N.O.V.A. HD",
+  "version": "1.0.7",
+  "overallStatus": "issues",
+  "milestones": {
+    "launch": "verified",
+    "input": "issues"
+  },
+  "updated": "2026-12-26",
+  "statusReview": {
+    "date": "2026-12-26",
+    "en": "On Android N.O.V.A. HD reaches the six-flag language selector, but touch coordinates and display orientation can disagree.",
+    "ru": "На Android N.O.V.A. HD доходит до экрана выбора языка, но ориентация кадра и координаты касаний могут расходиться."
+  }
+}

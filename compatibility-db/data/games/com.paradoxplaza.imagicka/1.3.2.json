@@ -3,14 +3,15 @@
   "bundleId": "com.paradoxplaza.imagicka",
   "title": "Magicka",
   "version": "1.3.2",
-  "overallStatus": "verified",
+  "overallStatus": "issues",
   "milestones": {
-    "launch": "verified"
+    "launch": "verified",
+    "mainMenu": "issues"
   },
-  "updated": "2026-12-20",
+  "updated": "2026-12-26",
   "statusReview": {
-    "date": "2026-12-20",
-    "en": "On POCO language selection worked. The next loading screen remained unchanged for 65 seconds. The main menu was not confirmed.",
-    "ru": "На POCO сработал выбор языка. Следующий экран загрузки не менялся 65 секунд. До главного меню не дошли."
+    "date": "2026-12-26",
+    "en": "On POCO language selection worked, but the loading screen remained unchanged for 65 seconds and the main menu was not reached.",
+    "ru": "На POCO сработал выбор языка, но экран загрузки не менялся 65 секунд и до главного меню не дошли."
   }
 }
